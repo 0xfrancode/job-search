@@ -1,0 +1,15 @@
+{
+  "name": "job-search",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Personal daily digest of remote junior roles across public ATS and job-board APIs.",
+  "scripts": {
+    "ingest": "node scripts/ingest.js",
+    "test": "node --test",
+    "serve": "npx --yes serve . --listen 4321"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

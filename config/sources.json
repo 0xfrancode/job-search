@@ -1,0 +1,37 @@
+{
+  "_comment": "Enable or disable a source with `enabled`. For greenhouse/lever/ashby, the `companies` array holds the board slug from the company's careers URL (e.g. boards-api.greenhouse.io/v1/boards/<slug>/jobs). A wrong slug only produces a warning, never a failed run.",
+  "_selection_comment": "includeUnspecified=true also lists roles whose title and body show no junior signal. Off by default to keep the digest honest. scopes is the set of regions reachable from Argentina; remove a value to widen the net.",
+  "selection": {
+    "includeUnspecified": false,
+    "scopes": ["latam", "worldwide", "unknown"]
+  },
+  "greenhouse": {
+    "enabled": true,
+    "companies": ["sezzle", "stripe", "brex", "mercury", "cloudflare", "vercel", "coinbase", "chime", "affirm", "adyen"]
+  },
+  "lever": {
+    "enabled": true,
+    "companies": ["toptal"]
+  },
+  "ashby": {
+    "enabled": true,
+    "companies": ["openai", "linear", "posthog", "resend", "supabase"]
+  },
+  "remotive": {
+    "enabled": true
+  },
+  "remoteok": {
+    "enabled": true
+  },
+  "arbeitnow": {
+    "enabled": true
+  },
+  "himalayas": {
+    "enabled": true,
+    "pages": 6
+  },
+  "jobicy": {
+    "enabled": true,
+    "count": 100
+  }
+}

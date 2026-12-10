@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>job//search — remote junior roles</title>
+    <meta
+      name="description"
+      content="A daily, hand-filtered list of remote junior QA automation, tech support and developer roles open from Latin America."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <h1>job<span class="dim">//</span>search</h1>
+      <p class="tagline">
+        Remote junior roles in QA automation, tech support and software development, open from
+        Latin America.
+      </p>
+      <dl class="meta" id="meta"></dl>
+    </header>
+
+    <main>
+      <section class="controls" aria-label="Filters">
+        <label class="field">
+          <span class="label">Filter</span>
+          <input
+            id="search"
+            type="search"
+            placeholder="company, title, location…"
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </label>
+
+        <div class="field">
+          <span class="label">Family</span>
+          <div class="chips" id="families" role="group" aria-label="Filter by role family"></div>
+        </div>
+
+        <div class="field toggles">
+          <label class="toggle">
+            <input id="only-new" type="checkbox" />
+            <span>New only</span>
+          </label>
+          <label class="toggle">
+            <input id="with-unstated" type="checkbox" />
+            <span>Include roles with no stated level</span>
+          </label>
+        </div>
+      </section>
+
+      <p class="result-count" id="count" aria-live="polite"></p>
+
+      <ol class="jobs" id="jobs"></ol>
+      <p class="empty" id="empty" hidden>No roles match these filters.</p>
+    </main>
+
+    <footer>
+      <p>
+        Updated <span id="updated">—</span>. Data comes from public, keyless job APIs; nothing is
+        scraped per visit.
+      </p>
+      <p>
+        Remote listings via
+        <a href="https://remoteok.com" rel="follow">Remote OK</a>,
+        <a href="https://remotive.com" rel="follow">Remotive</a>,
+        <a href="https://himalayas.app" rel="follow">Himalayas</a>,
+        <a href="https://jobicy.com" rel="follow">Jobicy</a>,
+        <a href="https://www.arbeitnow.com" rel="follow">Arbeitnow</a>, plus company ATS boards.
+      </p>
+      <p class="dim">
+        A role is listed only when it names a junior level, or states 0–3 years of experience.
+        Everything else is behind the “no stated level” switch.
+      </p>
+    </footer>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
