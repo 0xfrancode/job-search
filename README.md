@@ -29,12 +29,26 @@ daily is one JSON file. Nothing is fetched per visit.
 ## Quick start
 
 ```bash
-npm test        # 118 tests, no dependencies to install
+npm test        # 132 tests, no dependencies to install
 npm run ingest  # fetch, filter and write data/jobs.json
 npm run serve   # http://localhost:4321
 ```
 
 Node 20 or newer. There are no runtime dependencies.
+
+## Interface
+
+The page is plain HTML, CSS and one ES module. No framework, no bundler, no build step.
+
+- **Theme.** Follows `prefers-color-scheme` on the first visit, then the reader's own choice wins. The
+  header button toggles light and dark; the choice is stored in `localStorage` under
+  `job-search:theme` and applied by an inline script before the first paint, so a dark reader never
+  sees a white flash.
+- **Language.** English and Spanish, stored under `job-search:lang`. The first visit follows
+  `navigator.languages`, so a Spanish browser opens in Spanish. Every string lives in
+  `lib/i18n.js`; a test fails if the two dictionaries ever diverge.
+- **Icon.** `assets/icon-{32,256,180}.png` are resized from the source art and wired as `favicon`
+  and `apple-touch-icon`.
 
 ## What "junior" means here
 

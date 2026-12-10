@@ -1,10 +1,22 @@
-:root {
+﻿:root {
   --ink: #000;
   --paper: #fff;
   --muted: #6b6b6b;
   --rule: #000;
   --thin: #d4d4d4;
+  --wash: #f2f2f2;
   --mono: "Roboto Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --ink: #fff;
+  --paper: #000;
+  --muted: #9b9b9b;
+  --rule: #fff;
+  --thin: #3a3a3a;
+  --wash: #151515;
+  color-scheme: dark;
 }
 
 * {
@@ -23,6 +35,7 @@ body {
   margin: 0 auto;
   padding: 3rem 1.25rem 5rem;
   max-width: 78rem;
+  background: var(--paper);
 }
 
 a {
@@ -53,6 +66,20 @@ h1 {
 .masthead {
   border-bottom: 2px solid var(--rule);
   padding-bottom: 1.25rem;
+}
+
+.masthead-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.view-controls {
+  display: flex;
+  gap: 0.4rem;
+  padding-top: 0.35rem;
 }
 
 .tagline {
@@ -174,7 +201,7 @@ input[type="search"]::placeholder {
 }
 
 .toggle input {
-  accent-color: #000;
+  accent-color: var(--ink);
   margin: 0;
 }
 
@@ -203,7 +230,7 @@ input[type="search"]::placeholder {
 }
 
 .job.is-new {
-  background: #f2f2f2;
+  background: var(--wash);
 }
 
 .badge {
@@ -307,3 +334,4 @@ footer p {
     margin-left: 0.5rem;
   }
 }
+

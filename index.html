@@ -8,6 +8,9 @@
       name="description"
       content="A daily, hand-filtered list of remote junior QA automation, tech support and developer roles open from Latin America."
     />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/icon-32.png" />
+    <link rel="icon" type="image/png" sizes="256x256" href="./assets/icon-256.png" />
+    <link rel="apple-touch-icon" href="./assets/icon-180.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,13 +18,31 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
+    <script>
+      // Applied before first paint so a dark-page reader never sees a white flash.
+      try {
+        var stored = localStorage.getItem("job-search:theme");
+        var dark = stored
+          ? stored === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.dataset.theme = "dark";
+      } catch (error) {
+        /* storage blocked: the default light theme is fine */
+      }
+    </script>
   </head>
   <body>
     <header class="masthead">
-      <h1>job<span class="dim">//</span>search</h1>
-      <p class="tagline">
-        Remote junior roles in QA automation, tech support and software development, open from
-        Latin America.
+      <div class="masthead-bar">
+        <h1>job<span class="dim">//</span>search</h1>
+        <div class="view-controls">
+          <button id="lang-toggle" class="chip" type="button" lang="es"></button>
+          <button id="theme-toggle" class="chip" type="button"></button>
+        </div>
+      </div>
+      <p class="tagline" data-i18n="tagline">
+        Remote junior roles in QA automation, tech support and software development, open from Latin
+        America.
       </p>
       <dl class="meta" id="meta"></dl>
     </header>
@@ -29,7 +50,7 @@
     <main>
       <section class="controls" aria-label="Filters">
         <label class="field">
-          <span class="label">Filter</span>
+          <span class="label" data-i18n="filter">Filter</span>
           <input
             id="search"
             type="search"
@@ -40,18 +61,18 @@
         </label>
 
         <div class="field">
-          <span class="label">Family</span>
+          <span class="label" data-i18n="family">Family</span>
           <div class="chips" id="families" role="group" aria-label="Filter by role family"></div>
         </div>
 
         <div class="field toggles">
           <label class="toggle">
             <input id="only-new" type="checkbox" />
-            <span>New only</span>
+            <span data-i18n="newOnly">New only</span>
           </label>
           <label class="toggle">
             <input id="with-unstated" type="checkbox" />
-            <span>Include roles with no stated level</span>
+            <span data-i18n="unstated">Include roles with no stated level</span>
           </label>
         </div>
       </section>
@@ -63,21 +84,18 @@
     </main>
 
     <footer>
+      <p id="updated"></p>
+      <p><span data-i18n="footerData">Data sources</span></p>
       <p>
-        Updated <span id="updated">—</span>. Data comes from public, keyless job APIs; nothing is
-        scraped per visit.
-      </p>
-      <p>
-        Remote listings via
+        <span data-i18n="footerVia">Remote listings via</span>
         <a href="https://remoteok.com" rel="follow">Remote OK</a>,
         <a href="https://remotive.com" rel="follow">Remotive</a>,
         <a href="https://himalayas.app" rel="follow">Himalayas</a>,
         <a href="https://jobicy.com" rel="follow">Jobicy</a>,
         <a href="https://www.arbeitnow.com" rel="follow">Arbeitnow</a>, plus company ATS boards.
       </p>
-      <p class="dim">
-        A role is listed only when it names a junior level, or states 0–3 years of experience.
-        Everything else is behind the “no stated level” switch.
+      <p class="dim" data-i18n="footerRule">
+        A role is listed only when it names a junior level.
       </p>
     </footer>
 

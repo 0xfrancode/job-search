@@ -1,17 +1,28 @@
-const FAMILY_LABELS = {
-  "qa-automation": "QA automation",
-  "tech-support": "tech support",
-  developer: "developer",
+import {
+  detectLanguage,
+  formatUpdatedAt,
+  relativeDate,
+  rolesListedCount,
+  translate,
+} from "./lib/i18n.js";
+
+const THEME_KEY = "job-search:theme";
+const LANG_KEY = "job-search:lang";
+
+const FAMILY_KEYS = {
+  "qa-automation": "familyQa",
+  "tech-support": "familySupport",
+  developer: "familyDeveloper",
 };
 
-const SCOPE_LABELS = {
-  latam: "LatAm",
-  worldwide: "worldwide",
-  unknown: "region unstated",
-  us: "US",
-  eu: "EU",
-  apac: "APAC",
-  mea: "MEA",
+const SCOPE_KEYS = {
+  latam: "scopeLatam",
+  worldwide: "scopeWorldwide",
+  unknown: "scopeUnknown",
+  us: "scopeUs",
+  eu: "scopeEu",
+  apac: "scopeApac",
+  mea: "scopeMea",
 };
 
 const state = {
@@ -20,6 +31,8 @@ const state = {
   onlyNew: false,
   withUnstated: false,
   data: null,
+  lang: "en",
+  theme: "light",
 };
 
 const el = {
@@ -32,26 +45,35 @@ const el = {
   jobs: document.getElementById("jobs"),
   empty: document.getElementById("empty"),
   updated: document.getElementById("updated"),
+  themeToggle: document.getElementById("theme-toggle"),
+  langToggle: document.getElementById("lang-toggle"),
 };
+
+function t(key, vars) {
+  return translate(state.lang, key, vars);
+}
+
+function readStore(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function writeStore(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    /* private mode: the choice just will not persist */
+  }
+}
 
 function node(tag, className, text) {
   const element = document.createElement(tag);
   if (className) element.className = className;
   if (text !== undefined) element.textContent = text;
   return element;
-}
-
-function relativeDate(iso) {
-  if (!iso) return "date unknown";
-  const then = Date.parse(iso);
-  if (Number.isNaN(then)) return "date unknown";
-
-  const days = Math.floor((Date.now() - then) / 86_400_000);
-  if (days <= 0) return "today";
-  if (days === 1) return "1 day ago";
-  if (days < 30) return `${days} days ago`;
-  const months = Math.floor(days / 30);
-  return months === 1 ? "1 month ago" : `${months} months ago`;
 }
 
 function allJobs() {
@@ -71,34 +93,59 @@ function visibleJobs() {
   });
 }
 
+function applyTheme() {
+  const root = document.documentElement;
+  const dark = state.theme === "dark";
+
+  if (dark) root.dataset.theme = "dark";
+  else delete root.dataset.theme;
+
+  el.themeToggle.textContent = t(dark ? "themeToLight" : "themeToDark");
+  el.themeToggle.setAttribute("aria-label", t("themeLabel"));
+  el.themeToggle.setAttribute("title", t("themeLabel"));
+}
+
+function applyLanguage() {
+  document.documentElement.lang = state.lang;
+  document.title = t("docTitle");
+  el.langToggle.textContent = t("langTo");
+  el.langToggle.setAttribute("aria-label", t("langLabel"));
+  el.langToggle.setAttribute("title", t("langLabel"));
+  el.search.placeholder = t("placeholder");
+  el.empty.textContent = t("empty");
+
+  for (const target of document.querySelectorAll("[data-i18n]")) {
+    target.textContent = t(target.dataset.i18n);
+  }
+}
+
 function renderMeta() {
   const { totals, generatedAt } = state.data;
   el.meta.replaceChildren();
-  el.updated.textContent = generatedAt
-    ? new Date(generatedAt).toISOString().slice(0, 16).replace("T", " ") + " UTC"
-    : "unknown";
+
+  if (generatedAt) el.updated.textContent = formatUpdatedAt(generatedAt, state.lang);
 
   const entries = [
-    ["junior roles", String(totals.junior)],
-    ["unstated level", String(totals.unspecified)],
-    ["new today", String(totals.new)],
-    ["sources scanned", String(totals.sources ?? "—")],
+    ["metaJunior", totals.junior],
+    ["metaUnstated", totals.unspecified],
+    ["metaNew", totals.new],
+    ["metaSources", totals.sources ?? "—"],
   ];
 
-  for (const [label, value] of entries) {
+  for (const [key, value] of entries) {
     const wrapper = node("div");
-    wrapper.append(node("dt", null, label), node("dd", null, value));
+    wrapper.append(node("dt", null, t(key)), node("dd", null, String(value)));
     el.meta.append(wrapper);
   }
 }
 
 function renderFamilies() {
   const counts = state.data.families ?? {};
-  const families = ["all", ...Object.keys(FAMILY_LABELS).filter((family) => counts[family])];
+  const families = ["all", ...Object.keys(FAMILY_KEYS).filter((family) => counts[family])];
 
   el.families.replaceChildren();
   for (const family of families) {
-    const chip = node("button", "chip", family === "all" ? "All" : FAMILY_LABELS[family]);
+    const chip = node("button", "chip", family === "all" ? t("all") : t(FAMILY_KEYS[family]));
     chip.type = "button";
     chip.setAttribute("aria-pressed", String(state.family === family));
     chip.addEventListener("click", () => {
@@ -112,7 +159,7 @@ function renderFamilies() {
 function renderJob(job) {
   const item = node("li", `job${job.isNew ? " is-new" : ""}`);
 
-  item.append(node("span", `badge${job.isNew ? " new" : ""}`, job.isNew ? "new" : "—"));
+  item.append(node("span", `badge${job.isNew ? " new" : ""}`, job.isNew ? t("badgeNew") : "—"));
 
   const body = node("div");
   const heading = node("h2", "job-title");
@@ -127,13 +174,13 @@ function renderJob(job) {
   body.append(node("p", "job-sub", details));
 
   const tags = node("ul", "tags");
-  tags.append(node("li", "tag", FAMILY_LABELS[job.family] ?? job.family));
-  tags.append(node("li", "tag", SCOPE_LABELS[job.scope] ?? job.scope));
-  if (job.seniority !== "junior") tags.append(node("li", "tag", "level not stated"));
+  tags.append(node("li", "tag", t(FAMILY_KEYS[job.family] ?? "familyDeveloper")));
+  tags.append(node("li", "tag", t(SCOPE_KEYS[job.scope] ?? "scopeUnknown")));
+  if (job.seniority !== "junior") tags.append(node("li", "tag", t("levelUnstated")));
   body.append(tags);
 
   const side = node("div", "job-side");
-  side.append(node("span", "posted", relativeDate(job.postedAt)));
+  side.append(node("span", "posted", relativeDate(job.postedAt, state.lang)));
   side.append(node("span", "source", (job.sources ?? [job.source]).join(" + ")));
 
   item.append(body, side);
@@ -148,13 +195,22 @@ function render() {
 
   el.jobs.replaceChildren(...jobs.map(renderJob));
   el.empty.hidden = jobs.length > 0;
-  el.count.textContent = `${jobs.length} role${jobs.length === 1 ? "" : "s"} listed`;
+  el.count.textContent = rolesListedCount(jobs.length, state.lang);
 }
 
 function renderError(message) {
-  el.count.textContent = "data unavailable";
+  el.count.textContent = "";
   el.empty.hidden = false;
-  el.empty.textContent = `${message} The daily ingest has probably not run yet; check the GitHub Actions tab.`;
+  el.empty.textContent = message;
+}
+
+function renderAll() {
+  applyLanguage();
+  applyTheme();
+  if (state.data) {
+    renderMeta();
+    render();
+  }
 }
 
 el.search.addEventListener("input", (event) => {
@@ -172,15 +228,37 @@ el.withUnstated.addEventListener("change", (event) => {
   render();
 });
 
+el.themeToggle.addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  writeStore(THEME_KEY, state.theme);
+  renderAll();
+});
+
+el.langToggle.addEventListener("click", () => {
+  state.lang = state.lang === "es" ? "en" : "es";
+  writeStore(LANG_KEY, state.lang);
+  renderAll();
+});
+
 async function main() {
+  const browserLanguages = typeof navigator === "undefined" ? [] : (navigator.languages ?? [navigator.language]);
+  state.lang = readStore(LANG_KEY) ?? detectLanguage(browserLanguages);
+
+  const prefersDark =
+    typeof window !== "undefined" &&
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(prefers-color-scheme: dark)").matches;
+  state.theme = readStore(THEME_KEY) ?? (prefersDark ? "dark" : "light");
+
+  renderAll();
+
   try {
     const response = await fetch("./data/jobs.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     state.data = await response.json();
-    renderMeta();
-    render();
+    renderAll();
   } catch (error) {
-    renderError(`Could not load data/jobs.json (${error.message}).`);
+    renderError(t("loadError", { detail: error.message }));
   }
 }
 
