@@ -76,6 +76,32 @@ h1 {
   gap: 0.75rem 1.5rem;
 }
 
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.brand h1 {
+  margin: 0;
+}
+
+/*
+ * The source art is a white mark on a solid black tile, so on a dark page the
+ * tile would disappear into the background. Inverting keeps the same two-color
+ * identity readable in both themes instead of hardcoding a second asset.
+ */
+.mark {
+  display: block;
+  width: clamp(1.75rem, 5.5vw, 2.5rem);
+  height: clamp(1.75rem, 5.5vw, 2.5rem);
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .mark {
+  filter: invert(1);
+}
+
 .view-controls {
   display: flex;
   gap: 0.4rem;

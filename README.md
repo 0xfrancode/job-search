@@ -48,7 +48,9 @@ The page is plain HTML, CSS and one ES module. No framework, no bundler, no buil
   `navigator.languages`, so a Spanish browser opens in Spanish. Every string lives in
   `lib/i18n.js`; a test fails if the two dictionaries ever diverge.
 - **Icon.** `assets/icon-{32,256,180}.png` are resized from the source art and wired as `favicon`
-  and `apple-touch-icon`.
+  and `apple-touch-icon`, plus a masthead mark. The source art is a white mark on a black tile, so
+  the masthead applies `filter: invert(1)` in the dark theme; otherwise the tile would disappear
+  into the background.
 
 ## What "junior" means here
 
