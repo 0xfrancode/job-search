@@ -1,36 +1,60 @@
 {
-  "generatedAt": "2026-12-10T22:18:57.204Z",
+  "generatedAt": "2026-12-12T03:25:00.207Z",
   "totals": {
-    "fetched": 4314,
+    "fetched": 4340,
     "sources": 8,
-    "junior": 18,
-    "unspecified": 18,
-    "new": 0
+    "junior": 19,
+    "unspecified": 16,
+    "new": 3
   },
   "families": {
-    "developer": 31,
-    "tech-support": 5
+    "tech-support": 5,
+    "developer": 30
   },
   "jobs": [
     {
-      "source": "arbeitnow",
-      "externalId": "remote-associate-backend-engineer-381608",
-      "company": "gitlab",
-      "title": "Associate Backend Engineer",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-associate-backend-engineer-381608",
-      "location": "Remote",
-      "postedAt": "2026-12-10T18:55:22.000Z",
-      "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2> <p>As an Intermediate Backend Engineer at GitLab, you'll take backend features and improvements from clarifying the problem through shipping them and following up in production. You'll own that work end to end on a platform that serves millions of users, delivering predictably and improving the quality, security, performance, and maintainability of shared backend code and services. We trust you to work with minimal guidance, to know when to seek help, and to communicate clearly in a remote, asynchronous environment. You'll grow your engineering judgment through code and design review, and you'll use artificial intelligence (AI) as a genuine part of your daily engineering work, learning when to trust it and when not to.</p> <h2><strong>What you'll do</strong></h2> <ul> <li>Design, implement, test, and ship backend features and improvements with minimal guidance, using Ruby on Rails, Go, or another modern backend language.</li> <li>Write maintainable, secure, observable, and performant code. Design and maintain application programming interfaces (APIs), background jobs, integrations, and services with clearly defined responsibilities.</li> <li>Design and maintain data models, implement database migrations, and review indexes and queries for performance.</li> <li>Add and improve automated tests, including unit, integration, contract, and end-to-end coverage where appropriate. Review code for correctness, maintainability, security, performance, and operational risk.</li> <li>Investigate build, test, deployment, and runtime failures within the features you own. Identify technical debt and propose practical improvements.</li> <li>Take part in on-call or operational support where your team's ownership model requires it.</li> <li>Use AI tools productively, validate their output, and recognize where their limitations matter.</li> <li>Take part in on-call or operational support where your team’s ownership model requires it.</li> </ul> <h2><strong>What you'll bring</strong></h2> <ul> <li>Professional experience building and shipping production backend applications, with strong programming, API, database, testing, debugging, and performance fundamentals.</li> <li>Experience with a modern backend language. We value the ability to learn and adapt over mastery of a single language.</li> <li>The ability to take a feature from clarification through delivery and follow-up, working independently while seeking input at the right time.</li> <li>Prac",
+      "source": "himalayas",
+      "externalId": "https://himalayas.app/companies/resolv-global/jobs/bilingual-customer-support-representative",
+      "company": "Resolv.Global",
+      "title": "Bilingual Customer Support Representative",
+      "url": "https://himalayas.app/companies/resolv-global/jobs/bilingual-customer-support-representative?utm_source=api",
+      "location": "Mexico",
+      "postedAt": "2026-12-12T02:38:46.000Z",
+      "description": "Description We are hiring customer-focused and professional Bilingual Customer Support Representatives to join a growing support team serving customers across e-commerce and telehealth-related services. In this role, you will assist customers with order inquiries, subscription support, account assistance, and general service-related questions through phone, email, and other support channels. This position does not provide medical advice. Representatives support customers using approved resources, established processes, and company guidelines. What You'll Do Respond to customer inquiries via phone, email, and support channels Assist customers with order status questions Support subscription and account management requests Help customers navigate services and available resources Escalate inquiries when appropriate Maintain accurate customer records and documentation Deliver empathetic and professional customer service Meet quality, productivity, and customer satisfaction goals Follow all customer privacy and compliance requirements Compensation & Contract USD $5.50 per hour Paid weekly, in arrears Paid training Independent Contractor Training & Schedule Monday-Friday, 8:00 AM-5:00 PM Central Time. Ongoing schedules will be communicated during the hiring process. Equipment We will provide a laptop; however, to be considered for this role, you must have an additional screen, a headset, and a stable, wired internet connection. Application Process To ensure fairness and consistency, all applicants must complete every stage of the hiring process. Applicants selected to move forward will complete: Resume Review Pre-screen Questionnaire One-Way Video Interview Live interview Final Interview Background Check This is an English-speaking role that requires strong written and verbal English communication skills. All resumes must be submitted in English to be considered for this position. Requirements What We're Looking For Must be fluent English and Spanish communication skills Must have at least 1 year of customer service or call center experience Strong phone communication skills Professional written communication skills Empathy and patience when assisting customers Strong attention to detail Ability to work independently in a remote environment Comfortable discussing sensitive wellness-related topics professionally and respectfully Nice to Have Telehealth support experience Healthcare support experience Pharmacy support experience E-commerce customer service experience Experience with Dialpad, Zendesk, Freshdesk, or similar platforms Originally posted on Himalayas",
       "remoteHint": true,
+      "seniorityHint": "junior",
+      "scopeHint": "latam",
       "sources": [
-        "arbeitnow"
+        "himalayas"
       ],
-      "uid": "gitlab|associate backend engineer",
+      "uid": "resolv-global|bilingual customer support representative",
+      "family": "tech-support",
+      "seniority": "junior",
+      "scope": "latam",
+      "firstSeen": "2026-12-12T03:25:00.206Z",
+      "isNew": true
+    },
+    {
+      "source": "jobicy",
+      "externalId": "168421",
+      "company": "AlphaSights",
+      "title": "Mid-level DevOps Engineer (Remote) - Brazil",
+      "url": "https://jobicy.com/jobs/168421-mid-level-devops-engineer-remote-brazil-2",
+      "location": "Brazil",
+      "postedAt": "2026-12-11T04:34:17.000Z",
+      "description": "The role: AlphaSights ' Platform Engineers work hard to make sure we’re performant, highly available and resilient to failures. As a DevOps Engineer, you will be responsible for planning, building and maintaining our core AWS infrastructure and our CI/CD pipelines and toolset. We're looking for people who are interested in designing and executing solutions to a very high standard, comfortable working across multiple technologies, and learn quickly when new ones are introduced. We care more about your engineering skill versus your deep knowledge of a particular tool, provider or technology. What you’ll do: Create solutions that enable our engineering teams to deploy code quickly, reliably and securely Ensure the availability, scalability, performance and security of our cloud infrastructure Diagnose and troubleshoot application and infrastructure related issues quickly and effectively Provision cloud resources based on capacity, computing and security requirements Always have best security practices top of mind , employing zero trust and principle of least privilege across all critical systems and resources Work in tandem with development teams to manage and execute DevOps and Infrastructure initiatives Regularly evaluate and research alternative solutions to improve internal DevOps processes Continuously evaluate and refine the monitoring of our critical infrastructure and applications Who you are: You probably have a degree in a STEM subject , but we’re happy to work with people who perfected their craft via a different route. 3+ years experience in demonstrating competency and positive results in a DevOps, SRE or Infrastructure Engineering role. 3+ years experience managing and demonstrating competency with AWS infrastructure , including EKS, RDS, S3, and others as well as professional experience with CI/CD tooling and concepts. Experience working at a similar level in an Engineering team , and looking to take your career to the next level. We’re looking for people who have incredible potential. Proven track record – You’ve made a demonstrable impact in your previous roles, standing out from your peers. Highly driven and proactive – you relentlessly and independently push through hurdles and drive towards excellent outcomes. Meticulous – you hold high standards and have an obsessive attention to detail. Learn more about our tech organisation here . Don’t worry if your experience or background doesn’t match all of these areas, we believe a broad spectrum of experience provides great perspective on solving problems in new and innovative ways and we’d love to hear from you. AlphaSights is an equal opportunity employer. *THIS IS A REMOTE POSITION EXCLUSIVELY FOR CURRENT BRAZILIAN RESIDENTS.",
+      "remoteHint": true,
+      "seniorityHint": null,
+      "scopeHint": "latam",
+      "sources": [
+        "jobicy"
+      ],
+      "uid": "alphasights|mid level devops engineer brazil",
       "family": "developer",
       "seniority": "junior",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-10T21:42:24.335Z",
-      "isNew": false
+      "scope": "latam",
+      "firstSeen": "2026-12-12T03:25:00.206Z",
+      "isNew": true
     },
     {
       "source": "remoteok",
@@ -375,66 +399,24 @@
   ],
   "unspecified": [
     {
-      "source": "arbeitnow",
-      "externalId": "remote-intermediate-backend-engineer-301847",
-      "company": "gitlab",
-      "title": "Intermediate Backend Engineer",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-intermediate-backend-engineer-301847",
-      "location": "Remote",
-      "postedAt": "2026-12-10T18:55:22.000Z",
-      "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2> <p>As an Intermediate Backend Engineer at GitLab, you'll take backend features and improvements from clarifying the problem through shipping them and following up in production. You'll own that work end to end on a platform that serves millions of users, delivering predictably and improving the quality, security, performance, and maintainability of shared backend code and services. We trust you to work with minimal guidance, to know when to seek help, and to communicate clearly in a remote, asynchronous environment. You'll grow your engineering judgment through code and design review, and you'll use artificial intelligence (AI) as a genuine part of your daily engineering work, learning when to trust it and when not to.</p> <h2><strong>What you'll do</strong></h2> <ul> <li>Design, implement, test, and ship backend features and improvements with minimal guidance, using Ruby on Rails, Go, or another modern backend language.</li> <li>Write maintainable, secure, observable, and performant code. Design and maintain application programming interfaces (APIs), background jobs, integrations, and services with clearly defined responsibilities.</li> <li>Design and maintain data models, implement database migrations, and review indexes and queries for performance.</li> <li>Add and improve automated tests, including unit, integration, contract, and end-to-end coverage where appropriate. Review code for correctness, maintainability, security, performance, and operational risk.</li> <li>Investigate build, test, deployment, and runtime failures within the features you own. Identify technical debt and propose practical improvements.</li> <li>Take part in on-call or operational support where your team's ownership model requires it.</li> <li>Use AI tools productively, validate their output, and recognize where their limitations matter.</li> <li>Take part in on-call or operational support where your team’s ownership model requires it.</li> </ul> <h2><strong>What you'll bring</strong></h2> <ul> <li>Professional experience building and shipping production backend applications, with strong programming, API, database, testing, debugging, and performance fundamentals.</li> <li>Experience with a modern backend language. We value the ability to learn and adapt over mastery of a single language.</li> <li>The ability to take a feature from clarification through delivery and follow-up, working independently while seeking input at the right time.</li> <li>Prac",
-      "remoteHint": true,
+      "source": "greenhouse",
+      "externalId": "8466471",
+      "company": "Cloudflare",
+      "title": "Customer Engineer (based in Brisbane)",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471",
+      "location": "Distributed",
+      "postedAt": "2026-12-11T00:49:46-05:00",
+      "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p> <p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><p><strong>Available Location: Brisbane</strong>, <strong>Australia</strong></p> <hr> <h3><strong>What you will do as a Customer Engineer</strong></h3> <p>The Customer Engineer (CE) is the core driver of our technical go-to-market strategy: a trusted technical advisor and primary architect of the customer journey. You will bridge the gap between technical strategy and business value—guiding enterprise clients from initial pre-sales technical validation through onboarding, deployment architecture, and full lifecycle expansion. Sitting within the GTM organization and reporting to a Customer Engineering Leader, you will not hand off your customers once an initial agreement is reached. Instead, you will operate as a quota-carrying technologist, leveraging AI-augmented workflows to eliminate administrative toil so you can focus on high-value architectural design and driving measurable business outcomes across the entire customer journey.</p> <p><strong>Key Responsibilities</strong></p> <ul> <li><strong>Technical Validation: </strong>Partner closely with Account Executives to lead technical deep-dive discovery, capture business requirements, and map complex customer infrastructure - DNS, CDN, Zero Trust, Network Security, Workers - to fit-for-purpose Cloudflare architectures and bespoke solutions. . Define, scope, success criteria, and technical evaluations plans for Proof of Concepts (PoCs) and Technical Validations. Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, and reliability challenges. Proactively address complex technical objections, security compliance questions, and edge-case architectural requirements during the sales cycle. Take accountability for a suitable solution deployment strategy (Customer, Partner or Cloudflare Professional services) being an integral part of all proposals.</li> <li><strong>Customer Adoption &amp; Value Realization: </strong>Provide oversight to technical onboarding and implementation, but not execute the implementation, serving as the primary executive and engineering contact for the customer. Design structured migration and onboarding blueprints tailored to the customer’s environment (e.g. DNS migrations, Zero Trust rollouts, WAF tuning guidance), and act as the lead consultant for customer engineering teams, walking them step-b",
+      "remoteHint": null,
       "sources": [
-        "arbeitnow"
+        "greenhouse"
       ],
-      "uid": "gitlab|intermediate backend engineer",
+      "uid": "cloudflare|customer engineer",
       "family": "developer",
-      "seniority": "unspecified",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "werkstudent-customer-support-erneuerbare-energien-glatten-284167",
-      "company": "PluginEnergy GmbH",
-      "title": "Werkstudent Customer Support Erneuerbare Energien (m/w/d)",
-      "url": "https://www.arbeitnow.com/jobs/companies/pluginenergy-gmbh/werkstudent-customer-support-erneuerbare-energien-glatten-284167",
-      "location": "Glatten",
-      "postedAt": "2026-12-10T15:01:01.000Z",
-      "description": "Die PluginEnergy GmbH ist ein junges Start-Up im Bereich Photovoltaik Systeme und hat sich zum Ziel gesetzt JEDEM Menschen die Möglichkeit zu geben seinen eigenen Ökostrom herstellen zu können. Wir entwickeln und vertreiben innovative Energielösung für den Balkon, Garten oder die Terrasse und schaffen dadurch Möglichkeiten der Ökostromerzeugung in einem breit gefächerten Bereich. Unsere DNA ist INNOVATION und EINFACHE LÖSUNGEN für unsere KUNDEN. Aufgaben Sie begeistern sich für Erneuerbare Energien und den Bereich E-Commerce? Dann freuen wir uns auf Ihre Bewerbung als Werkstudent (m/w/d) im Bereich E-Commerce Support! > bis zu 20 Stunden pro Woche / Home Office / Remote > Dauer: mind. 6 Monate > Arbeitsbeginn: Ab sofort Sie unterstützen uns als Werkstudent Kundensupport im Tagesgeschäft und bei allen laufenden Projekten in gesamt Europa. > Technischer Kundensupport per E-Mail / Telefon > Verkaufs- & Produktberatung für Endkundenanfragen > Reklamationsmanagement > Regelmässiges Audit und Optimierung der bestehenden Inhouse-Prozesse > Mitarbeit an neuen innovativen Projekten Du arbeitest flexibel von Zuhause und stehst im regelmässigen Austausch mit deinen Kollegen und der Geschäftsführung. Das alles klingt spannend? Dann werden Sie jetzt als Werkstudent E-Commerce ein Teil von PluginEnergy und der Energiewende! Qualifikation Du absolvierst derzeit ein Studium der Energietechnik, Umweltschutztechnik, Ingenieurwesen, Technische Betriebswirtschaft oder vergleichbar Der Bereich rund um erneuerbare Energien begeistert dich und du interagierst gerne mit Menschen Du hast idealerweise bereits erste Praxiserfahrungen im Bereich der Photovoltaik sammeln können oder begeisterst dich dafür Dein Transferdenken und der Blick über den Tellerrand zeichnen dich aus Deine Arbeitsweise ist strukturiert, selbständig und sorgfältig Sehr gute Deutsch- und gute Englischkenntnisse sind ein muss Das alles klingt spannend? Dann werde jetzt Teil der Energierevolution als Werkstudent und ein Teil von PluginEnergy Find Jobs in Germany on Arbeitnow",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "pluginenergy-gmbh|werkstudent customer support erneuerbare energien",
-      "family": "tech-support",
       "seniority": "unspecified",
       "scope": "unknown",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "jobicy",
-      "externalId": "168360",
-      "company": "Distro",
-      "title": "PKI Engineer",
-      "url": "https://jobicy.com/jobs/168360-pki-engineer",
-      "location": "Brazil",
-      "postedAt": "2026-12-10T12:48:13.000Z",
-      "description": "PKI JD Summary: We are looking for a PKI/CLM Engineer with hands-on experience in ADCS, AWS ACM, and Venafi to design, implement, and manage enterprise PKI and Certificate Lifecycle Management services. The role includes certificate automation, policy enforcement, infrastructure and application integration, and ensuring compliance with security and audit standards. Required skills include CRL and OCSP maintenance, AWS Key Vault, cloud and hybrid environments, and PowerShell scripting for automation. Roles Responsibilities: - Manage enterprise PKI infrastructure including Root and Issuing Certificate. Responsibilities: · Manage certificate lifecycle activities: issuance, renewal, revocation, rekey, rollover, and retirement. · Configure and maintain Offline Root CA, Issuing CAs, certificate templates/profiles, and policy constraints. · Manage CRL/OCSP publishing and ensure high availability. · Maintain PKI documentation aligned with standards like CP/CPS, operational runbooks, and SOPs. · Support audits and compliance requirements, including CAB Forum standards. · Manage and monitor PKI/HSM operations end-to-end, including health checks, backups, configurations, and policies. · Implement and maintain processes for managing internal and external certificate lifecycles. · Monitor certificates for expiration, perform timely renewals, and revoke compromised or obsolete certificates. · Possess strong technical expertise in Microsoft Active Directory Certificate Services (ADCS), including OCSP, CRLs, certificate templates, key archival, and NDES/SCEP. · Proficient in scripting and automation, especially PowerShell, with the ability to integrate PKI solutions across platforms such as network devices, load balancers, and Windows/Linux environments. · Have solid understanding of cryptography and encryption standards, including TLS, X.509, RSA/ECC, CSRs, and secure key management with HSMs and TPMs. · Hands-on experience with cloud-based certificate and key management; strong troubleshooting skills; exposure to AWS ACM/PCA, Venafi tools, and relevant security or PKI certifications is advantageous. · Assist with enterprise-wide certificate lifecycle tasks, including requests, issuance, renewal, and revocation. · Maintain and update inventories of machine identities, including certificates, keys, and service credentials. · Assist in identifying orphaned, expired, or misconfigured machine identities. · Monitor adherence to governance controls and escalate exceptions or risks. · Maintain accurate certificate inventory records, including ownership, purpose, and expiration dates. · Identify and report at-risk certificates, including expired, soon-to-expire, weak cryptography, or unknown owners. · Assist with certificate issuance requests and validate required information. · Demonstrate experience managing enterprise-scale PKI environments across on-premises and cloud platforms, including lifecycle management and automation (e.g., Venafi Trust Protection Platform). · Possess strong technical expertise in Microsoft Active Directory Certificate Services (ADCS), including OCSP, CRLs, certificate templates, key archival, and NDES/SCEP. · Knowledge of AD, DNS, IAM operations, and CyberArk Privilege Cloud is beneficial. Required Skills: · Microsoft ADCS · SCEP · AWS PCA · Venafi · HSM & Encryption · PKI & Certificate Management. · AD (Good to have) · CyberArk (Good to have) #Matchpoint #LI-PROMOTED #LI-Remote Compensation Additional Information",
-      "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
-      "sources": [
-        "jobicy"
-      ],
-      "uid": "distro|pki engineer",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
+      "firstSeen": "2026-12-12T03:25:00.206Z",
+      "isNew": true
     },
     {
       "source": "ashby",
