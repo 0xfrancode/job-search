@@ -1,81 +1,18 @@
 {
-  "generatedAt": "2026-12-12T03:25:00.207Z",
+  "generatedAt": "2026-12-13T02:02:29.494Z",
   "totals": {
-    "fetched": 4340,
+    "fetched": 4337,
     "sources": 8,
-    "junior": 19,
-    "unspecified": 16,
-    "new": 3
+    "junior": 16,
+    "unspecified": 18,
+    "new": 2
   },
   "families": {
-    "tech-support": 5,
-    "developer": 30
+    "developer": 30,
+    "tech-support": 3,
+    "qa-automation": 1
   },
   "jobs": [
-    {
-      "source": "himalayas",
-      "externalId": "https://himalayas.app/companies/resolv-global/jobs/bilingual-customer-support-representative",
-      "company": "Resolv.Global",
-      "title": "Bilingual Customer Support Representative",
-      "url": "https://himalayas.app/companies/resolv-global/jobs/bilingual-customer-support-representative?utm_source=api",
-      "location": "Mexico",
-      "postedAt": "2026-12-12T02:38:46.000Z",
-      "description": "Description We are hiring customer-focused and professional Bilingual Customer Support Representatives to join a growing support team serving customers across e-commerce and telehealth-related services. In this role, you will assist customers with order inquiries, subscription support, account assistance, and general service-related questions through phone, email, and other support channels. This position does not provide medical advice. Representatives support customers using approved resources, established processes, and company guidelines. What You'll Do Respond to customer inquiries via phone, email, and support channels Assist customers with order status questions Support subscription and account management requests Help customers navigate services and available resources Escalate inquiries when appropriate Maintain accurate customer records and documentation Deliver empathetic and professional customer service Meet quality, productivity, and customer satisfaction goals Follow all customer privacy and compliance requirements Compensation & Contract USD $5.50 per hour Paid weekly, in arrears Paid training Independent Contractor Training & Schedule Monday-Friday, 8:00 AM-5:00 PM Central Time. Ongoing schedules will be communicated during the hiring process. Equipment We will provide a laptop; however, to be considered for this role, you must have an additional screen, a headset, and a stable, wired internet connection. Application Process To ensure fairness and consistency, all applicants must complete every stage of the hiring process. Applicants selected to move forward will complete: Resume Review Pre-screen Questionnaire One-Way Video Interview Live interview Final Interview Background Check This is an English-speaking role that requires strong written and verbal English communication skills. All resumes must be submitted in English to be considered for this position. Requirements What We're Looking For Must be fluent English and Spanish communication skills Must have at least 1 year of customer service or call center experience Strong phone communication skills Professional written communication skills Empathy and patience when assisting customers Strong attention to detail Ability to work independently in a remote environment Comfortable discussing sensitive wellness-related topics professionally and respectfully Nice to Have Telehealth support experience Healthcare support experience Pharmacy support experience E-commerce customer service experience Experience with Dialpad, Zendesk, Freshdesk, or similar platforms Originally posted on Himalayas",
-      "remoteHint": true,
-      "seniorityHint": "junior",
-      "scopeHint": "latam",
-      "sources": [
-        "himalayas"
-      ],
-      "uid": "resolv-global|bilingual customer support representative",
-      "family": "tech-support",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-12T03:25:00.206Z",
-      "isNew": true
-    },
-    {
-      "source": "jobicy",
-      "externalId": "168421",
-      "company": "AlphaSights",
-      "title": "Mid-level DevOps Engineer (Remote) - Brazil",
-      "url": "https://jobicy.com/jobs/168421-mid-level-devops-engineer-remote-brazil-2",
-      "location": "Brazil",
-      "postedAt": "2026-12-11T04:34:17.000Z",
-      "description": "The role: AlphaSights ' Platform Engineers work hard to make sure we’re performant, highly available and resilient to failures. As a DevOps Engineer, you will be responsible for planning, building and maintaining our core AWS infrastructure and our CI/CD pipelines and toolset. We're looking for people who are interested in designing and executing solutions to a very high standard, comfortable working across multiple technologies, and learn quickly when new ones are introduced. We care more about your engineering skill versus your deep knowledge of a particular tool, provider or technology. What you’ll do: Create solutions that enable our engineering teams to deploy code quickly, reliably and securely Ensure the availability, scalability, performance and security of our cloud infrastructure Diagnose and troubleshoot application and infrastructure related issues quickly and effectively Provision cloud resources based on capacity, computing and security requirements Always have best security practices top of mind , employing zero trust and principle of least privilege across all critical systems and resources Work in tandem with development teams to manage and execute DevOps and Infrastructure initiatives Regularly evaluate and research alternative solutions to improve internal DevOps processes Continuously evaluate and refine the monitoring of our critical infrastructure and applications Who you are: You probably have a degree in a STEM subject , but we’re happy to work with people who perfected their craft via a different route. 3+ years experience in demonstrating competency and positive results in a DevOps, SRE or Infrastructure Engineering role. 3+ years experience managing and demonstrating competency with AWS infrastructure , including EKS, RDS, S3, and others as well as professional experience with CI/CD tooling and concepts. Experience working at a similar level in an Engineering team , and looking to take your career to the next level. We’re looking for people who have incredible potential. Proven track record – You’ve made a demonstrable impact in your previous roles, standing out from your peers. Highly driven and proactive – you relentlessly and independently push through hurdles and drive towards excellent outcomes. Meticulous – you hold high standards and have an obsessive attention to detail. Learn more about our tech organisation here . Don’t worry if your experience or background doesn’t match all of these areas, we believe a broad spectrum of experience provides great perspective on solving problems in new and innovative ways and we’d love to hear from you. AlphaSights is an equal opportunity employer. *THIS IS A REMOTE POSITION EXCLUSIVELY FOR CURRENT BRAZILIAN RESIDENTS.",
-      "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
-      "sources": [
-        "jobicy"
-      ],
-      "uid": "alphasights|mid level devops engineer brazil",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-12T03:25:00.206Z",
-      "isNew": true
-    },
-    {
-      "source": "remoteok",
-      "externalId": "1138732",
-      "company": "Twilio",
-      "title": "Technical Support Expert 2",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
-      "location": "Latin America",
-      "postedAt": "2026-12-08T00:00:10.000Z",
-      "description": "Who we areÂ At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilioâs next Technical Support Expert 2 About the job This position is needed to support our customersâ use of the Twilio platform, and help customers get the best experience from Twilioâs products. You will function as the voice of Twilio to our customers and partners, and operate as a subject matter expert for Twilioâs APIs and SDKs. We are looking for our next Technical Support Expert 2 to join ourÂ Accounts & Billing team, who will be dedicated to understands and resolves basic & routine customer requests, identify customer escalations and Document every customer interaction. This is a customer facing role. Most customer interactions happen within Zendesk, with a few phone calls or chats, in-person meetings and Slack chats sprinkled in. Responsibilities In this role, youâll: Understands and resolves basic & routine customer requests, including customer escalations via phone/email/chat/side channel/live support or any other support/communication channel. Communicates basic concepts to customers with appropriate empathy and urgency Leverage Twilio's AI tools and other automations (macros and related tools) to assist and efficiently communicate with customers Prioritize the queue based on status, priority, entitlement. Follow guidance prioritizing caseload to achieve SLA compliance targets.Â Meet SLA requirements per channel/role Document every customer interaction (email, phone, chat, side-channel communications). Document every internal interaction (research, cross-team engagement).Â Contributes to Knowledge articles. Follow established guidelines on tagging, categorizing, merging tickets. Leverage runbooks/wiki, macros, and other tools to efficiently resolve tickets.Â Escalate to senior technical resources to drive ticket resolution QualificationsÂ Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! *Required: 3+ years of experience Experience with account reconciliation or data analysis, including technical troubleshooting skills Fluency in English (verbal, comprehension, listening, and writing) Availability to work non-standard, on-call rotation weekend and holiday hours Ability to diplomatically address customer concerns and provide feedback Demonstrated attention to detail, with the ability to quickly ramp up on new products, new technologies, and evolving customer or business needs Strong problem-solving skills and critical thinking Desired: Bachelor's Degree or equivalent certifications and work experience Escalation Management: Knowing when to escalate and ability to de-escalate difficult/complex customer situations in a live environment Basic case management experience/skills Proficiency with Excel, SQL, database q",
-      "remoteHint": true,
-      "sources": [
-        "remoteok"
-      ],
-      "uid": "twilio|technical support expert 2",
-      "family": "tech-support",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:42:24.335Z",
-      "isNew": false
-    },
     {
       "source": "remotive",
       "externalId": "2091165",
@@ -399,6 +336,46 @@
   ],
   "unspecified": [
     {
+      "source": "arbeitnow",
+      "externalId": "remote-detection-security-automation-engineer-bonn-67942",
+      "company": "virtual7 GmbH",
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942",
+      "location": "Homeoffice",
+      "postedAt": "2026-12-12T21:31:26.000Z",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Detection & Security Automation Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 8. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 80 Tage vor Ort Wichtig: Remote Einsätze nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Die Aufgaben im Detail: Entwicklung und Pflege von Detection-Use-Cases für Cloud und Kubernetes Umgebungen Aufbau von Alerting, Correlation- und Telemetrie Pipelines Entwicklung Automatisierter Reaktionen auf Sicherheitsereignisse Integration von Runtime Security Events in Siem und Soc-Plattformen Erstellung von Dashboards und Security Metriken zur Angriffserkennung Tuning und Optimierung von Detection Rules zur Reduzierung von False Positives Aufbau von Security Automation Workflows und SOAR-Integration Unterstützung bei Threat Hunting und Angriffsimulation MUST-HAVES FÜR DIESE POSITION Mind. Erfahrung 5 Jahre, SIEM- und Security Analytics Plattformen Mind. Erfahrung 5 Jahre, Detection Engineering und Angriffserkennung für Cloud und Kubernetes Mind. Erfahrung 5 Jahre, Log, Events und Telemetrie Pipelines Mind. Erfahrung 5 Jahre, SOAR- und Security und Automation Konzepte Mind. Erfahrung 5 Jahre, MITRE ATT & CK, und moderne Angriffstechniken Mind. Erfahrung 5 Jahre, Performanter Detection Rulesund Correlation Logiken Mind. Erfahrung 5 Jahre, Threat Hunting und Security Monitoring in Cloud Umgebungen #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung (gerne im Word Format). Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Jörg, Anna-Lena und Alicja virtual7 Recruiting-Team Anna-Lena Röcker, Alicja Okuniewicz, Jörg Becker +49 721 619017 31 Find Jobs in Germany on Arbeitnow",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow"
+      ],
+      "uid": "virtual7-gmbh|detection security automation engineer",
+      "family": "qa-automation",
+      "seniority": "unspecified",
+      "scope": "unknown",
+      "firstSeen": "2026-12-13T02:02:29.493Z",
+      "isNew": true
+    },
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
+      "company": "Wimex-Gruppe",
+      "title": "selbstständiger Handelsvertreter (m/w/d) Vertrieb landwirtschaftliche Software",
+      "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
+      "location": "Homeoffice",
+      "postedAt": "2026-12-12T18:31:20.000Z",
+      "description": "Die geo-konzept GmbH (ein Partnerunternehmen der Wimex Group) steht bereits seit 1992 für zuverlässige und robuste Sensorik, GPS- und GIS-Technologien für die Agrar- und Forstwirtschaft sowie die Steinindustrie. Das Unternehmen zählt zu den Marktführern im Bereich der präzisen Landwirtschaft. Dabei stehen besonders Lenk-, Sensor-, Drohnen- und digitale Managementsysteme im Vordergrund. Unser Ziel ist es, dem Kunden durch Komponenten, Sensorik, Automation und auch durch die Integration von Autonomie/Robotik die Arbeit zu erleichtern und umfassende Komplettlösungen an die Hand zu geben. Hierbei stehen der praktische Nutzen sowie die Betreuung im Vordergrund. Dies wird mit Fachwissen und Erfahrung - auch über die Grenzen der eigenen Produkte hinaus - umgesetzt. Mit cropster bringt geo-konzept nun eine eigene Produktwelt aus Hard- und Software auf den Markt, die miteinander verknüpft ist – und gleichzeitig offen für andere Systeme bleibt. Werde Teil der deutschlandweiten Bewegung, die Landwirtschaft smarter, effizienter und nachhaltiger macht – und gestalte dabei dein eigenes, flexibles Business. Deine Aufgaben: Als selbstständiger Handelsvertreter begleitest du landwirtschaftliche Betriebe in die digitale Zukunft Du unterstützt Landwirte bei der Einführung modernster Hard- und Software herstellerunabhängig Du findest passgenaue Lösungen für digitale Herausforderungen Als Tester der cropster-Lösungen bringst du deine praktischen Erfahrungen aktiv ein Dein Profil: Ob Junglandwirt, Servicetechniker oder Student- Du liebst Landwirtschaft und Technik Du interessierst dich für zukunftsweisende, moderne Software sowie deren Anwendung und möchtest andere dafür begeistern Eine Berufsausbildung oder Studium im landwirtschaftlichen/technischen Bereich sind zu deinem Vorteil Deine Vorteile: Du bestimmst Zeit, Umfang und Tempo deiner Tätigkeit, haupt- oder nebenberuflich Du gestaltest dein Angebot für deine Kunden völlig selbstständig Auf jeden deiner cropster Abschlüsse erhältst du 25 % Provision Wir stellen dir Infomaterial, Lernvideos und das geo-konzept Kundennetzwerk zur Verfügung Das erfahrene Service-Team steht dir und deinen Landwirten persönlich zur Seite, beantwortet Fragen und bietet technische Hilfe Du bist interessiert an einem flexiblen Zusatzverdienst in der digitalen Landwirtschaft? Dann bewirb dich über den Bewerben Button, per E-Mail an: oder ruf uns an unter: 0151 / 543 723 71. Weitere Informationen findest du hier: https://geo-konzept.de/lp-cropster-farmcoach/ Find more English Speaking Jobs in Germany on Arbeitnow",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow"
+      ],
+      "uid": "wimex-gruppe|selbststandiger handelsvertreter vertrieb landwirtschaftliche software",
+      "family": "developer",
+      "seniority": "unspecified",
+      "scope": "unknown",
+      "firstSeen": "2026-12-13T02:02:29.493Z",
+      "isNew": true
+    },
+    {
       "source": "greenhouse",
       "externalId": "8466471",
       "company": "Cloudflare",
@@ -416,7 +393,7 @@
       "seniority": "unspecified",
       "scope": "unknown",
       "firstSeen": "2026-12-12T03:25:00.206Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "ashby",
