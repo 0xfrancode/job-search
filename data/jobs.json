@@ -1,16 +1,15 @@
 {
-  "generatedAt": "2026-12-13T02:02:29.494Z",
+  "generatedAt": "2026-12-14T01:56:44.806Z",
   "totals": {
-    "fetched": 4337,
+    "fetched": 4338,
     "sources": 8,
     "junior": 16,
-    "unspecified": 18,
-    "new": 2
+    "unspecified": 16,
+    "new": 1
   },
   "families": {
-    "developer": 30,
-    "tech-support": 3,
-    "qa-automation": 1
+    "developer": 29,
+    "tech-support": 3
   },
   "jobs": [
     {
@@ -337,63 +336,23 @@
   "unspecified": [
     {
       "source": "arbeitnow",
-      "externalId": "remote-detection-security-automation-engineer-bonn-67942",
-      "company": "virtual7 GmbH",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942",
-      "location": "Homeoffice",
-      "postedAt": "2026-12-12T21:31:26.000Z",
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Detection & Security Automation Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 8. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 80 Tage vor Ort Wichtig: Remote Einsätze nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Die Aufgaben im Detail: Entwicklung und Pflege von Detection-Use-Cases für Cloud und Kubernetes Umgebungen Aufbau von Alerting, Correlation- und Telemetrie Pipelines Entwicklung Automatisierter Reaktionen auf Sicherheitsereignisse Integration von Runtime Security Events in Siem und Soc-Plattformen Erstellung von Dashboards und Security Metriken zur Angriffserkennung Tuning und Optimierung von Detection Rules zur Reduzierung von False Positives Aufbau von Security Automation Workflows und SOAR-Integration Unterstützung bei Threat Hunting und Angriffsimulation MUST-HAVES FÜR DIESE POSITION Mind. Erfahrung 5 Jahre, SIEM- und Security Analytics Plattformen Mind. Erfahrung 5 Jahre, Detection Engineering und Angriffserkennung für Cloud und Kubernetes Mind. Erfahrung 5 Jahre, Log, Events und Telemetrie Pipelines Mind. Erfahrung 5 Jahre, SOAR- und Security und Automation Konzepte Mind. Erfahrung 5 Jahre, MITRE ATT & CK, und moderne Angriffstechniken Mind. Erfahrung 5 Jahre, Performanter Detection Rulesund Correlation Logiken Mind. Erfahrung 5 Jahre, Threat Hunting und Security Monitoring in Cloud Umgebungen #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung (gerne im Word Format). Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Jörg, Anna-Lena und Alicja virtual7 Recruiting-Team Anna-Lena Röcker, Alicja Okuniewicz, Jörg Becker +49 721 619017 31 Find Jobs in Germany on Arbeitnow",
+      "externalId": "remote-software-test-engineer-bern-347797",
+      "company": "SwissPeak Partners GmbH",
+      "title": "Software Test Engineer",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
+      "location": "Remote job",
+      "postedAt": "2026-12-14T00:31:34.000Z",
+      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform Sehr gutes Deutsch und fliessendes Englisch Nice-to-have Anforderungen ISTQB Zertifizierung Kenntnisse in Power Platform oder Azure Das erwartet dich Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeitest Flache Hierarchien Grosszügige Weiterbildungsförderung Halbtax, Gesundheitsangebote, gemeinsame Anlässe Interessiert an weiteren Informationen? Melde dich gerne unter Find more English Speaking Jobs in Switzerland on Arbeitnow",
       "remoteHint": true,
       "sources": [
         "arbeitnow"
       ],
-      "uid": "virtual7-gmbh|detection security automation engineer",
-      "family": "qa-automation",
-      "seniority": "unspecified",
-      "scope": "unknown",
-      "firstSeen": "2026-12-13T02:02:29.493Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
-      "company": "Wimex-Gruppe",
-      "title": "selbstständiger Handelsvertreter (m/w/d) Vertrieb landwirtschaftliche Software",
-      "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
-      "location": "Homeoffice",
-      "postedAt": "2026-12-12T18:31:20.000Z",
-      "description": "Die geo-konzept GmbH (ein Partnerunternehmen der Wimex Group) steht bereits seit 1992 für zuverlässige und robuste Sensorik, GPS- und GIS-Technologien für die Agrar- und Forstwirtschaft sowie die Steinindustrie. Das Unternehmen zählt zu den Marktführern im Bereich der präzisen Landwirtschaft. Dabei stehen besonders Lenk-, Sensor-, Drohnen- und digitale Managementsysteme im Vordergrund. Unser Ziel ist es, dem Kunden durch Komponenten, Sensorik, Automation und auch durch die Integration von Autonomie/Robotik die Arbeit zu erleichtern und umfassende Komplettlösungen an die Hand zu geben. Hierbei stehen der praktische Nutzen sowie die Betreuung im Vordergrund. Dies wird mit Fachwissen und Erfahrung - auch über die Grenzen der eigenen Produkte hinaus - umgesetzt. Mit cropster bringt geo-konzept nun eine eigene Produktwelt aus Hard- und Software auf den Markt, die miteinander verknüpft ist – und gleichzeitig offen für andere Systeme bleibt. Werde Teil der deutschlandweiten Bewegung, die Landwirtschaft smarter, effizienter und nachhaltiger macht – und gestalte dabei dein eigenes, flexibles Business. Deine Aufgaben: Als selbstständiger Handelsvertreter begleitest du landwirtschaftliche Betriebe in die digitale Zukunft Du unterstützt Landwirte bei der Einführung modernster Hard- und Software herstellerunabhängig Du findest passgenaue Lösungen für digitale Herausforderungen Als Tester der cropster-Lösungen bringst du deine praktischen Erfahrungen aktiv ein Dein Profil: Ob Junglandwirt, Servicetechniker oder Student- Du liebst Landwirtschaft und Technik Du interessierst dich für zukunftsweisende, moderne Software sowie deren Anwendung und möchtest andere dafür begeistern Eine Berufsausbildung oder Studium im landwirtschaftlichen/technischen Bereich sind zu deinem Vorteil Deine Vorteile: Du bestimmst Zeit, Umfang und Tempo deiner Tätigkeit, haupt- oder nebenberuflich Du gestaltest dein Angebot für deine Kunden völlig selbstständig Auf jeden deiner cropster Abschlüsse erhältst du 25 % Provision Wir stellen dir Infomaterial, Lernvideos und das geo-konzept Kundennetzwerk zur Verfügung Das erfahrene Service-Team steht dir und deinen Landwirten persönlich zur Seite, beantwortet Fragen und bietet technische Hilfe Du bist interessiert an einem flexiblen Zusatzverdienst in der digitalen Landwirtschaft? Dann bewirb dich über den Bewerben Button, per E-Mail an: oder ruf uns an unter: 0151 / 543 723 71. Weitere Informationen findest du hier: https://geo-konzept.de/lp-cropster-farmcoach/ Find more English Speaking Jobs in Germany on Arbeitnow",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "wimex-gruppe|selbststandiger handelsvertreter vertrieb landwirtschaftliche software",
+      "uid": "swisspeak-partners-gmbh|software test engineer",
       "family": "developer",
       "seniority": "unspecified",
       "scope": "unknown",
-      "firstSeen": "2026-12-13T02:02:29.493Z",
+      "firstSeen": "2026-12-14T01:56:44.806Z",
       "isNew": true
-    },
-    {
-      "source": "greenhouse",
-      "externalId": "8466471",
-      "company": "Cloudflare",
-      "title": "Customer Engineer (based in Brisbane)",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471",
-      "location": "Distributed",
-      "postedAt": "2026-12-11T00:49:46-05:00",
-      "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p> <p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><p><strong>Available Location: Brisbane</strong>, <strong>Australia</strong></p> <hr> <h3><strong>What you will do as a Customer Engineer</strong></h3> <p>The Customer Engineer (CE) is the core driver of our technical go-to-market strategy: a trusted technical advisor and primary architect of the customer journey. You will bridge the gap between technical strategy and business value—guiding enterprise clients from initial pre-sales technical validation through onboarding, deployment architecture, and full lifecycle expansion. Sitting within the GTM organization and reporting to a Customer Engineering Leader, you will not hand off your customers once an initial agreement is reached. Instead, you will operate as a quota-carrying technologist, leveraging AI-augmented workflows to eliminate administrative toil so you can focus on high-value architectural design and driving measurable business outcomes across the entire customer journey.</p> <p><strong>Key Responsibilities</strong></p> <ul> <li><strong>Technical Validation: </strong>Partner closely with Account Executives to lead technical deep-dive discovery, capture business requirements, and map complex customer infrastructure - DNS, CDN, Zero Trust, Network Security, Workers - to fit-for-purpose Cloudflare architectures and bespoke solutions. . Define, scope, success criteria, and technical evaluations plans for Proof of Concepts (PoCs) and Technical Validations. Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, and reliability challenges. Proactively address complex technical objections, security compliance questions, and edge-case architectural requirements during the sales cycle. Take accountability for a suitable solution deployment strategy (Customer, Partner or Cloudflare Professional services) being an integral part of all proposals.</li> <li><strong>Customer Adoption &amp; Value Realization: </strong>Provide oversight to technical onboarding and implementation, but not execute the implementation, serving as the primary executive and engineering contact for the customer. Design structured migration and onboarding blueprints tailored to the customer’s environment (e.g. DNS migrations, Zero Trust rollouts, WAF tuning guidance), and act as the lead consultant for customer engineering teams, walking them step-b",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "cloudflare|customer engineer",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "unknown",
-      "firstSeen": "2026-12-12T03:25:00.206Z",
-      "isNew": false
     },
     {
       "source": "ashby",
