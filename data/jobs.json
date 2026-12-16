@@ -1,37 +1,36 @@
 {
-  "generatedAt": "2026-12-15T07:42:09.676Z",
+  "generatedAt": "2026-12-16T04:45:58.987Z",
   "totals": {
-    "fetched": 4315,
+    "fetched": 4302,
     "sources": 8,
     "junior": 17,
-    "unspecified": 22,
-    "new": 7
+    "unspecified": 18,
+    "new": 2
   },
   "families": {
-    "developer": 36,
+    "qa-automation": 1,
+    "developer": 31,
     "tech-support": 3
   },
   "jobs": [
     {
-      "source": "himalayas",
-      "externalId": "https://himalayas.app/companies/capgemini-technology-services/jobs/jr-embedded-engineer-autosar-remote-aguascalientes-mx",
-      "company": "Capgemini Technology Services",
-      "title": "Jr Embedded Engineer (AUTOSAR) - Remote (Aguascalientes, MX)",
-      "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/jr-embedded-engineer-autosar-remote-aguascalientes-mx?utm_source=api",
-      "location": "Mexico",
-      "postedAt": "2026-12-15T05:14:10.000Z",
-      "description": "At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world’s most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the same. Your Role Develop and integrate embedded software components for automotive ECUs using C/C++. Configure and implement AUTOSAR Classic components, including SWCs, BSW modules, and RTE interfaces. Perform debugging, root-cause analysis, and resolution of software defects. Execute unit and integration testing, while supporting system-level validation activities. Ensure compliance with ASPICE processes, maintaining documentation, traceability, and version control best practices. Your Profile 2–3 years of experience in automotive embedded software development with strong C/C++ programming skills. Hands-on experience with AUTOSAR Classic, including SWC development, BSW configuration, RTE integration, and Diagnostics. Experience working on ADAS projects and using debugging tools such as JTAG, debuggers, and trace tools. Knowledge of software testing methodologies, defect management, and ASPICE-compliant development environments. Strong problem-solving, communication, ownership, and customer-focused mindset with the ability to work independently. Advanced English communication skills. What you'll love Contribute to building a better future for people, planet, and society. Thrive in a diverse, respectful, and inclusive environment. Access continuous learning through internal academies, certifications, and mentorship. Active employee networks promoting diversity, equity and inclusion like OutFront, CapAbility or Women@Capgemini. A culture anchored in our Fun and Team spirit values. About Capgemini Capgemini is an AI-powered global business and technology transformation partner, delivering tangible business value. We imagine the future of organizations and make it real with AI, technology and people. With our strong heritage of nearly 60 years, we are a responsible and diverse group of over 420,000 team members in more than 50 countries. We deliver end-to-end services and solutions with our deep industry expertise and strong partner ecosystem, leveraging our capabilities across strategy, technology, design, engineering and business operations. At Capgemini Mexico, we aim to attract the best talent and are committed to creating a diverse and inclusive work environment, so there is no discrimination based on race, sex, sexual orientation, gender identity or expression, or any other characteristic of a person. All applications welcome and will be considered based on merit against the job and/or experience for the position. Originally posted on Himalayas",
+      "source": "arbeitnow",
+      "externalId": "remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "company": "Customs Support Group",
+      "title": "Customs AI Integration & Automation Engineer (France)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "location": "Remote job",
+      "postedAt": "2026-12-15T18:31:30.000Z",
+      "description": "About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 15 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic growth and strategic acquisitions. Its key priorities include digital transformation, operational excellence and customer experience, all aimed at driving growth and enhancing efficiency. The Role You will take our AI stack and lead its development and customisation for the market. This is a builder and do-er role. You will design, test and implement practical and compliant agentic AI solutions on top of foundation models document understanding, classification support, retrieval over our own procedures and tariff material, and agents that carry multi-step operational work end to end. You are not being asked to train models from scratch. You are being asked to make models that already exist behave reliably enough that operations staff trust them with customs declarations, where being wrong has consequences. Working closely with Operations, Transformation, IT and Group teams, you will turn business needs into scalable solutions. Key Responsibilities • Develop and customise AI solutions for the market, from prototype through to production ownership. • Be curious and prepared to self-learn to use generative-AI to build agents that make a difference to our business • Identify automation and decision-support opportunities across customs and business processes, and size them honestly before building. • Design solutions using generative AI and large language models — retrieval, tool calling, structured extraction from customs documentation, and agentic workflows where they genuinely fit. • Own the evaluation. Define how we know a solution is working before it ships, and how we know a change has not made it worse. This is treated as core to the role, not an afterthought. • Manage pilots and implementation, and set the criteria for killing a pilot as clearly as the criteria for scaling it. • Monitor performance, inference cost, latency and business impact. • Collaborate with local teams, Group functions and technology partners. • Contribute to privacy, security and AI governance compliance, working with Group Legal and IT Security. You should understand how the EU AI Act applies to what you build, and be able to produce the documentation that goes with it. . Requirements Essential • 1-2 years AI engineering, software engineering or intelligent automation, including LLM or AI features that real users depended on. • Strong Python and SQL, with production code ownership. Not familiarity. • Demonstrable experience integrating large language models into production systems — prompt and context design, retrieval-augmented generation, structured output, and handling failure gracefully. • Practical experience with at least one major cloud AI platform (Azure AI, AWS Bedrock, or Google Vertex). • Solid full stack backend engineering fundamentals — APIs, data pipelines, testing, CI/CD. Most of this job is • Strong communication skills — you will spend real time with operations staff who are experts in customs and not in AI. • Professional fluency in English. Desirable • Evaluation engineering: building eval harnesses and regression suites for non-deterministic systems, LLM-as-judge approaches, and human-in-the-loop review design. This is the single strongest signal we look for and we will weight it heavily. • Context engineering: designing and version-controlling what a model sees — retrieval strategy, memory, tool descriptions, and policy layers that constrain what an agent is allowed to do. • Agent orchestration frameworks and standards (LangGraph, MCP, Temporal or equivalent), and experience with long-running or multi-step agent workflows. • Observability and cost control for inference at volume. What success looks like in your first year • By month three: You understand o",
       "remoteHint": true,
-      "seniorityHint": "junior",
-      "scopeHint": "latam",
       "sources": [
-        "himalayas"
+        "arbeitnow"
       ],
-      "uid": "capgemini-technology-services|jr embedded engineer",
-      "family": "developer",
+      "uid": "customs-support-group|customs ai integration automation engineer france",
+      "family": "qa-automation",
       "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-15T07:42:09.676Z",
+      "scope": "unknown",
+      "firstSeen": "2026-12-16T04:45:58.986Z",
       "isNew": true
     },
     {
@@ -357,83 +356,25 @@
   ],
   "unspecified": [
     {
-      "source": "arbeitnow",
-      "externalId": "remote-technicien-de-maintenance-irve-field-engineer-sud-est-60421",
-      "company": "Fastned",
-      "title": "Technicien de Maintenance IRVE / Field Engineer",
-      "url": "https://www.arbeitnow.fr/jobs/companies/fastned/remote-technicien-de-maintenance-irve-field-engineer-sud-est-60421",
-      "location": "Remote job",
-      "postedAt": "2026-12-15T03:31:29.000Z",
-      "description": "Rejoins une équipe pluri-disciplinaire en pleine croissance qui agit en faveur de la transition énergétique ! Fastned a déjà construit un réseau de plus de 450 stations de recharge ultra-rapide à travers l’Europe, permettant aux conducteurs de véhicules électriques de recharger leur véhicule en toute sérénité. Notre objectif ? Construire un réseau de 1000 stations de recharge rapide sur des emplacements de choix en Europe où tous les véhicules électriques peuvent se recharger. Nous trouvons, construisons, exploitons et entretenons nos propres projets. Pour cela, nous avons besoin de personnes motivées qui sont prêtes à apprendre et à se dépasser ! À quoi ressemble ce poste ? En tant que Technicien de Maintenance IRVE / Field Engineer, tu rejoins l’équipe Field Operations chargée d’opérer et maintenir les stations en France, Espagne et Italie. Tu assures la maintenance de nos infrastructures électriques de recharge sur ton périmètre, à savoir le quart Sud-Est de la France et l’Italie. Des déplacements occasionnels dans le reste de la France ou en Espagne peuvent également être à prévoir si besoin. Tu travailleras au bon fonctionnement de nos bornes de recharge rapide DC, mais aussi d'autres équipements et systèmes présents dans nos stations comme les caméras, systèmes solaires, éclairage, transformateurs, infrastructures civiles, etc. Tu prends part à la mise en service de nouvelles stations afin de garantir le niveau de qualité attendu. Ton travail a un impact direct sur la performance de notre réseau, contribuant à la fiabilité de l'expérience de recharge chez Fastned. Tes missions au quotidien : Organisation : Établis et ajuste ton planning en fonction des priorités qui peuvent évoluer au quotidien. Travaille main dans la main avec les autres membres de l’équipe Opérations afin d’anticiper tes besoins, partager tes expériences et bonnes pratiques, etc. Interventions sur site : Déplace-toi sur nos stations pour effectuer des interventions sur site et réparer ou remplacer les équipements défectueux (maintenance corrective). Inspections proactives : Réalise des inspections régulières de nos stations pour anticiper d’éventuels problèmes à venir (maintenance préventive). Évaluation et reporting : Identifie et signale toute déviance que tu n’es pas en mesure de régler toi-même lors de ta visite. Documentation et suivi : Assure-toi du suivi de toutes tes interventions dans nos systèmes, réalise le suivi de ton stock de pièces détachées et outils. Expansion / Amélioration de stations existantes : Participe à divers projets ayant pour but l’amélioration de nos stations (ajout de nouvelles bornes, par exemple). Commissioning et ouverture de nouvelles stations : Participe à la mise en service de nouvelles stations, identifie les déviances de qualité, travaille main dans la main avec l’équipe construction afin d’obtenir les meilleurs résultats. Amélioration continue : Partage tes observations terrain et tes idées afin d’optimiser nos processus et manières de travailler. Dans ce rôle, tu appartiens à l’équipe Field Operations France-Espagne-Italie, sous la responsabilité du Field Operations Manager, et tu travailles en étroite collaboration avec les membres de l'équipe centrale Network Operations basée à Amsterdam. Qui recherchons-nous ? Nous recherchons une personne ayant un profil technique, qui détient un diplôme dans le domaine de l’électricité, et qui a une bonne connaissance des règles et régulations actuelles dans ce domaine. Tu es proactif(ve), autonome et ton profil correspond aux critères suivants : Tu as un permis de conduire valide Tu aimes sillonner les routes à bord de ton utilitaire électrique de fonction pour intervenir sur nos stations Tu es habilité(e) pour travailler sur des installations électriques BT/HT Tu es flexible quant à tes horaires de travail Tu as un niveau d’anglais professionnel, l’italien est un plus Tu es un(e) problem-solver dans l’âme Tu es ouvert(e) à réaliser des déplacements réguliers dans le nord d",
+      "source": "jobicy",
+      "externalId": "169229",
+      "company": "Silver.dev",
+      "title": "Fuse - AI Engineer, People Operations",
+      "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+      "location": "LATAM",
+      "postedAt": "2026-12-15T13:44:34.000Z",
+      "description": "About Fuse We are building the AI-native Loan Origination System (LOS), made for automation. Backed by top-tier Series A investors, with over $25M raised and headquartered in New York City, we partner with US finance companies, credit unions, and banks to transform their lending operations. Our remote-first team spans the Americas, with hubs in Colombia and Argentina. We are united by one mission: to redefine the lending experience through intelligent automation and an exceptional borrower journey. Location: Remote — LATAM Contract: Full-time (B2B contractor) Team: People Operations Reports to: Head of People Operations Build the AI agents, automations and integrations that run People Operations at Fuse, so a small team can hire, onboard and grow our people as fast as the company grows. The Role People Operations makes sure every team at Fuse has the right person at the right time, and that each new person gets up to speed fast. Today that work runs across several platforms: Pipol for hiring, Fuse Academy for onboarding, and our platforms for performance, events and time off. Your job is to turn them into one AI-driven system. You design the agents, connect the platforms through APIs and MCP, and decide how much of the work runs on its own. You own how well those agents perform, not only whether they run. This is an AI engineering role, embedded in People Operations. You do not run interviews, fill vacancies, organize events or build Fuse's core product. The People team and the hiring managers make the decisions about people; you make sure the system gives them everything they need and that the process runs without manual work. What You Will Own The People platforms. Pipol, Fuse Academy and the performance, events and time-off platforms work as one system, with clear data, roles and permissions. The integrations. You connect the platforms with each other and with the tools around them (Willo, Fireflies, Apollo, Slack, Gmail and Calendar), so information flows from the first contact to onboarding without copying it by hand. The automations and agents. You build, run and improve the AI agents and automations that remove manual work: CV screening and profile validation, interview and video analysis, emails and reminders by stage, onboarding flows, pulse surveys, and time-off requests with their coverage plan. Security and data quality. You protect sensitive candidate and employee data, with clear permissions and in line with Compliance and SOC 2. You detect incomplete or outdated records and make the fix part of the process. Documentation. How each platform, integration and agent works, so the system does not depend on you and others can extend it. Support to the team. You answer the technical questions of the People team and the hiring managers about the People platforms. Agent quality and roadmap. You keep the agents current: you move them to newer models as they come out, measure their output against real decisions (for example, how well AI candidate scores match who gets hired), and extend the system with new data, flows and agents as the business changes. How Success Is Measured One connected system. The People platforms share data and hand off work to each other, with no information copied by hand between them. Less manual work. Every quarter, more of the repetitive work of the People team runs through automations and agents. Reliable data. People data is available through MCP, so leadership can build and iterate OKR dashboards with Claude and trust the numbers without checking them by hand. Adoption. The People team and the hiring managers use the platforms every day, because they make their work easier. Team leverage. The People team spends its time on people and culture, and Fuse grows without adding more people to People Ops. What We Are Looking For You build with AI every day. You design and ship LLM agents with Claude, GPT or similar, connected to real systems through APIs and MCP. You know prompt design, tool use, st",
       "remoteHint": true,
+      "seniorityHint": null,
+      "scopeHint": "latam",
       "sources": [
-        "arbeitnow"
+        "jobicy"
       ],
-      "uid": "fastned|technicien de maintenance irve field engineer",
+      "uid": "silver-dev|fuse ai engineer people operations",
       "family": "developer",
       "seniority": "unspecified",
-      "scope": "unknown",
-      "firstSeen": "2026-12-15T07:42:09.676Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-      "company": "ACT DIGITAL Deutschland GmbH",
-      "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-      "location": "Remote (Deutschland)",
-      "postedAt": "2026-12-15T03:12:48.000Z",
-      "description": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Für den Betrieb einer geschäftskritischen Plattform der Bundesverwaltung bauen wir ab Januar 2027 ein eigenes Team aus fünf DevOps Engineers und einer Teamleitung auf. Du hältst eine produktive Kubernetes-Plattform stabil und sicher und gehst perspektivisch den Wechsel auf Red Hat OpenShift mit. Eckdaten: Start: ab Januar 2027, das Team wächst schrittweise Anstellung: Vollzeit, unbefristete Festanstellung Arbeitsort: 100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich Servicezeiten: derzeit Mo–Fr, 8–16 Uhr. Innerhalb der nächsten zwölf Monate wird der Betrieb auf 24/7 mit Rufbereitschaft im Team ausgebaut. Sprache: Deutsch fließend (mindestens C1) Voraussetzungen: Wohnsitz in Deutschland, aktuelles polizeiliches Führungszeugnis vor Arbeitsantritt und Bereitschaft zur erweiterten Sicherheitsüberprüfung mit Sabotageschutz (SÜ2-S). Wir leiten sie nach Vertragsunterzeichnung ein, zum Start muss sie noch nicht vorliegen. Deine Aufgaben Du betreibst und überwachst die Kubernetes-Plattform mit Clustern, Nodes, Container-Registry und Add-ons. Du planst Updates und Sicherheitspatches und setzt sie in Wartungsfenstern um, mit Tests und Rückfallplan. Du analysierst Störungen, bearbeitest Incidents und Problems bis zur Ursache und stimmst dich mit Applikationsbetrieb, Kunde und Herstellern ab. Du setzt Plattformänderungen nach den Vorgaben von Kunde und Security um und bewertest vorher das Risiko. Du bewertest Schwachstellen, prüfst Berechtigungen und verwaltest Zertifikate und Secrets. Du behältst Verfügbarkeit, Auslastung und Kapazität im Blick und bereitest Skalierung vor, bevor es eng wird. Du bearbeitest Service Requests gemeinsam mit ITSM, Security und Infrastruktur. Du überwachst Backups und testest Wiederherstellungen regelmäßig. Du pflegst Runbooks, Betriebsdokumentation und Architekturübersichten und gibst dein Wissen im Team weiter. ​​​​ Dein Profil Praktische Erfahrung im Betrieb Kubernetes-basierter Plattformen und containerisierter Anwendungen, nicht nur aus Schulungen Sichere Kubernetes-Administration und Fehleranalyse sowie gute Linux-Kenntnisse GitOps mit Git, Helm und Argo CD, dazu CI/CD und Infrastructure as Code Monitoring und Logging, etwa mit Prometheus, Grafana, Checkmk oder Logstash Grundlagen in Netzwerk, Storage und Plattform-Security: DNS, Ingress, Persistent Volumes, RBAC, Secrets, Zertifikate Routine in Incident-, Problem- und Change-Prozessen und eine eigenständige, kundenorientierte Arbeitsweise mit sauberer Dokumentation Nice to have Erfahrung mit Red Hat OpenShift Shell-Scripting sowie Python oder eine vergleichbare Sprache Erfahrung mit Harbor, GitHub, Jira und Confluence Erfahrung mit Backup- und Restore-Konzepten Erfahrung im öffentlichen Sektor oder in 24/7-Betriebsmodellen Du bringst nicht jeden Punkt mit? Bewirb dich trotzdem, wenn der Betrieb von Kubernetes-Plattformen dein Kern ist. Den Rest lernst du bei uns im Team.Du hast schon ein Betriebsteam fachlich geführt? Dann sprich uns auch auf die Rolle als Teamlead an. Find Jobs in Germany on Arbeitnow",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "act-digital-deutschland-gmbh|devops engineer kubernetes openshift betrieb offentlicher sektor 100 in deutschland",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "unknown",
-      "firstSeen": "2026-12-15T07:42:09.676Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-      "company": "ACT DIGITAL Deutschland GmbH",
-      "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-      "location": "Remote (Deutschland)",
-      "postedAt": "2026-12-15T03:12:48.000Z",
-      "description": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Auf einer zentralen KI-Plattform der Bundesverwaltung nutzen Behörden generative KI-Anwendungen in einer sicheren Umgebung. Für 2027 suchen wir zwei DevOps Engineers, die das Plattformteam verstärken. Du sorgst dafür, dass KI-Anwendungen automatisiert, sicher und skalierbar bereitgestellt und betrieben werden. Eckdaten: Start: 2027, frühestmöglich Anstellung: Vollzeit, unbefristete Festanstellung Arbeitsort: 100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich Sprache: Deutsch fließend (mindestens C1) Voraussetzungen: Wohnsitz in Deutschland, aktuelles polizeiliches Führungszeugnis vor Arbeitsantritt und Bereitschaft zur erweiterten Sicherheitsüberprüfung (SÜ2), die wir nach Vertragsunterzeichnung einleiten. Deine Aufgaben Du baust und betreibst CI/CD-Pipelines für KI-Anwendungen, etwa mit GitLab CI/CD oder Jenkins. Du automatisierst Infrastruktur und Konfiguration mit Terraform, OpenTofu und Ansible. Du betreibst containerisierte Anwendungen auf Kubernetes und OpenShift und skalierst sie mit Auto-Scaling und Lastverteilung. Du unterstützt bei der Bereitstellung und Skalierung von KI-Modellen. Du entwickelst Datenpipelines und ETL-Prozesse für SQL- und NoSQL-Datenbanken und Data Lakes. Du richtest Monitoring und Logging ein und wertest es aus, etwa mit Prometheus, Grafana und dem ELK Stack. Du setzt Security Best Practices und Compliance-Vorgaben in Netzwerk und Plattform um. Du arbeitest eng mit Entwicklung, Betrieb und Fachbereichen zusammen und löst komplexe technische Probleme strukturiert. ​​​​ Dein Profil Erfahrung als DevOps Engineer, Platform Engineer oder in einer vergleichbaren Rolle Container und Orchestrierung mit Docker und Kubernetes oder OpenShift Infrastructure as Code mit Terraform, OpenTofu oder Ansible CI/CD-Pipelines mit GitLab CI/CD oder Jenkins und sicherer Umgang mit Git Scripting mit Bash oder PowerShell und Programmierkenntnisse in Python, Go oder Java Monitoring mit Prometheus, Grafana oder dem ELK Stack und Grundkenntnisse in Netzwerksicherheit Nice to have Grundlagen in KI und Machine Learning, etwa mit TensorFlow, PyTorch oder scikit-learn Erfahrung mit der Bereitstellung von KI-Modellen im produktiven Betrieb Erfahrung mit cloudbasierten KI-Services Erfahrung mit Datenbanken wie PostgreSQL, Oracle oder NoSQL und mit Datenpipelines Erfahrung im öffentlichen Sektor Du bringst nicht jeden Punkt mit? Bewirb dich trotzdem, wenn Automatisierung und Plattformbetrieb dein Kern sind. Den KI-Teil lernst du bei uns im Team. Find more English Speaking Jobs in Germany on Arbeitnow",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "act-digital-deutschland-gmbh|devops engineer ki plattform offentlicher sektor 100 in deutschland",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "unknown",
-      "firstSeen": "2026-12-15T07:42:09.676Z",
-      "isNew": true
-    },
-    {
-      "source": "greenhouse",
-      "externalId": "8473213",
-      "company": "Cloudflare",
-      "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213",
-      "location": "Distributed",
-      "postedAt": "2026-12-14T13:50:44-05:00",
-      "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p> <p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><p><strong>Available Location - UK, Portugal, UAE and Netherlands </strong></p> <p><strong>Role Summary</strong></p> <p>As a Forward Deployed Engineer (FDE) at Cloudflare, you will serve as a senior technical expert and advisor for our most strategic and complex customers. This role balances deep technical expertise with hands-on, onsite engagement, where you will architect solutions, optimize performance, and drive business success by helping customers maximize the value of Cloudflare’s platform. You will collaborate cross-functionally with Sales, Support, Product, and Engineering to advocate for customer needs and influence our product roadmap. We are looking for a seasoned technologist who thrives on solving real-world challenges and acting as a trusted advisor within our customers' unique environments.</p> <p><strong>Role Responsibilities</strong></p> <ul> <li>Serve as a trusted advisor to key enterprise customers, providing strategic recommendations and technical insights to drive success with Cloudflare’s solutions, specifically Workers and Workers AI platforms.</li> <li>Lead architectural discussions, design sessions, and solution reviews to ensure the optimal application of Cloudflare’s offerings in customer environments.</li> <li>Diagnose complex technical issues and deliver effective, strategic solutions in close collaboration with support and product teams.</li> <li>Manage and navigate complex configurations, utilizing Infrastructure as Code (Terraform) to ensure operational stability for customers.</li> <li>Partner with Sales, Customer Success, Support, Partners, Product Management, and Engineering to ensure customer insights directly influence the product roadmap and enhance the overall experience.</li> <li>Advise customers on industry best practices for security, network optimization, scalability, and performance tuning tailored to their specific operational needs.</li> <li>Stay current with industry trends and evolving Cloudflare solutions to provide forward-thinking guidance and configuration enhancements.</li> </ul> <p><strong>Role Requirements (Must-Have Skills)</strong></p> <ul> <li>In Depth Experience in a technical customer-facing role such as Solutions Architect or Technical Account Manager, ideally within cloud networking, security, or web infrastructure.</li> <li>Extensive knowledge of Cloudflare’s Application and Security portfolio (DN",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "cloudflare|forward deployed engineer professional services zero trust cf1",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "unknown",
-      "firstSeen": "2026-12-15T07:42:09.676Z",
+      "scope": "latam",
+      "firstSeen": "2026-12-16T04:45:58.986Z",
       "isNew": true
     },
     {
@@ -454,7 +395,7 @@
       "seniority": "unspecified",
       "scope": "unknown",
       "firstSeen": "2026-12-15T07:42:09.676Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "greenhouse",
@@ -474,26 +415,6 @@
       "seniority": "unspecified",
       "scope": "unknown",
       "firstSeen": "2026-12-15T07:42:09.676Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "remote-software-test-engineer-bern-347797",
-      "company": "SwissPeak Partners GmbH",
-      "title": "Software Test Engineer",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
-      "location": "Remote job",
-      "postedAt": "2026-12-14T00:31:34.000Z",
-      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform Sehr gutes Deutsch und fliessendes Englisch Nice-to-have Anforderungen ISTQB Zertifizierung Kenntnisse in Power Platform oder Azure Das erwartet dich Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeitest Flache Hierarchien Grosszügige Weiterbildungsförderung Halbtax, Gesundheitsangebote, gemeinsame Anlässe Interessiert an weiteren Informationen? Melde dich gerne unter Find more English Speaking Jobs in Switzerland on Arbeitnow",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "swisspeak-partners-gmbh|software test engineer",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "unknown",
-      "firstSeen": "2026-12-14T01:56:44.806Z",
       "isNew": false
     },
     {
