@@ -1,36 +1,59 @@
 {
-  "generatedAt": "2026-12-16T04:45:58.987Z",
+  "generatedAt": "2026-12-16T19:56:26.523Z",
   "totals": {
-    "fetched": 4302,
+    "fetched": 4306,
     "sources": 8,
-    "junior": 17,
-    "unspecified": 18,
-    "new": 2
+    "junior": 18,
+    "unspecified": 17,
+    "new": 3
   },
   "families": {
-    "qa-automation": 1,
-    "developer": 31,
+    "developer": 32,
     "tech-support": 3
   },
   "jobs": [
     {
-      "source": "arbeitnow",
-      "externalId": "remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "company": "Customs Support Group",
-      "title": "Customs AI Integration & Automation Engineer (France)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "location": "Remote job",
-      "postedAt": "2026-12-15T18:31:30.000Z",
-      "description": "About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 15 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic growth and strategic acquisitions. Its key priorities include digital transformation, operational excellence and customer experience, all aimed at driving growth and enhancing efficiency. The Role You will take our AI stack and lead its development and customisation for the market. This is a builder and do-er role. You will design, test and implement practical and compliant agentic AI solutions on top of foundation models document understanding, classification support, retrieval over our own procedures and tariff material, and agents that carry multi-step operational work end to end. You are not being asked to train models from scratch. You are being asked to make models that already exist behave reliably enough that operations staff trust them with customs declarations, where being wrong has consequences. Working closely with Operations, Transformation, IT and Group teams, you will turn business needs into scalable solutions. Key Responsibilities • Develop and customise AI solutions for the market, from prototype through to production ownership. • Be curious and prepared to self-learn to use generative-AI to build agents that make a difference to our business • Identify automation and decision-support opportunities across customs and business processes, and size them honestly before building. • Design solutions using generative AI and large language models — retrieval, tool calling, structured extraction from customs documentation, and agentic workflows where they genuinely fit. • Own the evaluation. Define how we know a solution is working before it ships, and how we know a change has not made it worse. This is treated as core to the role, not an afterthought. • Manage pilots and implementation, and set the criteria for killing a pilot as clearly as the criteria for scaling it. • Monitor performance, inference cost, latency and business impact. • Collaborate with local teams, Group functions and technology partners. • Contribute to privacy, security and AI governance compliance, working with Group Legal and IT Security. You should understand how the EU AI Act applies to what you build, and be able to produce the documentation that goes with it. . Requirements Essential • 1-2 years AI engineering, software engineering or intelligent automation, including LLM or AI features that real users depended on. • Strong Python and SQL, with production code ownership. Not familiarity. • Demonstrable experience integrating large language models into production systems — prompt and context design, retrieval-augmented generation, structured output, and handling failure gracefully. • Practical experience with at least one major cloud AI platform (Azure AI, AWS Bedrock, or Google Vertex). • Solid full stack backend engineering fundamentals — APIs, data pipelines, testing, CI/CD. Most of this job is • Strong communication skills — you will spend real time with operations staff who are experts in customs and not in AI. • Professional fluency in English. Desirable • Evaluation engineering: building eval harnesses and regression suites for non-deterministic systems, LLM-as-judge approaches, and human-in-the-loop review design. This is the single strongest signal we look for and we will weight it heavily. • Context engineering: designing and version-controlling what a model sees — retrieval strategy, memory, tool descriptions, and policy layers that constrain what an agent is allowed to do. • Agent orchestration frameworks and standards (LangGraph, MCP, Temporal or equivalent), and experience with long-running or multi-step agent workflows. • Observability and cost control for inference at volume. What success looks like in your first year • By month three: You understand o",
+      "source": "jobicy",
+      "externalId": "169465",
+      "company": "Oowlish Technology",
+      "title": "Azure Cloud Engineer",
+      "url": "https://jobicy.com/jobs/169465-azure-cloud-engineer",
+      "location": "Brazil",
+      "postedAt": "2026-12-16T10:46:13.000Z",
+      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role: We are looking for an experienced Azure Cloud Engineer with strong hands-on expertise in Microsoft Azure infrastructure, cloud administration, and cloud operations to support the administration, maintenance, and continuous improvement of enterprise cloud environments within the Financial Services industry. In this role, you will be responsible for deploying, configuring, monitoring, and maintaining Azure infrastructure and services across compute, networking, storage, identity, security, and governance. You will collaborate with globally distributed Cloud Engineering, Architecture, Security, Networking, DevOps, and Application Development teams to ensure the availability, performance, security, and reliability of cloud-based infrastructure and production applications. The ideal candidate has a strong foundation in Microsoft Azure administration, infrastructure troubleshooting, cloud monitoring, and automation, with the ability to work effectively in complex enterprise environments and communicate directly with U.S.-based technical and business stakeholders. Key Responsibilities: Support the administration, operation, maintenance, and continuous improvement of Microsoft Azure cloud environments. Deploy, configure, monitor, and maintain Azure infrastructure and services across compute, networking, storage, identity, and monitoring. Monitor cloud infrastructure availability, performance, security, and capacity. Troubleshoot Azure infrastructure, network connectivity, access management, performance, and production issues. Support identity and access management using Microsoft Entra ID, Role-Based Access Control (RBAC), and related Azure capabilities. Support Azure governance, security, monitoring, backup, recovery, and operational best practices. Assist with infrastructure automation using PowerShell, Azure CLI, and Infrastructure as Code technologies. Collaborate with Cloud Engineering, Architecture, Security, Networking, DevOps, Application Development, and Operations teams. Support production applications and technology systems hosted within Microsoft Azure. Participate in cloud migration, modernization, automation, and infrastructure optimization initiatives. Create and maintain technical documentation, operational procedures, and infrastructure guidelines. Participate in incident, problem, change, and release management activities. Collaborate with U.S.-based technical and business stakeholders to understand requirements and deliver reliable cloud solutions. Contribute to secure, scalable, resilient, and cost-effective Azure environments supporting enterprise Financial Services operations. Requirements: 3+ years of professional experience in Cloud Infrastructure, Cloud Operations, Azure Administration, Infrastructure Support, or related areas. Hands-on experience administering, supporting, and maintaining Microsoft Azure environments. Strong working knowledge of Azure compute, networking, storage, identity and access management, monitoring, security, and governance. Experience troubleshooting cloud infrastructure, connectivity, access, performance, ",
       "remoteHint": true,
+      "seniorityHint": null,
+      "scopeHint": "latam",
       "sources": [
-        "arbeitnow"
+        "jobicy"
       ],
-      "uid": "customs-support-group|customs ai integration automation engineer france",
-      "family": "qa-automation",
+      "uid": "oowlish-technology|azure cloud engineer",
+      "family": "developer",
       "seniority": "junior",
-      "scope": "unknown",
-      "firstSeen": "2026-12-16T04:45:58.986Z",
+      "scope": "latam",
+      "firstSeen": "2026-12-16T19:56:26.522Z",
+      "isNew": true
+    },
+    {
+      "source": "jobicy",
+      "externalId": "169455",
+      "company": "Oowlish Technology",
+      "title": "AWS Cloud Engineer",
+      "url": "https://jobicy.com/jobs/169455-aws-cloud-engineer",
+      "location": "Brazil",
+      "postedAt": "2026-12-16T10:44:49.000Z",
+      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role: We are looking for an experienced AWS Cloud Engineer with strong hands-on expertise in Amazon Web Services (AWS), cloud infrastructure administration, and cloud operations to support the administration, maintenance, and continuous improvement of enterprise cloud environments within the Financial Services industry. In this role, you will be responsible for deploying, configuring, monitoring, and maintaining AWS infrastructure and services across compute, networking, storage, identity, security, and monitoring. You will collaborate with globally distributed Cloud Engineering, Architecture, Security, Networking, DevOps, and Application Development teams to ensure the availability, performance, security, and reliability of cloud infrastructure and business-critical applications. The ideal candidate has a strong foundation in AWS infrastructure administration, cloud monitoring, production troubleshooting, and infrastructure automation, with the ability to work effectively in complex enterprise environments and communicate directly with U.S.-based technical and business stakeholders. Key Responsibilities: Support the administration, operation, maintenance, and continuous improvement of AWS cloud environments. Deploy, configure, monitor, and maintain AWS infrastructure and services across compute, networking, storage, identity, security, and monitoring. Administer and support core AWS services, including EC2, S3, VPC, IAM, CloudWatch, RDS, Elastic Load Balancing, Route 53, and related services. Monitor cloud infrastructure availability, performance, capacity, and security. Troubleshoot AWS infrastructure, network connectivity, access management, performance, and production issues. Support identity and access management using AWS IAM roles, policies, and permissions. Assist with AWS governance, security, monitoring, backup, recovery, and operational best practices. Support infrastructure automation using Terraform, AWS CloudFormation, AWS CLI, and scripting technologies. Collaborate with Cloud Engineering, Architecture, Security, Networking, DevOps, Application Development, and Operations teams. Support production applications and business-critical workloads hosted within AWS. Participate in cloud migration, modernization, automation, and infrastructure optimization initiatives. Create and maintain technical documentation, runbooks, and operational procedures. Participate in incident, problem, change, and release management activities. Support high availability, backup, disaster recovery, and business continuity requirements. Collaborate with U.S.-based technical and business stakeholders to understand requirements and deliver reliable cloud solutions. Contribute to secure, scalable, resilient, and cost-effective AWS environments supporting enterprise Financial Services operations. Requirements: 3+ years of professional experience in Cloud Infrastructure, Cloud Operations, AWS Administration, Infrastructure Support, or related areas. Hands-on experience administering, supporting, and maintaining AWS cloud environments. Strong working knowledge of AWS compute",
+      "remoteHint": true,
+      "seniorityHint": null,
+      "scopeHint": "latam",
+      "sources": [
+        "jobicy"
+      ],
+      "uid": "oowlish-technology|aws cloud engineer",
+      "family": "developer",
+      "seniority": "junior",
+      "scope": "latam",
+      "firstSeen": "2026-12-16T19:56:26.522Z",
       "isNew": true
     },
     {
@@ -356,25 +379,23 @@
   ],
   "unspecified": [
     {
-      "source": "jobicy",
-      "externalId": "169229",
-      "company": "Silver.dev",
-      "title": "Fuse - AI Engineer, People Operations",
-      "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
-      "location": "LATAM",
-      "postedAt": "2026-12-15T13:44:34.000Z",
-      "description": "About Fuse We are building the AI-native Loan Origination System (LOS), made for automation. Backed by top-tier Series A investors, with over $25M raised and headquartered in New York City, we partner with US finance companies, credit unions, and banks to transform their lending operations. Our remote-first team spans the Americas, with hubs in Colombia and Argentina. We are united by one mission: to redefine the lending experience through intelligent automation and an exceptional borrower journey. Location: Remote — LATAM Contract: Full-time (B2B contractor) Team: People Operations Reports to: Head of People Operations Build the AI agents, automations and integrations that run People Operations at Fuse, so a small team can hire, onboard and grow our people as fast as the company grows. The Role People Operations makes sure every team at Fuse has the right person at the right time, and that each new person gets up to speed fast. Today that work runs across several platforms: Pipol for hiring, Fuse Academy for onboarding, and our platforms for performance, events and time off. Your job is to turn them into one AI-driven system. You design the agents, connect the platforms through APIs and MCP, and decide how much of the work runs on its own. You own how well those agents perform, not only whether they run. This is an AI engineering role, embedded in People Operations. You do not run interviews, fill vacancies, organize events or build Fuse's core product. The People team and the hiring managers make the decisions about people; you make sure the system gives them everything they need and that the process runs without manual work. What You Will Own The People platforms. Pipol, Fuse Academy and the performance, events and time-off platforms work as one system, with clear data, roles and permissions. The integrations. You connect the platforms with each other and with the tools around them (Willo, Fireflies, Apollo, Slack, Gmail and Calendar), so information flows from the first contact to onboarding without copying it by hand. The automations and agents. You build, run and improve the AI agents and automations that remove manual work: CV screening and profile validation, interview and video analysis, emails and reminders by stage, onboarding flows, pulse surveys, and time-off requests with their coverage plan. Security and data quality. You protect sensitive candidate and employee data, with clear permissions and in line with Compliance and SOC 2. You detect incomplete or outdated records and make the fix part of the process. Documentation. How each platform, integration and agent works, so the system does not depend on you and others can extend it. Support to the team. You answer the technical questions of the People team and the hiring managers about the People platforms. Agent quality and roadmap. You keep the agents current: you move them to newer models as they come out, measure their output against real decisions (for example, how well AI candidate scores match who gets hired), and extend the system with new data, flows and agents as the business changes. How Success Is Measured One connected system. The People platforms share data and hand off work to each other, with no information copied by hand between them. Less manual work. Every quarter, more of the repetitive work of the People team runs through automations and agents. Reliable data. People data is available through MCP, so leadership can build and iterate OKR dashboards with Claude and trust the numbers without checking them by hand. Adoption. The People team and the hiring managers use the platforms every day, because they make their work easier. Team leverage. The People team spends its time on people and culture, and Fuse grows without adding more people to People Ops. What We Are Looking For You build with AI every day. You design and ship LLM agents with Claude, GPT or similar, connected to real systems through APIs and MCP. You know prompt design, tool use, st",
+      "source": "arbeitnow",
+      "externalId": "data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+      "company": "nowon AG",
+      "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
+      "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+      "location": "Lucerne",
+      "postedAt": "2026-12-16T12:32:03.000Z",
+      "description": "Data & ML Engineer About nowon We're nowon AG , an early-stage Swiss deep-tech startup backed by Innosuisse and leading music industry investors. Our mission is to reimagine how music usage is identified, reported, and attributed, enabling greater transparency, efficiency, and fairness across the music industry through our in-house AI technology and B2B products. We're a small, ambitious, interdisciplinary team of live music professionals, product builders, music AI researchers, and engineers, working remotely across Europe. Together, we combine deep R&D with real-world product expertise to solve meaningful challenges in the music industry. Your Role We're looking for a curious and ambitious Data & ML Engineer who's excited to work at the intersection of data engineering, machine learning, and music technology. You'll work with complex and fragmented music industry data, tackling challenges around data integration, quality, and consistency while building scalable solutions that power our products. As part of a small, interdisciplinary team, you'll have the freedom to explore new ideas, shape technical decisions, and take ownership of solutions from concept to production. Tasks Your responsibilities Design, build, and scale reliable data architectures and pipelines. Develop solutions for integrating, processing, and managing complex music industry data. Address challenges related to fragmented data sources, inconsistent metadata, and data quality. Develop and integrate machine learning and AI-powered solutions into our products. Explore new technologies and approaches to solve complex data and engineering challenges. Turn promising ideas and research into practical, scalable production solutions. Collaborate closely with our engineering, research, and product teams. Contribute directly to our technology, product, and culture. Requirements You'll be great at this if you Have strong software engineering skills, particularly in Python and SQL. Have hands-on experience with data engineering, databases, data modelling, and data pipelines. Have practical experience working with music industry data and understand the challenges associated with fragmented data sources and inconsistent metadata. Have hands-on experience with machine learning and applied AI. Combine an architectural mindset with a pragmatic, hands-on approach to building solutions. Are curious, creative, and motivated to explore new approaches and technologies. Think in product outcomes, not just implementation. Work autonomously, take ownership, communicate clearly, and enjoy collaborating within a small, ambitious team. Understand how to build reliable, maintainable, and well-tested production systems. Bonus points Experience working with large-scale music catalogues or music metadata systems. Experience building and deploying ML-powered applications in production. Familiarity with cloud infrastructure and distributed systems. Experience bringing research or experimental technologies into real-world applications. Passion for music, audio technology, or the live entertainment industry. Note: We don't expect you to tick every single box. If you bring strong engineering fundamentals, relevant music industry data experience, and the curiosity and drive to grow with us, we'd love to hear from you. Benefits Impact: Build foundational technology that improves transparency and fairness in the music industry while shaping our architecture, product, and culture. Flexibility: Fully remote, worldwide. Ownership: The trust and freedom to explore ideas, make decisions, and take responsibility. Growth: A clear path to senior or lead roles as we scale. Comp & equity: Competitive salary + stock options. Learning: Work alongside experienced music AI researchers, engineers, and product builders, combining deep research with real-world applications. Culture: Deep-tech, builder mindset, high trust, low ego. If building at the intersection of Data × AI × Music excites you, we'd love to talk",
       "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
       "sources": [
-        "jobicy"
+        "arbeitnow"
       ],
-      "uid": "silver-dev|fuse ai engineer people operations",
+      "uid": "nowon-ag|data ml engineer music data infrastructure intelligence",
       "family": "developer",
       "seniority": "unspecified",
-      "scope": "latam",
-      "firstSeen": "2026-12-16T04:45:58.986Z",
+      "scope": "unknown",
+      "firstSeen": "2026-12-16T19:56:26.522Z",
       "isNew": true
     },
     {
@@ -531,26 +552,6 @@
         "ashby"
       ],
       "uid": "supabase|software engineer turso",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "ashby",
-      "externalId": "b65287c7-2071-4bc6-8717-58c090e2a372",
-      "company": "supabase",
-      "title": "SDK Engineer - Python",
-      "url": "https://jobs.ashbyhq.com/supabase/b65287c7-2071-4bc6-8717-58c090e2a372",
-      "location": "Remote, Global",
-      "postedAt": "2026-10-16T15:41:37.459+00:00",
-      "description": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We're looking for a SDK Engineer - Python to join our SDK team and own how developers talk to Supabase from Python. You'll work closely with the rest of the SDK team, our Auth, Realtime, Storage, PostgREST, Functions, CLI and Docs teams, and the open-source community, helping us make the Python SDK a library Python developers genuinely enjoy using. Python developers reach Supabase from backend services, data pipelines, notebooks, and a growing number of AI agents and agent frameworks. The Python SDK is how all of them talk to the platform: database queries, auth, storage, realtime and edge functions, in both sync and async flavors. This is a library-authoring role, and the work happens in the open: public repos, public issue trackers, and API decisions whose consequences last for years. If you get satisfaction from a type checker that catches the bug before your users do, from an async client that cleans up after itself, and from an issue tracker that isn't a graveyard, you'll like it here. This role is ideal for someone who thrives in async, fast-paced environments and is excited about building developer tools that scale to millions. WHAT YOU'LL BE RESPONSIBLE FOR - Build and evolve our Python SDK across database, auth, storage, realtime and functions, with both sync and async APIs that feel natural in Python. - Start new things. Alongside the maintenance work, find what's missing, make the case for it, and build it. Nobody will hand you the list. - Work in the open. Triage inbound issues, review and shepherd outside contributions, keep CI and release automation healthy, and hold a clear, kind line on scope. - Own the typing experience. Make the SDK fully typed and checker-friendly, so autocomplete and static analysis stay correct in real codebases. - Keep us honest across environments. Multiple Python versions, sync and async frameworks, workers, serverless and notebooks — with dependency ranges that don't fight our users' projects. Test it, don't assume it. - Work on realtime. Long-lived websocket connections, reconnection, and subscription and presence semantics. - Track the platform. When auth, realtime, storage, postgrest or edge functions ship a change, make sure the SDK reflects it, and that we say so in the changelog. - Design in public. Write the RFCs, migration guides, release notes and docs. Treat a breaking change as a deprecation path plus a migration story, not a version bump. - Make our SDK legible to AI coding agents, which are now a major consumer of it. YOU MIGHT BE A GOOD FIT IF YOU - Know modern Python typing deeply. You use generics, protocols, overloads and TypedDict as design tools, run strict type checking, and fix type errors without reaching for Any. - Have authored or maintained a published library with a public API and users outside your own company. You know what it costs to change something people depend on. - Know the maintainer side of open source. Issue triage at volume, reviewing outside PRs, release automation, changelogs and semver, security reports, and saying no to a feature request without losing the person who asked. - Are fluent in asyncio and have opinions on how a library should serve both sync and async callers. - Know Python packaging for libraries: pyproject.toml, wheels, modern tooling, version support policy, and why libraries shouldn't pin their dependencies tightly. - Test as a habit: unit, type-level and end-to-end against a real stack. Every fix comes with a regression test. - Write well. Design docs, changelogs and issue replies are a large part of the output here, much of it public, and we're async by default. - Have real autonomy: you find the important work, scope it, ship it, and say",
-      "remoteHint": true,
-      "sources": [
-        "ashby"
-      ],
-      "uid": "supabase|sdk engineer python",
       "family": "developer",
       "seniority": "unspecified",
       "scope": "worldwide",
