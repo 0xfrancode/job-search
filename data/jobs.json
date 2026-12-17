@@ -1,59 +1,38 @@
 {
-  "generatedAt": "2026-12-16T19:56:26.523Z",
+  "generatedAt": "2026-12-17T16:37:40.066Z",
   "totals": {
-    "fetched": 4306,
+    "fetched": 4280,
     "sources": 8,
-    "junior": 18,
-    "unspecified": 17,
+    "junior": 11,
+    "unspecified": 18,
     "new": 3
   },
   "families": {
-    "developer": 32,
-    "tech-support": 3
+    "qa-automation": 1,
+    "developer": 24,
+    "tech-support": 4
   },
   "jobs": [
     {
       "source": "jobicy",
-      "externalId": "169465",
-      "company": "Oowlish Technology",
-      "title": "Azure Cloud Engineer",
-      "url": "https://jobicy.com/jobs/169465-azure-cloud-engineer",
-      "location": "Brazil",
-      "postedAt": "2026-12-16T10:46:13.000Z",
-      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role: We are looking for an experienced Azure Cloud Engineer with strong hands-on expertise in Microsoft Azure infrastructure, cloud administration, and cloud operations to support the administration, maintenance, and continuous improvement of enterprise cloud environments within the Financial Services industry. In this role, you will be responsible for deploying, configuring, monitoring, and maintaining Azure infrastructure and services across compute, networking, storage, identity, security, and governance. You will collaborate with globally distributed Cloud Engineering, Architecture, Security, Networking, DevOps, and Application Development teams to ensure the availability, performance, security, and reliability of cloud-based infrastructure and production applications. The ideal candidate has a strong foundation in Microsoft Azure administration, infrastructure troubleshooting, cloud monitoring, and automation, with the ability to work effectively in complex enterprise environments and communicate directly with U.S.-based technical and business stakeholders. Key Responsibilities: Support the administration, operation, maintenance, and continuous improvement of Microsoft Azure cloud environments. Deploy, configure, monitor, and maintain Azure infrastructure and services across compute, networking, storage, identity, and monitoring. Monitor cloud infrastructure availability, performance, security, and capacity. Troubleshoot Azure infrastructure, network connectivity, access management, performance, and production issues. Support identity and access management using Microsoft Entra ID, Role-Based Access Control (RBAC), and related Azure capabilities. Support Azure governance, security, monitoring, backup, recovery, and operational best practices. Assist with infrastructure automation using PowerShell, Azure CLI, and Infrastructure as Code technologies. Collaborate with Cloud Engineering, Architecture, Security, Networking, DevOps, Application Development, and Operations teams. Support production applications and technology systems hosted within Microsoft Azure. Participate in cloud migration, modernization, automation, and infrastructure optimization initiatives. Create and maintain technical documentation, operational procedures, and infrastructure guidelines. Participate in incident, problem, change, and release management activities. Collaborate with U.S.-based technical and business stakeholders to understand requirements and deliver reliable cloud solutions. Contribute to secure, scalable, resilient, and cost-effective Azure environments supporting enterprise Financial Services operations. Requirements: 3+ years of professional experience in Cloud Infrastructure, Cloud Operations, Azure Administration, Infrastructure Support, or related areas. Hands-on experience administering, supporting, and maintaining Microsoft Azure environments. Strong working knowledge of Azure compute, networking, storage, identity and access management, monitoring, security, and governance. Experience troubleshooting cloud infrastructure, connectivity, access, performance, ",
+      "externalId": "169603",
+      "company": "Caylent",
+      "title": "Web Automation Test Engineer",
+      "url": "https://jobicy.com/jobs/169603-web-automation-test-engineer-3",
+      "location": "Mexico",
+      "postedAt": "2026-12-17T11:40:02.000Z",
+      "description": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and move AI from experimentation into production. Our capabilities span generative and agentic AI, cloud migration and modernization, cloud-native application development, data and analytics, DevOps, managed services, security and compliance, and customer experience transformation. At Caylent, our people always come first. We are a fully remote global company with employees in Canada, the United States and Latin America. We celebrate the culture of each of our team members and foster a community of technological curiosity. Come talk to us to learn more about what it means to be a Caylien! The Mission We are seeking a skilled Web Automation Test Engineer to join our growing team. The right candidate is someone who has hands-on expertise building scalable test automation frameworks, with a strong emphasis on reliability, maintainability, and rapid feedback for CI/CD pipelines. Your mission will be to design, develop, and maintain robust web automation frameworks for API and functional testing, enabling our teams to deliver high-quality cloud-native solutions. You'll work with modern tools like Playwright and collaborate closely with developers and QA teams to drive automation best practices across our projects. Your Assignment Design, implement, and maintain a scalable web automation framework for API and UI/functional testing Develop test strategies, test plans, and automation suites using Playwright (Python/TypeScript) for web applications Create reusable, modular page objects and components to maximize test reuse and maintainability Implement API testing strategies (REST/GraphQL) integrated with UI tests where appropriate Write clear, maintainable automated tests with robust assertions and meaningful reporting Integrate tests with CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins, etc.) Configure test data management, environment handling, and test environment provisioning Implement parallel test execution, flaky test handling, retry strategies, and test isolation Monitor test results, analyze failures, and provide timely root-cause analysis Collaborate with developers, QA, and product teams to ensure quality goals are met Document framework usage, coding standards, and create comprehensive onboarding guides Stay current with automation tooling trends and propose improvements to testing infrastructure Your Qualifications 3+ years of hands-on experience in web automation testing Strong proficiency with Playwright (Python/TypeScript) for end-to-end web testing Demonstrated experience building automation frameworks from the ground up Proficient in Python/TypeScript with good knowledge of software design patterns Experience with API testing (REST/GraphQL) and integrating API tests with UI tests Familiarity with test frameworks (pytest, unittest) Solid understanding of CI/CD integration and test reporting Experience with version control (Git) and collaborative workflows Strong debugging, troubleshooting, and problem-solving skills Excellent written and verbal communication skills Preferred Qualifications Xray Test Management for Jira for integrating test plans/results with Jira Behavior-Driven Development (BDD) experience and tooling (e.g., Gherkin, Cucumber, Behave) Knowledge of performance testing fundamentals Docker and containerized test environments Cloud-based test environments and device/browser farms Experience with test data management and data-driven testing Prior exposure to Agile/Scrum development processes Language Requirement This role requires Advanced English (C1 level, CEFR) as you will collaborate daily with US-based teams and c",
       "remoteHint": true,
       "seniorityHint": null,
       "scopeHint": "latam",
       "sources": [
         "jobicy"
       ],
-      "uid": "oowlish-technology|azure cloud engineer",
-      "family": "developer",
+      "uid": "caylent|web automation test engineer",
+      "family": "qa-automation",
       "seniority": "junior",
       "scope": "latam",
-      "firstSeen": "2026-12-16T19:56:26.522Z",
-      "isNew": true
-    },
-    {
-      "source": "jobicy",
-      "externalId": "169455",
-      "company": "Oowlish Technology",
-      "title": "AWS Cloud Engineer",
-      "url": "https://jobicy.com/jobs/169455-aws-cloud-engineer",
-      "location": "Brazil",
-      "postedAt": "2026-12-16T10:44:49.000Z",
-      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role: We are looking for an experienced AWS Cloud Engineer with strong hands-on expertise in Amazon Web Services (AWS), cloud infrastructure administration, and cloud operations to support the administration, maintenance, and continuous improvement of enterprise cloud environments within the Financial Services industry. In this role, you will be responsible for deploying, configuring, monitoring, and maintaining AWS infrastructure and services across compute, networking, storage, identity, security, and monitoring. You will collaborate with globally distributed Cloud Engineering, Architecture, Security, Networking, DevOps, and Application Development teams to ensure the availability, performance, security, and reliability of cloud infrastructure and business-critical applications. The ideal candidate has a strong foundation in AWS infrastructure administration, cloud monitoring, production troubleshooting, and infrastructure automation, with the ability to work effectively in complex enterprise environments and communicate directly with U.S.-based technical and business stakeholders. Key Responsibilities: Support the administration, operation, maintenance, and continuous improvement of AWS cloud environments. Deploy, configure, monitor, and maintain AWS infrastructure and services across compute, networking, storage, identity, security, and monitoring. Administer and support core AWS services, including EC2, S3, VPC, IAM, CloudWatch, RDS, Elastic Load Balancing, Route 53, and related services. Monitor cloud infrastructure availability, performance, capacity, and security. Troubleshoot AWS infrastructure, network connectivity, access management, performance, and production issues. Support identity and access management using AWS IAM roles, policies, and permissions. Assist with AWS governance, security, monitoring, backup, recovery, and operational best practices. Support infrastructure automation using Terraform, AWS CloudFormation, AWS CLI, and scripting technologies. Collaborate with Cloud Engineering, Architecture, Security, Networking, DevOps, Application Development, and Operations teams. Support production applications and business-critical workloads hosted within AWS. Participate in cloud migration, modernization, automation, and infrastructure optimization initiatives. Create and maintain technical documentation, runbooks, and operational procedures. Participate in incident, problem, change, and release management activities. Support high availability, backup, disaster recovery, and business continuity requirements. Collaborate with U.S.-based technical and business stakeholders to understand requirements and deliver reliable cloud solutions. Contribute to secure, scalable, resilient, and cost-effective AWS environments supporting enterprise Financial Services operations. Requirements: 3+ years of professional experience in Cloud Infrastructure, Cloud Operations, AWS Administration, Infrastructure Support, or related areas. Hands-on experience administering, supporting, and maintaining AWS cloud environments. Strong working knowledge of AWS compute",
-      "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
-      "sources": [
-        "jobicy"
-      ],
-      "uid": "oowlish-technology|aws cloud engineer",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-16T19:56:26.522Z",
+      "firstSeen": "2026-12-17T16:37:40.066Z",
       "isNew": true
     },
     {
@@ -138,26 +117,6 @@
     },
     {
       "source": "greenhouse",
-      "externalId": "7598109003",
-      "company": "Sezzle",
-      "title": "Junior Software Engineer (Mexico)",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7598109003",
-      "location": "Mexico, Remote",
-      "postedAt": "2026-01-20T13:15:14-05:00",
-      "description": "<p><strong>The salary range for this role is $1,500 - $2,700 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated<strong> Junior Software engineer </strong>who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Compensation</strong>:</p> <p>For this junior development role, with 0-3 years of experience, the compensation range is $1,500 - $2,700 USD per month. This range is designed to accommodate early-career professionals and reflects the foundational skills and potential for growth within the role.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li>Application submitted (you are here)</li> <li>Wonderlic test (30-40 min)</li> <li>Coding assessment (~1.5 hours)</li> <li>Interview with recruiters (30 min)</li> <li>Interview with engineers (1 hour)</li> <li>Interview with engineering leadership (30-45 min)</li> <li>Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong data-stringify-type=\"bold\">What You'll Do:</strong></p> <ul> <li>Be an integral part of the software development lifecycle</li> <li>Work as an integrated team member developing new features</li> <li>Evaluate and deploy software tools, processes, and metrics</li> <li>Provide support and consulting on software systems usage</li> <li>Ensure compliance with project plans and industry standards</li> </ul> <p><strong data-stringify-type=\"bold\">What We Look For:</strong></p> <ul> <li>Experience working on single page web applications (SPA)</li> <li>Experience with backend API development</li> <li>Experience with relational database storage and retrieval</li> <li>Familiarity with software engineering tools, software development methodology, and release processes</li> <li>Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.</li> <li>BS degree in Computer Science or Engineering, or equivalent experience</li> </ul> <p><strong>Sezzle’s Technology Stack:</strong></p> <ul> <l",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "sezzle|junior software engineer mexico",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "greenhouse",
       "externalId": "7598107003",
       "company": "Sezzle",
       "title": "Junior Software Engineer with Accounting Experience (Mexico)",
@@ -190,26 +149,6 @@
         "greenhouse"
       ],
       "uid": "sezzle|junior software engineer with accounting experience brazil",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "greenhouse",
-      "externalId": "7541127003",
-      "company": "Sezzle",
-      "title": "Junior Software Engineer (Brazil)",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7541127003",
-      "location": "Brazil, Remote",
-      "postedAt": "2025-11-26T17:26:54-05:00",
-      "description": "<p><strong>The salary range for this role is $1,500 - $2,700 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated<strong> Junior Software engineer </strong>who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Compensation</strong>:</p> <p>For this junior development role, with 0-3 years of experience, the compensation range is $1,500 - $2,700 USD per month. This range is designed to accommodate early-career professionals and reflects the foundational skills and potential for growth within the role.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li>Application submitted (you are here)</li> <li>Wonderlic test (30-40 min)</li> <li>Coding assessment (~1.5 hours)</li> <li>Interview with recruiters (30 min)</li> <li>Interview with engineers (1 hour)</li> <li>Interview with engineering leadership (30-45 min)</li> <li>Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong data-stringify-type=\"bold\">What You'll Do:</strong></p> <ul> <li>Be an integral part of the software development lifecycle</li> <li>Work as an integrated team member developing new features</li> <li>Evaluate and deploy software tools, processes, and metrics</li> <li>Provide support and consulting on software systems usage</li> <li>Ensure compliance with project plans and industry standards</li> </ul> <p><strong data-stringify-type=\"bold\">What We Look For:</strong></p> <ul> <li>Experience working on single page web applications (SPA)</li> <li>Experience with backend API development</li> <li>Experience with relational database storage and retrieval</li> <li>Familiarity with software engineering tools, software development methodology, and release processes</li> <li>Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.</li> <li>BS degree in Computer Science or Engineering, or equivalent experience</li> </ul> <p><strong>Sezzle’s Technology Stack:</strong></p> <ul> <l",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "sezzle|junior software engineer brazil",
       "family": "developer",
       "seniority": "junior",
       "scope": "latam",
@@ -258,26 +197,6 @@
     },
     {
       "source": "greenhouse",
-      "externalId": "6668068003",
-      "company": "Sezzle",
-      "title": "Junior Software Engineer with Accounting Experience (LATAM)",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6668068003",
-      "location": "Colombia, Remote",
-      "postedAt": "2025-07-31T17:53:57-04:00",
-      "description": "<p><strong>The salary range for this role is $1,500 - $4,000 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated <em>Junior Software Engineer with a unique blend of </em><strong><em>accounting experience </em></strong> who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. <em>This role is tailored for professionals who started their careers in accounting but pivoted to engineering and now want to leverage their domain expertise to solve technical challenges in fintech.</em> This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Application submitted (you are here)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Wonderlic test (30-40 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Coding assessment (~1.5 hours)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with recruiters (30 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineers (1 hour)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineering leadership (30-45 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong>What You'll Do:</strong></p> <ul> <li><em>Collaborate with cross-functional teams to enhance and maintain software solutions for financial processes.</em></li> <li>Be an integral part of the software development lifecycle.</li> <li>Work as an integrated team member developing new features.</li> <li><em>Leverage accounting background to identify gaps and </em><strong><em>improve automation and reconciliation workflows</em></strong><em>.</em></li> <li>Evaluate and deploy software tools, processes, and metrics.</li> <li>Provide support and consulting on software systems usage.</li> <li>Ensure compliance with project plans ",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "sezzle|junior software engineer with accounting experience latam",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "greenhouse",
       "externalId": "6233081003",
       "company": "Sezzle",
       "title": "Software Engineer Intern",
@@ -315,87 +234,47 @@
       "scope": "unknown",
       "firstSeen": "2026-12-10T21:48:03.089Z",
       "isNew": false
-    },
-    {
-      "source": "greenhouse",
-      "externalId": "6110238003",
-      "company": "Sezzle",
-      "title": "Junior Software Engineer (Colombia)",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110238003",
-      "location": "Colombia, Remote",
-      "postedAt": "2024-09-05T13:22:43-04:00",
-      "description": "<p><strong>The salary range for this role is $1,500 - $2,700 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated<strong> Junior Software engineer </strong>who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Compensation</strong>:</p> <p>For this junior development role, with 0-3 years of experience, the compensation range is $1,500 - $2,700 USD per month. This range is designed to accommodate early-career professionals and reflects the foundational skills and potential for growth within the role.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li>Application submitted (you are here)</li> <li>Wonderlic test (30-40 min)</li> <li>Coding assessment (~1.5 hours)</li> <li>Interview with recruiters (30 min)</li> <li>Interview with engineers (1 hour)</li> <li>Interview with engineering leadership (30-45 min)</li> <li>Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong data-stringify-type=\"bold\">What You'll Do:</strong></p> <ul> <li>Be an integral part of the software development lifecycle</li> <li>Work as an integrated team member developing new features</li> <li>Evaluate and deploy software tools, processes, and metrics</li> <li>Provide support and consulting on software systems usage</li> <li>Ensure compliance with project plans and industry standards</li> </ul> <p><strong data-stringify-type=\"bold\">What We Look For:</strong></p> <ul> <li>Experience working on single page web applications (SPA)</li> <li>Experience with backend API development</li> <li>Experience with relational database storage and retrieval</li> <li>Familiarity with software engineering tools, software development methodology, and release processes</li> <li>Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.</li> <li>BS degree in Computer Science or Engineering.</li> </ul> <p><strong>Sezzle’s Technology Stack:</strong></p> <ul> <li><strong>Languages: </st",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "sezzle|junior software engineer colombia",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "greenhouse",
-      "externalId": "6110233003",
-      "company": "Sezzle",
-      "title": "Junior Software Engineer (Chile)",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110233003",
-      "location": "Chile, Remote",
-      "postedAt": "2024-09-05T13:20:00-04:00",
-      "description": "<p><strong>The salary range for this role is $1,500 - $2,700 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated<strong> Junior Software engineer </strong>who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Compensation</strong>:</p> <p>For this junior development role, with 0-3 years of experience, the compensation range is $1,500 - $2,700 USD per month. This range is designed to accommodate early-career professionals and reflects the foundational skills and potential for growth within the role.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li>Application submitted (you are here)</li> <li>Wonderlic test (30-40 min)</li> <li>Coding assessment (~1.5 hours)</li> <li>Interview with recruiters (30 min)</li> <li>Interview with engineers (1 hour)</li> <li>Interview with engineering leadership (30-45 min)</li> <li>Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong data-stringify-type=\"bold\">What You'll Do:</strong></p> <ul> <li>Be an integral part of the software development lifecycle</li> <li>Work as an integrated team member developing new features</li> <li>Evaluate and deploy software tools, processes, and metrics</li> <li>Provide support and consulting on software systems usage</li> <li>Ensure compliance with project plans and industry standards</li> </ul> <p><strong data-stringify-type=\"bold\">What We Look For:</strong></p> <ul> <li>Experience working on single page web applications (SPA)</li> <li>Experience with backend API development</li> <li>Experience with relational database storage and retrieval</li> <li>Familiarity with software engineering tools, software development methodology, and release processes</li> <li>Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.</li> <li>BS degree in Computer Science or Engineering, or equivalent experience</li> </ul> <p><strong>Sezzle’s Technology Stack:</strong></p> <ul> <l",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "sezzle|junior software engineer chile",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "greenhouse",
-      "externalId": "6110231003",
-      "company": "Sezzle",
-      "title": "Junior Software Engineer (Argentina)",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110231003",
-      "location": "Argentina, Remote",
-      "postedAt": "2024-09-05T13:18:39-04:00",
-      "description": "<p><strong>The salary range for this role is $1,500 - $2,700 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated<strong> Junior Software engineer </strong>who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Compensation</strong>:</p> <p>For this junior development role, with 0-3 years of experience, the compensation range is $1,500 - $2,700 USD per month. This range is designed to accommodate early-career professionals and reflects the foundational skills and potential for growth within the role.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li>Application submitted (you are here)</li> <li>Wonderlic test (30-40 min)</li> <li>Coding assessment (~1.5 hours)</li> <li>Interview with recruiters (30 min)</li> <li>Interview with engineers (1 hour)</li> <li>Interview with engineering leadership (30-45 min)</li> <li>Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong data-stringify-type=\"bold\">What You'll Do:</strong></p> <ul> <li>Be an integral part of the software development lifecycle</li> <li>Work as an integrated team member developing new features</li> <li>Evaluate and deploy software tools, processes, and metrics</li> <li>Provide support and consulting on software systems usage</li> <li>Ensure compliance with project plans and industry standards</li> </ul> <div id=\"message-list_1768931436.737639\" class=\"c-virtual_list__item\" data-qa=\"virtual-list-item\" data-item-key=\"1768931436.737639\"> <div class=\"c-message_kit__background c-message_kit__background--hovered p-message_pane_message__message c-message_kit__message\" data-qa=\"message_container\" data-qa-unprocessed=\"false\" data-qa-placeholder=\"false\" data-msg-ts=\"1768931436.737639\" data-msg-channel-id=\"D096B2G96PN\"> <div class=\"c-message_kit__hover c-message_kit__hover--hovered\" data-qa-hover=\"true\"> <div class=\"c-message_kit__actions c-message_kit__actions--default\"> <div class=\"c-message_kit__gutter\"> <div class=\"c-message_kit__gutter__right\" data-qa=\"message_content\"> <div class=\"c-message_kit__blocks c-message",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "sezzle|junior software engineer argentina",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
     }
   ],
   "unspecified": [
     {
-      "source": "arbeitnow",
-      "externalId": "data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
-      "company": "nowon AG",
-      "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
-      "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
-      "location": "Lucerne",
-      "postedAt": "2026-12-16T12:32:03.000Z",
-      "description": "Data & ML Engineer About nowon We're nowon AG , an early-stage Swiss deep-tech startup backed by Innosuisse and leading music industry investors. Our mission is to reimagine how music usage is identified, reported, and attributed, enabling greater transparency, efficiency, and fairness across the music industry through our in-house AI technology and B2B products. We're a small, ambitious, interdisciplinary team of live music professionals, product builders, music AI researchers, and engineers, working remotely across Europe. Together, we combine deep R&D with real-world product expertise to solve meaningful challenges in the music industry. Your Role We're looking for a curious and ambitious Data & ML Engineer who's excited to work at the intersection of data engineering, machine learning, and music technology. You'll work with complex and fragmented music industry data, tackling challenges around data integration, quality, and consistency while building scalable solutions that power our products. As part of a small, interdisciplinary team, you'll have the freedom to explore new ideas, shape technical decisions, and take ownership of solutions from concept to production. Tasks Your responsibilities Design, build, and scale reliable data architectures and pipelines. Develop solutions for integrating, processing, and managing complex music industry data. Address challenges related to fragmented data sources, inconsistent metadata, and data quality. Develop and integrate machine learning and AI-powered solutions into our products. Explore new technologies and approaches to solve complex data and engineering challenges. Turn promising ideas and research into practical, scalable production solutions. Collaborate closely with our engineering, research, and product teams. Contribute directly to our technology, product, and culture. Requirements You'll be great at this if you Have strong software engineering skills, particularly in Python and SQL. Have hands-on experience with data engineering, databases, data modelling, and data pipelines. Have practical experience working with music industry data and understand the challenges associated with fragmented data sources and inconsistent metadata. Have hands-on experience with machine learning and applied AI. Combine an architectural mindset with a pragmatic, hands-on approach to building solutions. Are curious, creative, and motivated to explore new approaches and technologies. Think in product outcomes, not just implementation. Work autonomously, take ownership, communicate clearly, and enjoy collaborating within a small, ambitious team. Understand how to build reliable, maintainable, and well-tested production systems. Bonus points Experience working with large-scale music catalogues or music metadata systems. Experience building and deploying ML-powered applications in production. Familiarity with cloud infrastructure and distributed systems. Experience bringing research or experimental technologies into real-world applications. Passion for music, audio technology, or the live entertainment industry. Note: We don't expect you to tick every single box. If you bring strong engineering fundamentals, relevant music industry data experience, and the curiosity and drive to grow with us, we'd love to hear from you. Benefits Impact: Build foundational technology that improves transparency and fairness in the music industry while shaping our architecture, product, and culture. Flexibility: Fully remote, worldwide. Ownership: The trust and freedom to explore ideas, make decisions, and take responsibility. Growth: A clear path to senior or lead roles as we scale. Comp & equity: Competitive salary + stock options. Learning: Work alongside experienced music AI researchers, engineers, and product builders, combining deep research with real-world applications. Culture: Deep-tech, builder mindset, high trust, low ego. If building at the intersection of Data × AI × Music excites you, we'd love to talk",
-      "remoteHint": true,
+      "source": "greenhouse",
+      "externalId": "8497989",
+      "company": "Cloudflare",
+      "title": "Customer Engineer, Majors",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8497989?gh_jid=8497989",
+      "location": "Distributed",
+      "postedAt": "2026-12-17T08:14:24-05:00",
+      "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p> <p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><h2>Available Locations</h2> <ul> <li>Switzerland</li> </ul> <h2>Responsibilities</h2> <p>The Customer Engineer (CE) is the core driver of our technical go-to-market strategy: a trusted technical advisor and primary architect of the customer journey. You will bridge the gap between technical strategy and business value—guiding enterprise clients from initial pre-sales technical validation through onboarding, deployment architecture, and full lifecycle expansion. Sitting within the GTM organization and reporting to a Customer Engineering Leader, you will not hand off your customers once an initial agreement is reached. Instead, you will operate as a quota-carrying technologist, leveraging AI-augmented workflows to eliminate administrative toil so you can focus on high-value architectural design and driving measurable business outcomes across the entire customer journey.</p> <ul> <li><strong>Technical Validation: </strong>Partner closely with Account Executives to lead technical deep-dive discovery, capture business requirements, and map complex customer infrastructure - DNS, CDN, Zero Trust, Network Security, Workers - to fit-for-purpose Cloudflare architectures and bespoke solutions. . Define, scope, success criteria, and technical evaluations plans for Proof of Concepts (PoCs) and Technical Validations. Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, and reliability challenges. Proactively address complex technical objections, security compliance questions, and edge-case architectural requirements during the sales cycle. Take accountability for a suitable solution deployment strategy (Customer, Partner or Cloudflare Professional services) being an integral part of all proposals.</li> <li><strong>Customer Adoption &amp; Value Realization: </strong>Provide oversight to technical onboarding and implementation, but not execute the implementation, serving as the primary executive and engineering contact for the customer. Design structured migration and onboarding blueprints tailored to the customer’s environment (e.g. DNS migrations, Zero Trust rollouts, WAF tuning guidance), and act as the lead consultant for customer engineering teams, walking them step-by-step through configuration best practices. Partner with Account Executives to own discovery, demos, onboardi",
+      "remoteHint": null,
       "sources": [
-        "arbeitnow"
+        "greenhouse"
       ],
-      "uid": "nowon-ag|data ml engineer music data infrastructure intelligence",
+      "uid": "cloudflare|customer engineer majors",
       "family": "developer",
       "seniority": "unspecified",
       "scope": "unknown",
-      "firstSeen": "2026-12-16T19:56:26.522Z",
+      "firstSeen": "2026-12-17T16:37:40.066Z",
+      "isNew": true
+    },
+    {
+      "source": "remoteok",
+      "externalId": "1139043",
+      "company": "Unisys",
+      "title": "Data Ctr Operations Support",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+      "location": "Latin America",
+      "postedAt": "2026-12-16T08:40:07.000Z",
+      "description": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2yearsâ experience in area of responsibility Unisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law. This commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com or alternatively Toll Free: 888-560-1782 (Prompt 4). Â US job seekers can find more information about Unisysâ Â EEO commitment here . Please mention the word **BEAUTIFY** and tag RNDguMjE3LjU2LjIyNQ== when applying to show you read the job post completely (#RNDguMjE3LjU2LjIyNQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "remoteHint": true,
+      "sources": [
+        "remoteok"
+      ],
+      "uid": "unisys|data ctr operations support",
+      "family": "tech-support",
+      "seniority": "unspecified",
+      "scope": "latam",
+      "firstSeen": "2026-12-17T16:37:40.066Z",
       "isNew": true
     },
     {
