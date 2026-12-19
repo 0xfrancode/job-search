@@ -1,17 +1,98 @@
 {
-  "generatedAt": "2026-12-18T16:16:13.871Z",
+  "generatedAt": "2026-12-19T15:29:10.983Z",
   "totals": {
-    "fetched": 4276,
+    "fetched": 4281,
     "sources": 8,
-    "junior": 10,
-    "unspecified": 18,
-    "new": 0
+    "junior": 14,
+    "unspecified": 17,
+    "new": 4
   },
   "families": {
-    "developer": 25,
-    "tech-support": 3
+    "developer": 26,
+    "qa-automation": 1,
+    "tech-support": 4
   },
   "jobs": [
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-sales-engineer-emea-439093",
+      "company": "Constructor",
+      "title": "Sales Engineer (EMEA)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
+      "location": "Remote",
+      "postedAt": "2026-12-19T06:40:12.000Z",
+      "description": "About Us Constructor.io powers product search and discovery for some of the largest retailers in the world. We serve billions of requests every week, and you've probably seen our results somewhere and used our product without knowing it. We differentiate ourselves by focusing on metrics over features, and reinventing search and discovery from the ground up as a machine learning challenge with the specific goal of improving metrics like revenue. We're approximately doubling year over year despite the market slow down and have customers in every eCommerce vertical. We're a passionate team of technologists who love solving problems and want to make our customers' and coworkers' lives better. We value empathy, openness, curiosity, continuous improvement, and are excited by metrics that matter. We believe that empowering everyone in a company to do what they think is best can lead to great things. Role Overview As a Sales Engineer, you will lead the technical components of the sales process. You will partner closely with Account Executives and prospective customers to design integration approaches, evaluate technical fit, and demonstrate how Constructor’s platform drives measurable business impact. This role combines technical architecture design, consultative discovery, and cross-functional collaboration. You will act as a bridge between customer engineering teams and Constructor’s Product and Engineering teams. This is not a demo-heavy role. Account Executives perform the majority of demonstrations at Constructor. This role requires architectural thinking, integration planning, and consultative problem-solving. Key Responsibilities Technical Sales & Solution Design Lead technical discovery and solution design for prospective customers Design and document integration architectures (APIs, ecommerce platforms, PIM, CMS, data pipelines) Develop and support tailored Proof Schedules (lightweight POCs) Deliver technical presentations to both business and technical stakeholders Serve as primary technical advisor during evaluation cycles Troubleshoot and triage APIs, SDKs, and integration patterns Willingness to tinker and build demo prototypes and tooling Build and present compelling custom technical demonstrations and integration blueprints tailored to each sales opportunity Support RFP and RFI responses Cross-Functional Collaboration Partner with Product and Engineering to surface prospective customer feedback to influence product roadmap and integration strategy Contribute insights to the roadmap and the go-to-market strategy Support enablement and training for sales teams Help refine documentation, processes, and best practices within the SE function Market & Industry Engagement Stay current on ecommerce trends, AI/ML advancements, and the competitive landscape Represent Constructor in prospect meetings, partner engagements, field events, and other industry engagements Build strong relationships with prospective customer technical stakeholders (architects, engineers, delivery teams) Required Qualifications & Skills 3+ years of experience in technical Solutions Engineering, Sales Engineering, Pre-Sales Architect, or Technical Pre-Sales roles Deep hands-on experience with API-first platforms: comfortable working directly with REST APIs, JSON data structures, webhooks, and SDK integration patterns, and able to troubleshoot them with Postman or similar tools Working knowledge of JavaScript, TypeScript, Python, or similar languages, enough to read integration code, debug client-side implementations, and build lightweight prototypes or demo tooling Experience designing and running custom demos or pilots with clear, business-aligned success criteria Hands-on experience with coding agents to automate workflows, amplify impact, and execute at scale Ability to read the room, tailor your communication to diverse audiences, and identify detractors, champions, and key decision-makers Strong written and verbal communication, with a track record of",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow"
+      ],
+      "uid": "constructor|sales engineer emea",
+      "family": "developer",
+      "seniority": "junior",
+      "scope": "worldwide",
+      "firstSeen": "2026-12-19T15:29:10.983Z",
+      "isNew": true
+    },
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-machine-learning-engineer-ranking-personalization-263238",
+      "company": "Constructor",
+      "title": "Machine Learning Engineer: Ranking & Personalization",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
+      "location": "Remote",
+      "postedAt": "2026-12-19T06:40:12.000Z",
+      "description": "About the Team Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains. As a member of the Personalization team, you will improve the e-commerce experience for hundreds of millions of users across the world by designing, delivering & maintaining high-load real-time services in close collaboration with great engineers both within the team and across other teams such as the Ranking team. The general goal of the Personalization team is providing best-in-class personalization for all e-commerce experiences provided by Constructor. The job can consist of, but is not limited to: Improve personalized experience across different products, domain verticals and platforms Improve business KPIs by validating hypotheses around personalization Research different personalization approaches to provide the best outcome to the business Model user interactions to provide the best experience to shoppers Collaborate with technical and non-technical business partners to develop and update personalization capabilities Communicate with stakeholders within and outside the team We love working together to help each other succeed, and are committed to maintaining an open, cooperative culture as we grow. We get to the right answer with empathy, ownership and passion for making an impact. Requirements Hard skills 3+ years of professional experience in applied machine learning Proficiency with Python, SQL and the big data stack for end-to-end ML product development Experience building, shipping, and maintaining personalization / recommender / ranking systems in production Experience with any of the major public cloud platforms will be a plus Experience with design and analysis of A/B tests Great skills delivering & communicating business value to stakeholders Soft skills Excellent English communication skills Experience collaborating in cross-functional teams Ability to deep dive into problems and provide actionable outcomes Ability to work autonomously and independently Proactivity Benefits 🧠 Work with smart and empathetic people who will help you grow and make a meaningful impact. 🎉 Regular team offsite events to connect and collaborate. 🌎 Fully remote team - choose where you live. 🏝️ Unlimited vacation time - we strongly encourage all of our employees take at least 3 weeks per year. 🛋️ Work from home stipend! We want you to have the resources you need to set up your home office. 💻 Apple laptops provided for new employees. 🧑‍🎓 Training and development budget for every employee, refreshed each year. 👪 Maternity & Paternity leave for qualified employees. 📈 Stock options - offered in addition to the base salary Compensation The base salary for this role starts at $90K+ USD for Mid-level and $100K USD for Senior. Your starting salary will depend on your experience, skills, and the level we align on during the interview process. 🎯 Experience level: We actively recruit Mid-level Engineers and above to support high productivity in our remote-first environment. We are not currently hiring for entry-level or Junior Engineer positions. Diversity, Equity, and Inclusion at Constructor At Constructor.io we are committed to cultivating a work environment that is diverse, equitable, and inclusive. As an equal opportunity employer, we welcome individuals of all backgrounds and provide equal opportunities to all applicants regardless of their education, diversity of opinion, race, color, religion, gender, gender expression, sexual orientation, national origin, genetics, disability, age, veteran status or affiliation in any other protected group. Studies have shown that women and people of color may be less likely to apply for jobs unless they meet every one of the qualifications listed. Our primary interest is in finding the best candidate for the job. We encourage you to apply ",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow"
+      ],
+      "uid": "constructor|machine learning engineer ranking personalization",
+      "family": "developer",
+      "seniority": "junior",
+      "scope": "worldwide",
+      "firstSeen": "2026-12-19T15:29:10.983Z",
+      "isNew": true
+    },
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-qa-automation-engineer-backend-330912",
+      "company": "Ideasoft",
+      "title": "QA Automation Engineer (Backend)",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "location": "Remote",
+      "postedAt": "2026-12-19T00:40:13.000Z",
+      "description": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with a strong understanding of business needs to deliver impactful digital products. Our capabilities span blockchain infrastructure, wallet development, decentralized systems, enterprise integrations, and end-to-end Web3 product development. We help startups, enterprises, and technology innovators unlock the full potential of ADI Chain, building and implementing ADI-powered solutions that drive adoption, create tangible value, and deliver lasting business impact. With a globally distributed team and offices in Lisbon, Warsaw, Prague, New York, Toronto, and Abu Dhabi, IdeaSoft brings together international talent, technical excellence, and a global perspective to shape the future of blockchain technology. We are looking for a talented and motivated QA Automation Engineer to help ensure the quality, reliability, and security of our endpoint security applications and cloud management platform. You will design and maintain automated backend tests, strengthen our regression coverage, and work closely with development and product teams to identify and resolve issues quickly. What you’ll do Design, develop, and maintain automated tests for REST APIs and backend services. Cover positive and negative scenarios, including input validation, permissions, authentication, and test-data cleanup. Translate tickets, API definitions, and test cases into reliable, maintainable automated scenarios. Maintain and improve the test framework, including shared utilities, test data, environment-specific configuration, and test suites. Integrate and run automated tests in CI/CD pipelines. Analyze test failures and distinguish product defects from issues in the test code or environment. Report clear, reproducible bugs and follow them through to verification and resolution. Improve test speed and stability by reducing flakiness and expanding regression coverage. Use AI tools to accelerate test development while keeping the code readable, maintainable, and properly reviewed. Collaborate with developers and other QA engineers to improve overall product quality. Requirements 2–3 years of hands-on experience in backend or API test automation. Strong programming skills in Java and a focus on clean, maintainable code. Experience with a test framework such as TestNG or PyTest and a REST API testing library. Strong understanding of REST and HTTP, including methods, status codes, JSON, authentication, and pagination. Experience with CI/CD and running automated tests from the command line. Proficiency with Git and pull-request workflows. Experience with Jira or a similar issue tracker and a test management tool. Solid testing fundamentals, including test design, edge-case analysis, and regression testing. Clear written English and the ability to describe issues so they can be reproduced quickly. Nice to have Experience in cybersecurity or endpoint security. Background working with multi-tenant or enterprise platforms. Experience using AI tools or AI agents in a testing workflow. Experience with Docker, cloud platforms, or API performance testing. Ready to make an impact? If this opportunity excites you and you believe your experience could be a great addition to our team, we'd love to hear from you. Apply and let's explore what we can build together! We are committed to providing an inclusive and respectful recruitment experience. We welcome applications from people with diverse backgrounds, experiences, and perspectives . Find Jobs in Germany on Arbeitnow",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow"
+      ],
+      "uid": "ideasoft|qa automation engineer",
+      "family": "qa-automation",
+      "seniority": "junior",
+      "scope": "worldwide",
+      "firstSeen": "2026-12-19T15:29:10.983Z",
+      "isNew": true
+    },
+    {
+      "source": "ashby",
+      "externalId": "14a394e1-2325-4a8d-9506-e109ed8d0902",
+      "company": "supabase",
+      "title": "Support Associate",
+      "url": "https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902",
+      "location": "Remote, AMER",
+      "postedAt": "2026-12-19T00:04:18.808+00:00",
+      "description": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Associates to provide world-class customer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the engineering and growth teams. ABOUT THE ROLE This is your entry point into a technical career where you'll handle a high volume of non-technical customer requests while learning Postgres and the rest of the Supabase platform. You'll follow a structured, self-learning path to become a full Support Engineer. This role is ideal for someone who thrives in async, fast-paced environments and is excited about helping millions of customers. The ideal candidate will love technology, helping customers, eager to learn, has excellent time management skills, and is focused on moving fast to solve a high volume of tickets. The initial work is primarily nontechnical. The role focuses on account management, billing, customer administration, general product questions, and initial triage of technical issues. There will be a high volume of these requests, and moving fast and handling them well is a major part of the job. Learning is your responsibility, not just something provided by the team. We'll provide opportunities to shadow Support Engineers, learn from teammates, and build product knowledge, but candidates are expected to take initiative in developing their technical skills while maintaining a high volume queue of tickets. Career progression requires demonstrated growth. Moving into more technical support responsibilities isn't simply a matter of time in the role. It requires actively learning, applying that knowledge, demonstrating good judgment, and progressively taking ownership of more complex issues. WHAT YOU'LL DO - Manage a high volume (over 20 tickets a day) of primarily nontechnical support requests responding directly to customers, focusing on account management, billing, organization administration, and general product questions. - Independently manage your support queue, prioritize competing requests, and maintain consistent response times without relying on others to manage your workload. - Take ownership of your technical development by independently learning the Supabase platform, its products, and core Support concepts through research, documentation, and practical application, while maintaining ticket volume. - Help update support documentation - knowledge articles, troubleshooting guides, templates, documentation - Gradually expand your responsibilities beyond foundational support work as you demonstrate technical growth, sound judgment, and the ability to independently investigate issues. WHO YOU ARE - You are comfortable handling repetitive, foundational, and less glamorous support work. You understand the larger picture and the impact of this work. - You are disciplined with your time and comfortable managing a high volume of customer requests while balancing competing priorities and independent learning. - You are self motivated and take ownership of your own development. You independently seek out learning opportunities and understand that growing into a technical Support Engineer requires consistent effort beyond your day to day responsibilities. - You are humble, receptive to feedback, and comfortable asking for help when you need it. You don't let ego get in the way of learning or improving. - You genuinely enjoy helping people, and communicate clearly and empathetically, including when working with frustrated customers or navigating challenging conversations. - You are motivated to build a career in technical support and excited by the opportunity to progressively take on more comple",
+      "remoteHint": true,
+      "sources": [
+        "ashby"
+      ],
+      "uid": "supabase|support associate",
+      "family": "tech-support",
+      "seniority": "junior",
+      "scope": "unknown",
+      "firstSeen": "2026-12-19T15:29:10.983Z",
+      "isNew": true
+    },
     {
       "source": "remotive",
       "externalId": "2091165",
@@ -215,26 +296,6 @@
   ],
   "unspecified": [
     {
-      "source": "arbeitnow",
-      "externalId": "remote-software-test-engineer-bern-251408",
-      "company": "SwissPeak Partners GmbH",
-      "title": "Software Test Engineer",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
-      "location": "Remote job",
-      "postedAt": "2026-12-18T12:31:49.000Z",
-      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform Sehr gutes Deutsch und fliessendes Englisch Nice-to-have Anforderungen ISTQB Zertifizierung Kenntnisse in Power Platform oder Azure Das erwartet dich Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeitest Flache Hierarchien Grosszügige Weiterbildungsförderung Halbtax, Gesundheitsangebote, gemeinsame Anlässe Interessiert an weiteren Informationen? Melde dich gerne unter Find more English Speaking Jobs in Switzerland on Arbeitnow",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "swisspeak-partners-gmbh|software test engineer",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "unknown",
-      "firstSeen": "2026-12-14T01:56:44.806Z",
-      "isNew": false
-    },
-    {
       "source": "greenhouse",
       "externalId": "8497989",
       "company": "Cloudflare",
@@ -262,7 +323,7 @@
       "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
       "location": "Latin America",
       "postedAt": "2026-12-16T08:40:07.000Z",
-      "description": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2yearsâ experience in area of responsibility Unisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law. This commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com or alternatively Toll Free: 888-560-1782 (Prompt 4). Â US job seekers can find more information about Unisysâ Â EEO commitment here . Please mention the word **BEAUTIFY** and tag RMjAuNDAuMjE1LjEwOQ== when applying to show you read the job post completely (#RMjAuNDAuMjE1LjEwOQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2yearsâ experience in area of responsibility Unisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law. This commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com or alternatively Toll Free: 888-560-1782 (Prompt 4). Â US job seekers can find more information about Unisysâ Â EEO commitment here . Please mention the word **BEAUTIFY** and tag RMTM1LjE4LjI0NC44NA== when applying to show you read the job post completely (#RMTM1LjE4LjI0NC44NA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "remoteHint": true,
       "sources": [
         "remoteok"
