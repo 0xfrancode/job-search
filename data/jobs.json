@@ -1,76 +1,38 @@
 {
-  "generatedAt": "2026-12-19T15:29:10.983Z",
+  "generatedAt": "2026-12-20T15:42:18.254Z",
   "totals": {
-    "fetched": 4281,
+    "fetched": 4276,
     "sources": 8,
-    "junior": 14,
-    "unspecified": 17,
+    "junior": 13,
+    "unspecified": 20,
     "new": 4
   },
   "families": {
-    "developer": 26,
     "qa-automation": 1,
-    "tech-support": 4
+    "tech-support": 5,
+    "developer": 27
   },
   "jobs": [
     {
-      "source": "arbeitnow",
-      "externalId": "remote-sales-engineer-emea-439093",
-      "company": "Constructor",
-      "title": "Sales Engineer (EMEA)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
-      "location": "Remote",
-      "postedAt": "2026-12-19T06:40:12.000Z",
-      "description": "About Us Constructor.io powers product search and discovery for some of the largest retailers in the world. We serve billions of requests every week, and you've probably seen our results somewhere and used our product without knowing it. We differentiate ourselves by focusing on metrics over features, and reinventing search and discovery from the ground up as a machine learning challenge with the specific goal of improving metrics like revenue. We're approximately doubling year over year despite the market slow down and have customers in every eCommerce vertical. We're a passionate team of technologists who love solving problems and want to make our customers' and coworkers' lives better. We value empathy, openness, curiosity, continuous improvement, and are excited by metrics that matter. We believe that empowering everyone in a company to do what they think is best can lead to great things. Role Overview As a Sales Engineer, you will lead the technical components of the sales process. You will partner closely with Account Executives and prospective customers to design integration approaches, evaluate technical fit, and demonstrate how Constructor’s platform drives measurable business impact. This role combines technical architecture design, consultative discovery, and cross-functional collaboration. You will act as a bridge between customer engineering teams and Constructor’s Product and Engineering teams. This is not a demo-heavy role. Account Executives perform the majority of demonstrations at Constructor. This role requires architectural thinking, integration planning, and consultative problem-solving. Key Responsibilities Technical Sales & Solution Design Lead technical discovery and solution design for prospective customers Design and document integration architectures (APIs, ecommerce platforms, PIM, CMS, data pipelines) Develop and support tailored Proof Schedules (lightweight POCs) Deliver technical presentations to both business and technical stakeholders Serve as primary technical advisor during evaluation cycles Troubleshoot and triage APIs, SDKs, and integration patterns Willingness to tinker and build demo prototypes and tooling Build and present compelling custom technical demonstrations and integration blueprints tailored to each sales opportunity Support RFP and RFI responses Cross-Functional Collaboration Partner with Product and Engineering to surface prospective customer feedback to influence product roadmap and integration strategy Contribute insights to the roadmap and the go-to-market strategy Support enablement and training for sales teams Help refine documentation, processes, and best practices within the SE function Market & Industry Engagement Stay current on ecommerce trends, AI/ML advancements, and the competitive landscape Represent Constructor in prospect meetings, partner engagements, field events, and other industry engagements Build strong relationships with prospective customer technical stakeholders (architects, engineers, delivery teams) Required Qualifications & Skills 3+ years of experience in technical Solutions Engineering, Sales Engineering, Pre-Sales Architect, or Technical Pre-Sales roles Deep hands-on experience with API-first platforms: comfortable working directly with REST APIs, JSON data structures, webhooks, and SDK integration patterns, and able to troubleshoot them with Postman or similar tools Working knowledge of JavaScript, TypeScript, Python, or similar languages, enough to read integration code, debug client-side implementations, and build lightweight prototypes or demo tooling Experience designing and running custom demos or pilots with clear, business-aligned success criteria Hands-on experience with coding agents to automate workflows, amplify impact, and execute at scale Ability to read the room, tailor your communication to diverse audiences, and identify detractors, champions, and key decision-makers Strong written and verbal communication, with a track record of",
+      "source": "himalayas",
+      "externalId": "https://himalayas.app/companies/tester-work/jobs/qa-testers-wanted-in-uruguay",
+      "company": "Tester Work",
+      "title": "QA Testers wanted in Uruguay",
+      "url": "https://himalayas.app/companies/tester-work/jobs/qa-testers-wanted-in-uruguay?utm_source=api",
+      "location": "Uruguay",
+      "postedAt": "2026-12-20T14:30:46.000Z",
+      "description": "Tester Work provides access to exciting and rewarding project-based opportunities for freelancers. Learn new skills and earn money by testing world-class apps and websites. 🌎 For this specific project, we are looking for QA testers and tech-enthusiasts in Uruguay! Having joined our community, you will then have regular access to a range of other projects, with unique requirements and workflows: Test Case Executions: Perform a set of flows using specific instructions and compare the results observed with the expected/intended results provided; Functional Exploratory Test Cases: Explore the application or website’s functionality based on your experience and background in testing; Usability Test Cycles: Completing surveys or taking part in interviews to look into your preferences and opinions regarding different types of applications for our customers. Questionnaires investigate how you use specific apps, how much time you spend on them, and what you like and dislike about particular features and products. Payments are transferred within a maximum of two weeks of project completion, via PayPal, bank transfers via Wise or Upwork. Don’t miss out on this exciting opportunity to develop new skills and earn good money on a schedule that suits you! Originally posted on Himalayas",
       "remoteHint": true,
+      "seniorityHint": "junior",
+      "scopeHint": "latam",
       "sources": [
-        "arbeitnow"
+        "himalayas"
       ],
-      "uid": "constructor|sales engineer emea",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-19T15:29:10.983Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "remote-machine-learning-engineer-ranking-personalization-263238",
-      "company": "Constructor",
-      "title": "Machine Learning Engineer: Ranking & Personalization",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
-      "location": "Remote",
-      "postedAt": "2026-12-19T06:40:12.000Z",
-      "description": "About the Team Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains. As a member of the Personalization team, you will improve the e-commerce experience for hundreds of millions of users across the world by designing, delivering & maintaining high-load real-time services in close collaboration with great engineers both within the team and across other teams such as the Ranking team. The general goal of the Personalization team is providing best-in-class personalization for all e-commerce experiences provided by Constructor. The job can consist of, but is not limited to: Improve personalized experience across different products, domain verticals and platforms Improve business KPIs by validating hypotheses around personalization Research different personalization approaches to provide the best outcome to the business Model user interactions to provide the best experience to shoppers Collaborate with technical and non-technical business partners to develop and update personalization capabilities Communicate with stakeholders within and outside the team We love working together to help each other succeed, and are committed to maintaining an open, cooperative culture as we grow. We get to the right answer with empathy, ownership and passion for making an impact. Requirements Hard skills 3+ years of professional experience in applied machine learning Proficiency with Python, SQL and the big data stack for end-to-end ML product development Experience building, shipping, and maintaining personalization / recommender / ranking systems in production Experience with any of the major public cloud platforms will be a plus Experience with design and analysis of A/B tests Great skills delivering & communicating business value to stakeholders Soft skills Excellent English communication skills Experience collaborating in cross-functional teams Ability to deep dive into problems and provide actionable outcomes Ability to work autonomously and independently Proactivity Benefits 🧠 Work with smart and empathetic people who will help you grow and make a meaningful impact. 🎉 Regular team offsite events to connect and collaborate. 🌎 Fully remote team - choose where you live. 🏝️ Unlimited vacation time - we strongly encourage all of our employees take at least 3 weeks per year. 🛋️ Work from home stipend! We want you to have the resources you need to set up your home office. 💻 Apple laptops provided for new employees. 🧑‍🎓 Training and development budget for every employee, refreshed each year. 👪 Maternity & Paternity leave for qualified employees. 📈 Stock options - offered in addition to the base salary Compensation The base salary for this role starts at $90K+ USD for Mid-level and $100K USD for Senior. Your starting salary will depend on your experience, skills, and the level we align on during the interview process. 🎯 Experience level: We actively recruit Mid-level Engineers and above to support high productivity in our remote-first environment. We are not currently hiring for entry-level or Junior Engineer positions. Diversity, Equity, and Inclusion at Constructor At Constructor.io we are committed to cultivating a work environment that is diverse, equitable, and inclusive. As an equal opportunity employer, we welcome individuals of all backgrounds and provide equal opportunities to all applicants regardless of their education, diversity of opinion, race, color, religion, gender, gender expression, sexual orientation, national origin, genetics, disability, age, veteran status or affiliation in any other protected group. Studies have shown that women and people of color may be less likely to apply for jobs unless they meet every one of the qualifications listed. Our primary interest is in finding the best candidate for the job. We encourage you to apply ",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "constructor|machine learning engineer ranking personalization",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-19T15:29:10.983Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "remote-qa-automation-engineer-backend-330912",
-      "company": "Ideasoft",
-      "title": "QA Automation Engineer (Backend)",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
-      "location": "Remote",
-      "postedAt": "2026-12-19T00:40:13.000Z",
-      "description": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with a strong understanding of business needs to deliver impactful digital products. Our capabilities span blockchain infrastructure, wallet development, decentralized systems, enterprise integrations, and end-to-end Web3 product development. We help startups, enterprises, and technology innovators unlock the full potential of ADI Chain, building and implementing ADI-powered solutions that drive adoption, create tangible value, and deliver lasting business impact. With a globally distributed team and offices in Lisbon, Warsaw, Prague, New York, Toronto, and Abu Dhabi, IdeaSoft brings together international talent, technical excellence, and a global perspective to shape the future of blockchain technology. We are looking for a talented and motivated QA Automation Engineer to help ensure the quality, reliability, and security of our endpoint security applications and cloud management platform. You will design and maintain automated backend tests, strengthen our regression coverage, and work closely with development and product teams to identify and resolve issues quickly. What you’ll do Design, develop, and maintain automated tests for REST APIs and backend services. Cover positive and negative scenarios, including input validation, permissions, authentication, and test-data cleanup. Translate tickets, API definitions, and test cases into reliable, maintainable automated scenarios. Maintain and improve the test framework, including shared utilities, test data, environment-specific configuration, and test suites. Integrate and run automated tests in CI/CD pipelines. Analyze test failures and distinguish product defects from issues in the test code or environment. Report clear, reproducible bugs and follow them through to verification and resolution. Improve test speed and stability by reducing flakiness and expanding regression coverage. Use AI tools to accelerate test development while keeping the code readable, maintainable, and properly reviewed. Collaborate with developers and other QA engineers to improve overall product quality. Requirements 2–3 years of hands-on experience in backend or API test automation. Strong programming skills in Java and a focus on clean, maintainable code. Experience with a test framework such as TestNG or PyTest and a REST API testing library. Strong understanding of REST and HTTP, including methods, status codes, JSON, authentication, and pagination. Experience with CI/CD and running automated tests from the command line. Proficiency with Git and pull-request workflows. Experience with Jira or a similar issue tracker and a test management tool. Solid testing fundamentals, including test design, edge-case analysis, and regression testing. Clear written English and the ability to describe issues so they can be reproduced quickly. Nice to have Experience in cybersecurity or endpoint security. Background working with multi-tenant or enterprise platforms. Experience using AI tools or AI agents in a testing workflow. Experience with Docker, cloud platforms, or API performance testing. Ready to make an impact? If this opportunity excites you and you believe your experience could be a great addition to our team, we'd love to hear from you. Apply and let's explore what we can build together! We are committed to providing an inclusive and respectful recruitment experience. We welcome applications from people with diverse backgrounds, experiences, and perspectives . Find Jobs in Germany on Arbeitnow",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "ideasoft|qa automation engineer",
+      "uid": "tester-work|qa testers wanted in uruguay",
       "family": "qa-automation",
       "seniority": "junior",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-19T15:29:10.983Z",
+      "scope": "latam",
+      "firstSeen": "2026-12-20T15:42:18.253Z",
       "isNew": true
     },
     {
@@ -91,7 +53,7 @@
       "seniority": "junior",
       "scope": "unknown",
       "firstSeen": "2026-12-19T15:29:10.983Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "remotive",
@@ -255,6 +217,26 @@
     },
     {
       "source": "greenhouse",
+      "externalId": "6668068003",
+      "company": "Sezzle",
+      "title": "Junior Software Engineer with Accounting Experience (LATAM)",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6668068003",
+      "location": "Colombia, Remote",
+      "postedAt": "2025-07-31T17:53:57-04:00",
+      "description": "<p><strong>The salary range for this role is $1,500 - $4,000 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated <em>Junior Software Engineer with a unique blend of </em><strong><em>accounting experience </em></strong> who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. <em>This role is tailored for professionals who started their careers in accounting but pivoted to engineering and now want to leverage their domain expertise to solve technical challenges in fintech.</em> This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Application submitted (you are here)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Wonderlic test (30-40 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Coding assessment (~1.5 hours)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with recruiters (30 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineers (1 hour)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineering leadership (30-45 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong>What You'll Do:</strong></p> <ul> <li><em>Collaborate with cross-functional teams to enhance and maintain software solutions for financial processes.</em></li> <li>Be an integral part of the software development lifecycle.</li> <li>Work as an integrated team member developing new features.</li> <li><em>Leverage accounting background to identify gaps and </em><strong><em>improve automation and reconciliation workflows</em></strong><em>.</em></li> <li>Evaluate and deploy software tools, processes, and metrics.</li> <li>Provide support and consulting on software systems usage.</li> <li>Ensure compliance with project plans ",
+      "remoteHint": null,
+      "sources": [
+        "greenhouse"
+      ],
+      "uid": "sezzle|junior software engineer with accounting experience latam",
+      "family": "developer",
+      "seniority": "junior",
+      "scope": "latam",
+      "firstSeen": "2026-12-10T21:48:03.089Z",
+      "isNew": false
+    },
+    {
+      "source": "greenhouse",
       "externalId": "6233081003",
       "company": "Sezzle",
       "title": "Software Engineer Intern",
@@ -296,6 +278,70 @@
   ],
   "unspecified": [
     {
+      "source": "jobicy",
+      "externalId": "170148",
+      "company": "Cloudbeds",
+      "title": "Advanced Support Specialist RMS",
+      "url": "https://jobicy.com/jobs/170148-advanced-support-specialist-rms",
+      "location": "LATAM",
+      "postedAt": "2026-12-20T09:17:21.000Z",
+      "description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. How You'll Make an Impact As an Advanced Support Specialist for RMS, you'll be a hands-on technical resolver within Advanced Support and the team's go-to expert on Cloudbeds' Revenue Management System. You'll resolve complex RMS, distribution and integration issues for customers running RMS alongside Cloudbeds PMS, and share what you learn to help Tier 1 colleagues build their confidence supporting revenue management. Your hospitality and revenue management background lets you read the actual business impact behind a technical failure: a rate that didn't push, a pricing recommendation that looks wrong, or a forecast built on incomplete data hits a property's revenue directly, so you drive resolution with urgency, expertise and empathy. Our Advanced Support Team Advanced Support is Cloudbeds' specialist resolver group for complex integrations and product issues, supporting Tier 1 colleagues and working closely with Product, Engineering, Customer Success Operations, Training & Enablement and Onboarding. Each specialist owns a product area and builds additional badges over time, so the team stays resilient. We measure ourselves on investigation quality as well as customer outcomes. What You Bring to the Team Resolve complex RMS, technical and integration issues end to end for Cloudbeds customers, including pricing recommendations, rate rules, rate pushes, and data sync between Cloudbeds PMS and RMS, managing high-priority cases from initial investigation through to resolution across phone, email, chat and any other channel Cloudbeds uses. Build deep working knowledge of Cloudbeds RMS and how it connects with Cloudbeds PMS, distribution and the wider partner ecosystem, so you can trace a pricing issue end to end. When new RMS features or revenue-management partner integrations are introduced, take part in testing and documentation before they launch to customers, so complexity is never a surprise for a customer or a colleague. Handle complex RMS activation, configuration and routine maintenance directly, minimizing the need to escalate issues to Product or Engineering. Advocate for customers on critical RMS and integration failures, pulling in technical and revenue management expertise from across Cloudbeds to protect pricing continuity and restore connectivity for strategic accounts, and proactively call customers or use other high-touch channels for complex, sensitive issues. Build strong customer relationships with empathy to drive loyalty, retention and RMS adoption, and gather customer feedback and requirements to inform future releases. Support Tier 1 agents and colleagues across Support, Onboarding, Account Management and Customer Growth by answering RMS and revenue management questions, explaining root causes and flagging knowledge gaps, and work with Product, Training & Enablement, Onboarding and other teams to create and update RMS training materials and documentation. Collaborate closely with the Product Manager, sharing customer insights and support trends to identify future opportunities to grow the product. Use Cloudbeds' AI support tools (QA scoring, triage and investigation) day to day, and document and validate inve",
+      "remoteHint": true,
+      "seniorityHint": null,
+      "scopeHint": "latam",
+      "sources": [
+        "jobicy"
+      ],
+      "uid": "cloudbeds|advanced support specialist rms",
+      "family": "tech-support",
+      "seniority": "unspecified",
+      "scope": "latam",
+      "firstSeen": "2026-12-20T15:42:18.253Z",
+      "isNew": true
+    },
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "location": "Remote",
+      "postedAt": "2026-12-20T00:40:18.000Z",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role The Payments team owns how ElevenLabs charges customers: billing, usage tracking, pricing and payments across self-serve and enterprise. Everything we do has to be correct, because it underpins the company's revenue and is immediately visible to every customer and team. We are hiring full stack engineers (backend leaning) to expand and evolve our payments systems. Your responsibilities might include: Building and maintaining usage tracking so that requests are metered accurately without impacting latency. Leading our migration of enterprise pricing and usage processing, including new stream-processing services for usage events. Making it easy for customers to upgrade and pay, including paying through different entities and supporting new payment providers. Working with Finance and Tax teams to meet compliance, audit and reporting requirements. Enabling pricing and Growth experiments with Growth and product teams. Debugging complex customer billing scenarios: piecing together what happened from the customer's experience, logs and code, and fixing the cause. Collaborating with Sales, FDEs, Finance and engineers across the company. Much of this work extends or replaces systems that already exist, so you will scope carefully, plan migrations, and roll changes out without disrupting customers. Requirements We do not require any formal experience, certifications, or degre",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow",
+        "jobicy"
+      ],
+      "uid": "elevenlabs|full stack engineer payments engineering",
+      "family": "developer",
+      "seniority": "unspecified",
+      "scope": "worldwide",
+      "firstSeen": "2026-12-20T15:42:18.253Z",
+      "isNew": true
+    },
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "location": "Remote",
+      "postedAt": "2026-12-20T00:40:18.000Z",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role Core Platform builds the foundations every other team at ElevenLabs builds on: how users, workspaces and permissions work across our products. Our systems sit on the path of every request and are relied on by millions of users and by enterprise customers, so correctness, security and safe rollout matter as much as speed. We are hiring full stack engineers (backend leaning) for two focus areas. Depending on the team you join, your responsibilities might include: Workspaces & User Management (serving external customers) Building and improving the building blocks customers touch directly: API keys, login experience, analytics, admin tooling, workspace security and more Working closely with Sales, FDEs and customer teams to turn enterprise and self-serve feedback into the right improvements, and helping large customers with complex organisational structures. Shipping customer-facing features end to end, from backend services to the admin and settings UI. Permissions & Resources (serving ElevenLabs engineering teams) Designing and building generic resource and permissioning services that product teams use to build features safely and quickly. Solving hard, largely greenfield problems at scale, for example how a customer with a million agents assigns and manages access. Working across product teams to understand their needs, and driving adoption with changes that don't re",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow",
+        "jobicy"
+      ],
+      "uid": "elevenlabs|full stack engineer platform engineering",
+      "family": "developer",
+      "seniority": "unspecified",
+      "scope": "worldwide",
+      "firstSeen": "2026-12-20T15:42:18.253Z",
+      "isNew": true
+    },
+    {
       "source": "greenhouse",
       "externalId": "8497989",
       "company": "Cloudflare",
@@ -323,7 +369,7 @@
       "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
       "location": "Latin America",
       "postedAt": "2026-12-16T08:40:07.000Z",
-      "description": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2yearsâ experience in area of responsibility Unisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law. This commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com or alternatively Toll Free: 888-560-1782 (Prompt 4). Â US job seekers can find more information about Unisysâ Â EEO commitment here . Please mention the word **BEAUTIFY** and tag RMTM1LjE4LjI0NC44NA== when applying to show you read the job post completely (#RMTM1LjE4LjI0NC44NA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2yearsâ experience in area of responsibility Unisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law. This commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com or alternatively Toll Free: 888-560-1782 (Prompt 4). Â US job seekers can find more information about Unisysâ Â EEO commitment here . Please mention the word **BEAUTIFY** and tag RMy40Mi4xNTcuMTY0 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTY0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "remoteHint": true,
       "sources": [
         "remoteok"
