@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-22T17:34:51.575Z",
+  "generatedAt": "2026-12-23T17:20:55.572Z",
   "totals": {
-    "fetched": 4235,
+    "fetched": 4173,
     "sources": 8,
-    "junior": 13,
+    "junior": 12,
     "unspecified": 18,
-    "new": 2
+    "new": 3
   },
   "families": {
-    "tech-support": 5,
-    "developer": 26
+    "developer": 27,
+    "tech-support": 3
   },
   "jobs": [
     {
       "source": "himalayas",
-      "externalId": "https://himalayas.app/companies/dyopath/jobs/service-desk-level-1-analyst",
-      "company": "DYOPATH",
-      "title": "Service Desk Level 1 Analyst",
-      "url": "https://himalayas.app/companies/dyopath/jobs/service-desk-level-1-analyst?utm_source=api",
-      "location": "Mexico",
-      "postedAt": "2026-12-22T16:01:33.000Z",
-      "description": "Join DYOPATH as a Service Desk Level 1 Analyst Are you energized by solving technical puzzles and helping people stay connected and productive? DYOPATH is looking for a Service Desk Level 1 Analyst who is motivated, eager to learn, and committed to delivering exceptional technical support. Why You’ll Love Working Here Purpose with Passion- Join a company whose L.O.V.E. philosophy—Living Our Values Every Day—turns everyday work into meaningful impact. Grow & Thrive- From certifications to career paths, DYOPATH invests in your development. Award-Winning Culture- Recognized for outstanding IT service—and we bring that same dedication to supporting each other. Fun & Respectful Teamwork- A collaborative, upbeat environment where achievements are celebrated. Benefits Savings / Monthly 13% cap Pantry Vouchers 9% deposited every month Christmas Bonus: 25 days of your daily income Vacations - 12 days after the first year Anniversary Bonus - 10 days of base salary Vacation Premium – 40% first year Major Medical Insurance covers you and your immediate family Life Insurance Quarterly Bonus Marriage or Bereavement Time off Maternity/Paternity Time off Ergonomic Chair 250 pesos monthly stipend for internet and electricity Role Overview Location: Remote (Mexico); Must reside within commutable distance to Monterrey, Nuevo Leon Schedule: 1st Shift (3a-12 noon) Monday through Friday; Flexible to cover other shifts based on operational need Pay Rate: 17,000 MXN Your Mission as a Service Desk Level 1 Analyst Respond to incoming phone calls, emails, and chat messages requesting technical support Log all service desk interactions in the ticketing system Provide first-level support for desktop, laptop, printer, mobile device, software, and basic network issues Resolve technical issues when possible and escalate when necessary Ensure timely and accurate resolution of all service desk requests Conduct follow‑up with customers or employees to ensure satisfaction Continuously improve technical skills through training, certifications, and self‑directed learning Participate in special projects as assigned What You Bring to the Team Education & Certifications High school diploma or equivalent required Associate or bachelor’s degree in computer science or related field preferred Relevant certifications (or pursuing): HDI Support Center Analyst (HDI‑SCA) ITIL Foundation Microsoft 365 Certified: Fundamentals CompTIA A+ Experience & Skills 1–2 years of experience in a technical support role, preferably in a service desk environment Strong customer service skills with the ability to explain technical information to non‑technical users Proficiency with Microsoft Office, Windows operating systems, and basic network troubleshooting Knowledge of ITIL or similar frameworks is a plus Ability to work independently and as part of a team Excellent problem‑solving and analytical abilities Ability to manage multiple tasks and prioritize effectively English proficiency (speaking, reading & writing) required Why This Role Stands Out As a Service Desk Level 1 Analyst, you will be the front line of support—helping users resolve issues quickly, building your technical expertise, and growing your IT career within a supportive and mission‑driven organization. You’ll work with a dedicated team and gain valuable experience that paves the way for future advancement. Ready to Start Your IT Career? If you're excited to learn, solve technical challenges, and deliver great service in a people‑first culture, DYOPATH wants to meet you. Apply now to become our next Service Desk Level 1 Analyst. This role is open to applicants in Mexico only. Equal Opportunity Employer DYOPATH is committed to a work environment free of all forms of discrimination. DYOPATH recruits and hires without regard to age, color, disability, gender, gender identity, genetic information, marital status, military status, national origin, race, religion, sexual orientation, veteran status, or any other legally protecte",
+      "externalId": "https://himalayas.app/companies/fcamara/jobs/desenvolvedor-fullstack-junior",
+      "company": "FCamara",
+      "title": "Desenvolvedor Fullstack - Júnior",
+      "url": "https://himalayas.app/companies/fcamara/jobs/desenvolvedor-fullstack-junior?utm_source=api",
+      "location": "Brazil",
+      "postedAt": "2026-12-23T14:07:42.000Z",
+      "description": "Estamos buscando uma pessoa Desenvolvedor Fullstack Júnior para atuar na construção de soluções que conectam tecnologia, experiência do cliente e geração de valor para o negócio. Desenvolvimento de Software: Projetar, desenvolver e manter aplicações escaláveis utilizando TypeScript, e ReactJS. Participar ativamente de todo o ciclo de vida do software, desde a concepção até a entrega e manutenção. Escrever código limpo, testável, reutilizável e eficiente, seguindo as melhores práticas de engenharia. Colaboração em Equipe: Trabalhar em parceria com times de engenharia, design e produto para garantir soluções que atendam às necessidades dos usuários. Realizar revisões de código e oferecer feedback construtivo que promova o crescimento técnico do time. Inovação e Melhoria Contínua: Contribuir com ideias, soluções técnicas e propostas de melhorias contínuas nos produtos e processos. Manter-se atualizado(a) com as últimas tendências em desenvolvimento de software e tecnologias emergentes. Desempenho e Escalabilidade: Garantir alta performance, segurança e escalabilidade das aplicações desenvolvidas. Atuar na resolução de problemas técnicos e na otimização de sistemas em produção. Documentação e Boas Práticas: Documentar arquiteturas, processos e decisões técnicas de forma clara e acessível. Promover e seguir boas práticas de desenvolvimento e padrões de codificação. Experiência comprovada como desenvolvedor(a) fullstack com foco em TypeScript, e ReactJS. Conhecimento sólido em arquitetura de software, design patterns e práticas de desenvolvimento ágil (Scrum, Kanban). Experiência com cloud computing, especialmente AWS (incluindo serviços como Lambda e arquitetura serverless). Habilidades de resolução de problemas, pensamento lógico e espírito analítico. Boa comunicação interpessoal e experiência colaborando com equipes multifuncionais. Diferenciais: Experiência com aplicações distribuídas e mensageria (Kafka, SNS, SQS). Conhecimento em DevOps, CI/CD e infraestrutura como código (Terraform). Práticas de desenvolvimento seguro e conhecimentos em segurança de software. Perfil Comportamental Esperado: Proatividade e Iniciativa: Capacidade de identificar oportunidades e agir com autonomia para melhorar processos e produtos. Orientação para Resultados: Compromisso com entregas de qualidade, dentro dos prazos estabelecidos. Pensamento Analítico: Habilidade para investigar e resolver problemas de forma lógica e eficaz. Comunicação Clara: Facilidade para explicar ideias técnicas a públicos técnicos e não técnicos. Foco no Cliente: Visão centrada na experiência do usuário e na entrega de valor contínuo. Colaboração e Trabalho em Equipe: Espírito de equipe, compartilhamento de conhecimento e incentivo ao desenvolvimento coletivo. Inovação e Criatividade: Disposição para experimentar novas abordagens e propor soluções disruptivas. Originally posted on Himalayas",
       "remoteHint": true,
       "seniorityHint": "junior",
       "scopeHint": "latam",
       "sources": [
         "himalayas"
       ],
-      "uid": "dyopath|service desk level 1 analyst",
-      "family": "tech-support",
+      "uid": "fcamara|desenvolvedor fullstack junior",
+      "family": "developer",
       "seniority": "junior",
       "scope": "latam",
-      "firstSeen": "2026-12-22T17:34:51.575Z",
+      "firstSeen": "2026-12-23T17:20:55.572Z",
       "isNew": true
     },
     {
@@ -216,26 +216,6 @@
     },
     {
       "source": "greenhouse",
-      "externalId": "6668068003",
-      "company": "Sezzle",
-      "title": "Junior Software Engineer with Accounting Experience (LATAM)",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6668068003",
-      "location": "Colombia, Remote",
-      "postedAt": "2025-07-31T17:53:57-04:00",
-      "description": "<p><strong>The salary range for this role is $1,500 - $4,000 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated <em>Junior Software Engineer with a unique blend of </em><strong><em>accounting experience </em></strong> who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. <em>This role is tailored for professionals who started their careers in accounting but pivoted to engineering and now want to leverage their domain expertise to solve technical challenges in fintech.</em> This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Application submitted (you are here)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Wonderlic test (30-40 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Coding assessment (~1.5 hours)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with recruiters (30 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineers (1 hour)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineering leadership (30-45 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong>What You'll Do:</strong></p> <ul> <li><em>Collaborate with cross-functional teams to enhance and maintain software solutions for financial processes.</em></li> <li>Be an integral part of the software development lifecycle.</li> <li>Work as an integrated team member developing new features.</li> <li><em>Leverage accounting background to identify gaps and </em><strong><em>improve automation and reconciliation workflows</em></strong><em>.</em></li> <li>Evaluate and deploy software tools, processes, and metrics.</li> <li>Provide support and consulting on software systems usage.</li> <li>Ensure compliance with project plans ",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "sezzle|junior software engineer with accounting experience latam",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "greenhouse",
       "externalId": "6233081003",
       "company": "Sezzle",
       "title": "Software Engineer Intern",
@@ -277,46 +257,44 @@
   ],
   "unspecified": [
     {
-      "source": "jobicy",
-      "externalId": "170506",
-      "company": "Cloudbeds",
-      "title": "Advanced Support Specialist, Reports",
-      "url": "https://jobicy.com/jobs/170506-advanced-support-specialist-reports",
-      "location": "LATAM",
-      "postedAt": "2026-12-22T11:33:05.000Z",
-      "description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. 𝗛𝗼𝘄 𝗬𝗼𝘂'𝗹𝗹 𝗠𝗮𝗸𝗲 𝗮𝗻 𝗜𝗺𝗽𝗮𝗰𝘁: As an Advanced Support Coach for Payments, you'll be the go-to expert for CB Pay issues: chargebacks, payouts, disputes, and reconciliation- the kind of cases where real money and real trust are on the line. You won't just be reactive: you'll also help hoteliers get set up for success with payments from day one through proactive onboarding and enablement. You'll be a product advocate too, feeding what you learn from real payment issues back to our product team so the next customer doesn't hit the same wall. This role sits at the intersection of hospitality, fintech, and genuine customer care, and you'll need to be comfortable working through incomplete information to get to the right answer. 𝗢𝘂𝗿 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱 𝗦𝘂𝗽𝗽𝗼𝗿𝘁 𝗧𝗲𝗮𝗺: Our Advanced Support team takes on the CB Pay issues that need real depth: the chargebacks, the reconciliation questions, the disputes that require someone who actually understands how payments work. We care as much about preventing the next issue as solving the current one, and we bring the same hospitality mindset to a payments conversation that the rest of Cloudbeds brings to a front desk. 𝗪𝗵𝗮𝘁 𝗬𝗼𝘂 𝗕𝗿𝗶𝗻𝗴 𝘁𝗼 𝘁𝗵𝗲 𝗧𝗲𝗮𝗺: Serve as the advanced point of contact for CB Pay issues, including chargebacks, payouts, disputes, and reconciliation, where the financial and reputational stakes are real Proactively support hoteliers through payments onboarding and enablement, not just reactive troubleshooting Investigate and resolve complex payment issues, working through incomplete or unclear information to get to the right answer Act as a product advocate, feeding what you learn from real payment issues back to Product and Engineering Educate customers on payments best practices to reduce future disputes and chargebacks Track and report on case outcomes and payments-related trends 𝗪𝗵𝗮𝘁 𝗦𝗲𝘁𝘀 𝗬𝗼𝘂 𝗨𝗽 𝗳𝗼𝗿 𝗦𝘂𝗰𝗰𝗲𝘀𝘀: Hospitality operations experience, ideally with a track record of growth in the role A few years of experience in payments or fintech Comfortable working with numbers and reporting Strong problem-solving skills, able to dig deep into complex, technical payment issues Excellent written and verbal communication skills 𝗕𝗼𝗻𝘂𝘀 𝗦𝗸𝗶𝗹𝗹𝘀 𝘁𝗼 𝗦𝘁𝗮𝗻𝗱 𝗢𝘂𝘁 (𝗢𝗽𝘁𝗶𝗼𝗻𝗮𝗹): Knowledge of PCI compliance and chargeback rules Fluency in Spanish or Portuguese 𝗖𝗼𝗺𝗽𝗲𝗻𝘀𝗮𝘁𝗶𝗼𝗻: Depending on your skills and experience, you can expect your annual compensation to be between $ 70,000 and $89,000 USD. (The salary is only for US-based candidates). Work Authorization: Please note that applicants must be currently authorized to work in the location where the position is located without requiring visa sponsorship. At this time, Cloudbeds is unable to provide sponsorship for work visas. What to Expect - Your Journey with Us Behind Cloudbeds' revolutionary technology is a team redefining what's possible in hospitality. We're 650+ team members across 40+ countries, bringing together elite engineers, AI architects, world-class designers, hoteliers, and hospitality veterans to solve challenges others haven't dared",
-      "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
-      "sources": [
-        "jobicy"
-      ],
-      "uid": "cloudbeds|advanced support specialist reports",
-      "family": "tech-support",
-      "seniority": "unspecified",
-      "scope": "latam",
-      "firstSeen": "2026-12-22T17:34:51.575Z",
-      "isNew": true
-    },
-    {
       "source": "arbeitnow",
-      "externalId": "professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "company": "IQ Plus AG",
-      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "location": "Winterthur",
-      "postedAt": "2026-12-21T18:30:57.000Z",
-      "description": "Für unseren Kunden suchen wir einen erfahrenen ICT Test Engineer zur Unterstützung eines bestehenden interdisziplinären BizDevOps-Teams im Bereich der Weiterentwicklung einer Applikation zur Auftragsplanung und Ressourcendisposition. Die Produktentwicklung erfolgt nach dem Scaled Agile Framework (SAFe). Zu Ihren Aufgaben gehören die Planung, Vorbereitung und Durchführung manueller Tests sowie die Erstellung, Pflege und Ausführung von Regressionstests. Sie identifizieren, dokumentieren und verfolgen Fehler in Jira bis zu deren Behebung. In enger Zusammenarbeit mit dem BizDevOps-Team klären Sie Anforderungen, Testdaten und Abnahmekriterien. Weiter führen Sie explorative Tests durch, erstellen Testfälle auf Basis von User Stories und wirken bei der kontinuierlichen Optimierung der Testprozesse und Testdokumentation mit. Der Einsatz erfolgt mit einem Pensum von 80–100%. Nach der Einarbeitung sind wöchentlich 20–40% Homeoffice möglich. Der fixe Teamtag vor Ort ist jeweils am Donnerstag. Muss-Kriterien: Mehrjährige Erfahrung in der Durchführung manueller Tests und Regressionstests Sicherer Umgang mit Test- und Issue-Management-Tools (z. B. Jira, Xray) Erfahrung in der Erstellung und Pflege von Testfällen und Testdokumentationen Erfahrung in der Durchführung von End-to-End-Tests (E2E), auch disziplinübergreifend Erfahrung mit Exploratory Testing und reproduzierbarer Fehleranalyse Gute Kenntnisse agiler Methoden (SAFe) und Erfahrung in der Zusammenarbeit in agilen Teams Ausgeprägte analytische Fähigkeiten, hohe Qualitätsorientierung sowie selbstständige und zuverlässige Arbeitsweise Sehr gute Deutschkenntnisse in Wort und Schrift (mindestens Niveau C1) Soll-Kriterien: Branchenkenntnisse im Bahnumfeld Erfahrung mit Testautomatisierungs-Frameworks (z. B. ECT) zur Unterstützung von Regressionstests Kenntnisse im Schnittstellentesting (API, Kafka) Erfahrung im Testing mobiler Applikationen (iOS/Android) Erfahrung in der Durchführung von Schulungen und Know-how-Transfers sowie in der proaktiven Optimierung von Testprozessen Find more English Speaking Jobs in Switzerland on Arbeitnow",
+      "externalId": "remote-data-analytics-engineer-bonn-345441",
+      "company": "virtual7 GmbH",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441",
+      "location": "Homeoffice",
+      "postedAt": "2026-12-23T12:31:53.000Z",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 08. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet. Die Aufgaben im Detail: Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln Arbeiten mit PaaS der Data Analytics und Big Data Platform Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert Aufbau und Betrieb wesentlicher Anwendungskomponenten Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten, Statistische Absicherung von Testergebnissen mind. 3 Jahre Erfahrung im Bereich Machine Learning, Anomaly Detection, Feature Engineering mind. 3 Jahre Erfahrung mit relationalen DB, PostgreSQL, Oracle, MySQL mind. 3 Jahre Erfahrung mit agilen Arbeitsweisen, Scrum, Kanban mind. 3 Jahre Erfahrung mit Big Data Processsing Frameworks mind. 3 Jahre Erfahrung in der Build Automatisierung CI/CD Pipelines, GiLab Pipelines mind. 3 Jahre Erfahrung in Datenvisualisierung, Exploration, Apache Superset mind. 3 Jahre Erfahrung in Anwendung von Softwarequalitätssicherungs-Prinzipien, Code Review, Clean Code, SOLID, statische Code Analyse mind. 1 Jahr Erfahrung in Linux System Administration mind. 1 Jahr Erfahrung mit Containertechnologien Kubernetes #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Anna-Lena, Alicja, Jörg und Svenja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker +49 721 619017 31 Find Jobs in Germany on Arbeitnow",
       "remoteHint": true,
       "sources": [
         "arbeitnow"
       ],
-      "uid": "iq-plus-ag|professional ict test engineer bizdevops engineer",
+      "uid": "virtual7-gmbh|data analytics engineer",
       "family": "developer",
       "seniority": "unspecified",
       "scope": "unknown",
-      "firstSeen": "2026-12-21T19:49:56.226Z",
-      "isNew": false
+      "firstSeen": "2026-12-23T17:20:55.572Z",
+      "isNew": true
+    },
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+      "company": "virtual7 GmbH",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+      "location": "Homeoffice",
+      "postedAt": "2026-12-23T12:31:53.000Z",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine sichere Software Supply Chain für eine hochsichere, physisch isolierte Multi-Cloud-Plattform (Air-gapped) im öffentlichen Sektor weiterzuentwickeln. Ziel des Projekts ist es, den automatisierten, sicheren und nachvollziehbaren Transfer von Software-Artefakten aus externen Quellen in isolierte Cloud-Umgebungen zu ermöglichen. Die Aufgaben im Detail: Konzeption und Weiterentwicklung einer flexiblen Secure Software Supply Chain für unterschiedliche Cloud-Technologie-Stacks Automatisierter Bezug von Software-Artefakten aus externen Repositories Integration skalierbarer, Kubernetes-basierter Antivirus-Scanner in Artefakt-Import-Pipelines Verarbeitung unterschiedlicher Artefaktformate (OCI Container Images, Helm Charts, ISO-Images, Archive und Binärdateien) Sicherstellung der Artefakt-Integrität durch kryptografische Prüfsummen und Signaturen (z. B. Cosign) Bündelung, Kompression und Vorbereitung von Artefakten für den Air-Gap-Transfer (z. B. OCI, TAR, OCM) Betrieb einer skalierbaren, mandantenfähigen Artefakt-Registry-Infrastruktur auf Kubernetes Entwicklung und Betrieb von Kubernetes-Operatoren in Go (Golang) und API Extensions zur automatisierten Beschaffung, Verwaltung und Prüfung von Artefakten MUST-HAVES FÜR DIESE POSITION Mindestens 3 Jahre Erfahrung mit Go (Golang), Python und der Entwicklung von Kubernetes-Operatoren Mindestens 3 Jahre Erfahrung im Bereich DevOps oder DevSecOps, insbesondere im Aufbau und in der Nutzung von CI/CD-Pipelines Mindestens 3 Jahre Erfahrung im Aufbau und Betrieb von Kubernetes-Umgebungen Mindestens 3 Jahre Erfahrung mit Linux, Automatisierung und Scripting Mindestens 3 Jahre Erfahrung mit Infrastructure as Code (IaC) und GitOps Mindestens 3 Jahre Erfahrung mit SDLC, Codeversionierung und Git Mindestens 3 Jahre Erfahrung mit Ceph, Rook und Object Storage Mindestens 3 Jahre Erfahrung im Betrieb von OCI-Registries auf Kubernetes (z. B. Harbor, Nexus Repository, Artifactory, Zot) Mindestens 3 Jahre Erfahrung mit Artefakt-Signierung, kryptografischen Hashes (SHA-256/512) und Provenance (Herkunftsnachweis) Mindestens 3 Jahre Erfahrung mit SBOMs (Software Bill of Materials) und automatisierten Security-Scannern (z. B. Falco) Mindestens 3 Jahre Erfahrung in der Dokumentation von User Stories und Features in Jira Mindestens 3 Jahre Erfahrung mit agilen Methoden (Scrum oder Kanban) Mindestens 2 Jahre Erfahrung mit physisch oder logisch isolierten IT-Umgebungen (Air-gapped) Nice to have: Mindestens 2 Jahre Erfahrung in der resilienten Verarbeitung von Großdateien über 10 GB (Multipart-Downloads, Chunking, Resume-Mechanismen und On-the-fly-Prüfsummenvalidierung) DEIN NEUER PROJEKTEINSATZ Flexible Arbeitszeiten: Aufgaben können zeitlich flexibel erledigt werden. Remote-Möglichkeit: Ortsunabhängiges Arbeiten, z. B. im Homeoffice oder mobil. Freie Projektwahl: Projekte werden passend zum Profil und zu den Interessen ausgewählt. Selbstbestimmte Organisation: Eigenständige Planung und Strukturierung der Arbeit. Fairer Austausch: Klare Kommunikation und wertschätzende Zusammenarbeit auf Augenhöhe. #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Jörg, Anna-Lena und Alicja virtual7 Recruitin",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow"
+      ],
+      "uid": "virtual7-gmbh|cloud devsecops engineer software supply chain security",
+      "family": "developer",
+      "seniority": "unspecified",
+      "scope": "unknown",
+      "firstSeen": "2026-12-23T17:20:55.572Z",
+      "isNew": true
     },
     {
       "source": "greenhouse",
