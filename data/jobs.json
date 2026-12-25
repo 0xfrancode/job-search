@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T17:17:06.622Z",
+  "generatedAt": "2026-12-25T17:14:41.056Z",
   "totals": {
-    "fetched": 4154,
+    "fetched": 4142,
     "sources": 8,
-    "junior": 12,
+    "junior": 11,
     "unspecified": 18,
-    "new": 2
+    "new": 1
   },
   "families": {
     "tech-support": 4,
-    "developer": 26
+    "developer": 25
   },
   "jobs": [
     {
@@ -194,26 +194,6 @@
     },
     {
       "source": "greenhouse",
-      "externalId": "6668068003",
-      "company": "Sezzle",
-      "title": "Junior Software Engineer with Accounting Experience (LATAM)",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6668068003",
-      "location": "Colombia, Remote",
-      "postedAt": "2025-07-31T17:53:57-04:00",
-      "description": "<p><strong>The salary range for this role is $1,500 - $4,000 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated <em>Junior Software Engineer with a unique blend of </em><strong><em>accounting experience </em></strong> who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. <em>This role is tailored for professionals who started their careers in accounting but pivoted to engineering and now want to leverage their domain expertise to solve technical challenges in fintech.</em> This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Application submitted (you are here)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Wonderlic test (30-40 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Coding assessment (~1.5 hours)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with recruiters (30 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineers (1 hour)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineering leadership (30-45 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong>What You'll Do:</strong></p> <ul> <li><em>Collaborate with cross-functional teams to enhance and maintain software solutions for financial processes.</em></li> <li>Be an integral part of the software development lifecycle.</li> <li>Work as an integrated team member developing new features.</li> <li><em>Leverage accounting background to identify gaps and </em><strong><em>improve automation and reconciliation workflows</em></strong><em>.</em></li> <li>Evaluate and deploy software tools, processes, and metrics.</li> <li>Provide support and consulting on software systems usage.</li> <li>Ensure compliance with project plans ",
-      "remoteHint": null,
-      "sources": [
-        "greenhouse"
-      ],
-      "uid": "sezzle|junior software engineer with accounting experience latam",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "greenhouse",
       "externalId": "6233081003",
       "company": "Sezzle",
       "title": "Software Engineer Intern",
@@ -256,24 +236,24 @@
   "unspecified": [
     {
       "source": "jobicy",
-      "externalId": "171168",
-      "company": "Airtm",
-      "title": "Infrastructure Engineer",
-      "url": "https://jobicy.com/jobs/171168-infrastructure-engineer-7",
-      "location": "LATAM",
-      "postedAt": "2026-12-24T13:10:52.000Z",
-      "description": "This role is open for LATAM based candidates About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are slow, expensive, and often lose value to inflation. This limits the potential of millions of talented individuals. Airtm’s solution is a swift and comprehensive financial platform that facilitates low-value cross-border payments and local cash-outs. As pioneers in stablecoin-payment infrastructure, Airtm has built the most advanced cross-border payment system available on the market. As a company married to the world of online work, Airtm will go beyond payments to build the necessary infrastructure the online-work economy needs to thrive. We are fostering an entirely new economy, giving individuals, communities, and countries the tools to take control of their financial destinies. About the Role We're looking for an Infrastructure Engineer to design, build, and maintain our cloud infrastructure and platform systems. You'll work closely with development teams to create scalable, reliable, and secure infrastructure that powers our products. Essential Duties and Responsibilities Designs, implements, and manages AWS cloud infrastructure, including VPCs, EC2, RDS, S3, IAM, Lambda, and other foundational services. Develops and maintains Terraform modules to provision and manage infrastructure in a repeatable, version-controlled manner. Deploys, manages, and optimizes Kubernetes clusters (EKS), handling workload orchestration, autoscaling, and resource management. Builds and improves continuous integration and deployment (CI/CD) pipelines to enable fast, safe, and automated releases. Implements logging, monitoring, and alerting solutions to ensure system health and enable rapid incident response. Applies strict infrastructure security best practices, manages secrets, and ensures compliance with internal security policies. Writes scripts and tools to automate operational tasks, reducing manual toil and improving the overall developer experience. Creates and maintains runbooks, architecture diagrams, and technical documentation. Partners with development teams to improve platform reliability and streamline application deployments. Participates in an on-call rotation schedule to respond to production incidents and ensure continuous system reliability. Designs and provisions cloud infrastructure specifically tailored to support scalable AI/LLM workloads and agentic systems, ensuring optimized compute resource allocation and high availability. Evaluates and integrates AI-driven DevOps tools and LLM-assisted automations into the platform workflow to accelerate incident response, infrastructure provisioning, and operational troubleshooting. Qualifications Location: This role is fully remote and open exclusively to candidates based in LATAM. Experience: 4+ years of proven experience in infrastructure, DevOps, or platform engineering. Strong proficiency with AWS services and modern cloud architecture patterns. Hands-on experience utilizing Terraform for Infrastructure as Code (IaC). Solid understanding of Kubernetes concepts (deployments, services, ingress, RBAC, Helm charts) and containerization utilizing Docker. Proficiency in TypeScript and Bash scripting. Familiarity with standard CI/CD tools (e.g., GitHub Actions, GitLab CI, ArgoCD). Strong understanding of networking fundamentals (DNS, load balancing, firewalls, VPNs). Hands-on experience provisioning infrastructure for AI agent frameworks (e.g., LangChain, LlamaIndex, CrewAI) or deploying LLMs in a production or near-production context. Strong troubleshooting, problem-solving, and cross-functional communication skills. Nice to Have: Experience coding in Golang. Knowledge of GitOps pra",
+      "externalId": "171516",
+      "company": "Canonical",
+      "title": "MLOps Field Engineer",
+      "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
+      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
+      "postedAt": "2026-12-25T12:17:35.000Z",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring an MLOps Field Engineer to help global companies embrace AI/ML in their business, using the latest open source capabilities on public and private cloud infrastructure, Linux and Kubernetes. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Ubuntu, Kubeflow, MLFlow, Feast, DVC and related analytics, machine learning and data technologies. We are working to create the world's best open source data platform, covering traditional SQL databases and today's NoSQL data stores, as well as the machinery which turns data into insights and executable models. The people who love this role are MLOps engineers who enjoy customer conversations and solving customer problems during the presales cycle. They are solutions architects who like to solve customer problems through architecture, presentations and training. This role is highly focused on designing ML architectures for external customers. It is not a software development role. This role is particularly suited to candidates with a technical background who are business minded and driven by commercial success. This role is on our global Field Engineering team and will work closely with enterprise sales leads. We are specifically looking for people interested in solving the most difficult problems in modern data architectures. Training LLMs on multiple Kubernetes clusters deployed on a hybrid cloud infrastructure with GPU sharing across multiple teams? Processing 10M events in real time for financial transactions? Object detection on 10k parallel 4K video streams? These are the problems we solve day to day. Location : Most of our colleagues work from home. We are growing teams in EMEA, Americas and APAC time zones, so can accommodate candidates from almost any country. What your day will look like The global Field Engineering team members are Linux and cloud solutions architects for our customers, designing private and public cloud solutions fitting their workload needs. They are the cloud consultants who work hands-on with the technologies by deploying, testing and handing over the solution to our support or managed services team at the end of a project. They are also software engineers who use Python to develop Kubernetes operators and Linux open source infrastructure-as-code. Work across the entire Linux stack, from kernel, networking, storage, to applications, Architect cloud infrastructure solutions like Kubernetes, Kubeflow, OpenStack and Spark, Deliver solutions either on-premise or in public cloud (AWS, Azure, Google Cloud), Collect customer business requirements and advise them on Ubuntu and relevant open source applications, Grow a healthy, collaborative engineering culture in line with the company values, Deliver presentations and demonstrations of Ubuntu Pro and AI/ML capabilities to prospective and current clients, Liaise with product teams to give them feedback on requirements to influence roadmap, Work collaboratively with your sales team to reach our common targets, Global travel up to 30% of time for internal, external events and customer meetings. What we are looking for in you Exceptional academic track record from both high school and university, Undergraduate degree in a technical subject or a compelling narr",
       "remoteHint": true,
       "seniorityHint": null,
       "scopeHint": "latam",
       "sources": [
         "jobicy"
       ],
-      "uid": "airtm|infrastructure engineer",
+      "uid": "canonical|mlops field engineer",
       "family": "developer",
       "seniority": "unspecified",
       "scope": "latam",
-      "firstSeen": "2026-12-24T17:17:06.621Z",
+      "firstSeen": "2026-12-25T17:14:41.055Z",
       "isNew": true
     },
     {
@@ -294,7 +274,7 @@
       "seniority": "unspecified",
       "scope": "unknown",
       "firstSeen": "2026-12-24T17:17:06.621Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "greenhouse",
