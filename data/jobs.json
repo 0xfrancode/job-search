@@ -1,17 +1,61 @@
 {
-  "generatedAt": "2026-12-25T17:14:41.056Z",
+  "generatedAt": "2026-12-26T16:27:19.280Z",
   "totals": {
-    "fetched": 4142,
+    "fetched": 4139,
     "sources": 8,
-    "junior": 11,
-    "unspecified": 18,
-    "new": 1
+    "junior": 13,
+    "unspecified": 19,
+    "new": 5
   },
   "families": {
-    "tech-support": 4,
-    "developer": 25
+    "developer": 28,
+    "tech-support": 4
   },
   "jobs": [
+    {
+      "source": "jobicy",
+      "externalId": "171835",
+      "company": "Canonical",
+      "title": "Software Engineer - Python - Cloud - graduate level",
+      "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
+      "location": "LATAM,  Canada,  USA",
+      "postedAt": "2026-12-26T12:36:54.000Z",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring a Software Engineer to develop, test and release improvements to the Ubuntu on public clouds. The quality and stability of the Ubuntu is critically important, since it's available on every public cloud. You’ll work with teams across Canonical working on Ubuntu team, alongside major cloud partners to develop, test and release improvements to the Ubuntu cloud images. You will also be a voice in communication with our users, ensuring their needs are met. This role requires quality-oriented software engineering in Python and a focus on software interoperability over a vast range of target releases and environments. Excellent Python skills are a key requirement, with previous contributions to open source Python projects being an advantage. This role involves creating and managing Ubuntu images; therefore, experience in configuring apt, and knowledge of deb packaging and general system administration is advantageous in this role. Applicants should be passionate about the Ubuntu project and its values and about building tools that are used by millions of people around the world. A personal interest and emphasis on quality, thinking of edge cases, ease of use, documentation, and careful community coordination is important. Ubuntu is used for all kinds of users, from mission-critical environments to hobbyist Ubuntu users; applicants should be ready to work with the whole spectrum of end users and help guide engineering best practices with all of them in mind. The role entails Collaborate proactively with a distributed team Write high quality code, with unit and functional tests, to create new features Debug issues and produce high quality code to fix them Review code produced by other engineers Discuss ideas and investigate to find good solutions Work from home, with global travel 2 to 4 weeks per year for internal and external events What we are looking for in you You love technology and working with brilliant people You are curious, flexible, articulate, and accountable You value soft skills and are passionate, enterprising, thoughtful, and self-motivated You have a Bachelor’s or equivalent in Computer Science, STEM or similar degree You have extensive experience with Python on Linux You have interest in and experience with two or more of the following: Ubuntu Linux systems administration, continuous integration, end-system contract management, Debian packaging, working with public or on premise clouds Bonus points if you have experience engaging with the open source community What we offer colleagues We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. Distributed work environment with twice-yearly team sprints in person Personal learning and development budget of USD 2,000 per year Annual compensation review Recognition rewards Annual holiday leave Maternity and paternity leave Team Member Assistance Program & ",
+      "remoteHint": true,
+      "seniorityHint": null,
+      "scopeHint": "latam",
+      "sources": [
+        "jobicy"
+      ],
+      "uid": "canonical|software engineer python cloud graduate level",
+      "family": "developer",
+      "seniority": "junior",
+      "scope": "latam",
+      "firstSeen": "2026-12-26T16:27:19.280Z",
+      "isNew": true
+    },
+    {
+      "source": "himalayas",
+      "externalId": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
+      "company": "EMTELCO S.A.",
+      "title": "Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //",
+      "url": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa?utm_source=api",
+      "location": "Colombia",
+      "postedAt": "2026-12-26T12:22:59.000Z",
+      "description": "¿Te gusta cerrar ventas, superar objetivos y brindar una atención que convence? 💼 Cargo: Asesores de Soporte Tecnico 🏠 Modalidad: Telefónico 👉 ¡Esta oportunidad es para ti! Ofrecemos: 💰 Salario base: $1.750.095 💻 Auxilio de transporte: $249.905 💸 Variable: $101.052 📄 Contrato obra o labor 🚀 Crecimiento, beneficios educativos y ambiente laboral increíble Requisitos: 🎓 Académico: Bachiller o estudiante con segundo (2.º) semestre aprobado o suspendido de carreras técnicas, tecnológicas o profesionales en sistemas, soporte técnico, software, mantenimiento y reparación de computadores o áreas afines. 💼 6 meses de experiencia 🌙 Si estudias, debe ser jornada nocturna. 🏠 Vivir en Medellín y sus alrededores. Si quieres estabilidad, buenos ingresos y oportunidades de crecer… ✨ ¡Postúlate ahora y te contactamos a través de tu correo electrónico! Requisitos Estudios Bachillerato / Educación Media Valorado Experiencia profesional Menos de 1 año Originally posted on Himalayas",
+      "remoteHint": true,
+      "seniorityHint": "junior",
+      "scopeHint": "latam",
+      "sources": [
+        "himalayas"
+      ],
+      "uid": "emtelco-s-a|buscamos estudiantes en areas de sistemas software para trabajar desde casa",
+      "family": "developer",
+      "seniority": "junior",
+      "scope": "latam",
+      "firstSeen": "2026-12-26T16:27:19.280Z",
+      "isNew": true
+    },
     {
       "source": "ashby",
       "externalId": "14a394e1-2325-4a8d-9506-e109ed8d0902",
@@ -236,24 +280,66 @@
   "unspecified": [
     {
       "source": "jobicy",
-      "externalId": "171516",
+      "externalId": "171832",
       "company": "Canonical",
-      "title": "MLOps Field Engineer",
-      "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
       "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-      "postedAt": "2026-12-25T12:17:35.000Z",
-      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring an MLOps Field Engineer to help global companies embrace AI/ML in their business, using the latest open source capabilities on public and private cloud infrastructure, Linux and Kubernetes. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Ubuntu, Kubeflow, MLFlow, Feast, DVC and related analytics, machine learning and data technologies. We are working to create the world's best open source data platform, covering traditional SQL databases and today's NoSQL data stores, as well as the machinery which turns data into insights and executable models. The people who love this role are MLOps engineers who enjoy customer conversations and solving customer problems during the presales cycle. They are solutions architects who like to solve customer problems through architecture, presentations and training. This role is highly focused on designing ML architectures for external customers. It is not a software development role. This role is particularly suited to candidates with a technical background who are business minded and driven by commercial success. This role is on our global Field Engineering team and will work closely with enterprise sales leads. We are specifically looking for people interested in solving the most difficult problems in modern data architectures. Training LLMs on multiple Kubernetes clusters deployed on a hybrid cloud infrastructure with GPU sharing across multiple teams? Processing 10M events in real time for financial transactions? Object detection on 10k parallel 4K video streams? These are the problems we solve day to day. Location : Most of our colleagues work from home. We are growing teams in EMEA, Americas and APAC time zones, so can accommodate candidates from almost any country. What your day will look like The global Field Engineering team members are Linux and cloud solutions architects for our customers, designing private and public cloud solutions fitting their workload needs. They are the cloud consultants who work hands-on with the technologies by deploying, testing and handing over the solution to our support or managed services team at the end of a project. They are also software engineers who use Python to develop Kubernetes operators and Linux open source infrastructure-as-code. Work across the entire Linux stack, from kernel, networking, storage, to applications, Architect cloud infrastructure solutions like Kubernetes, Kubeflow, OpenStack and Spark, Deliver solutions either on-premise or in public cloud (AWS, Azure, Google Cloud), Collect customer business requirements and advise them on Ubuntu and relevant open source applications, Grow a healthy, collaborative engineering culture in line with the company values, Deliver presentations and demonstrations of Ubuntu Pro and AI/ML capabilities to prospective and current clients, Liaise with product teams to give them feedback on requirements to influence roadmap, Work collaboratively with your sales team to reach our common targets, Global travel up to 30% of time for internal, external events and customer meetings. What we are looking for in you Exceptional academic track record from both high school and university, Undergraduate degree in a technical subject or a compelling narr",
+      "postedAt": "2026-12-26T12:36:04.000Z",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. Canonical’s Partner Engineering Team is looking for open-source enthusiasts to work across the full Linux stack to ensure new silicon technologies, such as new hardware accelerators, AI stacks, confidential computing, networking, virtualization, and containerization stacks, are optimized for new silicons. Partner Engineering works closely with worldwide silicon companies to optimize Ubuntu for their new silicon, from x86, ARM, RISC-V, PowerPC and s390x architectures. Location: This is a Globally remote role The role entails Collaborating proactively within a distributed team Fostering a software ecosystem with seamless user experience for all Ubuntu users Evaluating contributions of other engineers to maintain high-quality software standards. Playing a role in shaping the future of Ubuntu via both - new ideas in your areas of interest and advising on work being done elsewhere Collaborating with other teams in the Ubuntu and Debian communities, with upstream projects, and commercially supported customers Debugging issues on open source code and team maintained code. Helping our our customers to integrate their apps, SDKs, build OS images, optimize applications with Ubuntu Core, Desktop and Server Working with a team to maintain Ubuntu, silicon features, and silicon-optimized packages across platforms and technologies such as: Servers, HPC and AI systems, IoT devices, PCs, SmartNICs and automotive systems AI stacks Graphics, audio and multimedia stacks Virtualisation and Containers Hardware enablement stacks New architectures, architecture variants and optimized toolchains Package management and dependencies Platform security (secure boot, FDE, Ubuntu Core, Confidential Computing) Work from home with global travel 2 to 4 weeks for internal events What we are looking for in you Exceptional academic track record from both high school and university Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path You love technology and working with brilliant people You are curious, flexible, articulate, and accountable You value soft skills and are passionate, enterprising, thoughtful, and self-motivated You value building partnerships with a diverse set of internal and external groups Strong fundamentals in C, C++ and Python Experience or interest in learning Linux distribution packaging Experience or Interest in open source maintenance or contribution and licenses Fundamental understanding of package management and dependency resolution Additional skills that you might also bring Experience with one or more of the following: Graphics, audio, or multimedia stacks Virtualization and containers (Docker, OCI, Kubernetes) Hardware enablement for platforms and devices, including SmartNICs, NVMe storage, GPUs, audio components, and sensors Performance optimization Toolchain development and maintenance Networking protocols and technologies (TCP/IP, DHCP, HTTP/REST) Security best practices IoT and embedded systems, including board-level hardware, SoCs, BMCs, bootloaders, firmware, operating systems, applications, and services What we offer colleagues We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for grad",
       "remoteHint": true,
       "seniorityHint": null,
       "scopeHint": "latam",
       "sources": [
         "jobicy"
       ],
-      "uid": "canonical|mlops field engineer",
+      "uid": "canonical|linux software engineer ubuntu for next gen silicon",
       "family": "developer",
       "seniority": "unspecified",
       "scope": "latam",
-      "firstSeen": "2026-12-25T17:14:41.055Z",
+      "firstSeen": "2026-12-26T16:27:19.280Z",
+      "isNew": true
+    },
+    {
+      "source": "jobicy",
+      "externalId": "171793",
+      "company": "Samsara",
+      "title": "Sales Engineer, SE Desk- Mexico",
+      "url": "https://jobicy.com/jobs/171793-sales-engineer-se-desk-mexico",
+      "location": "Mexico",
+      "postedAt": "2026-12-26T09:25:59.000Z",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role: As a Sales Engineer (SE) at Samsara, you’d be part of a diverse group of technically-minded folks working together to bring our unique connected operations technology to customers. Our daily customer engagements include conversations around logistics/supply chain management, fleet maintenance strategies, global asset management, machine control systems/diagnostics, system integration, and regulatory compliance. This means a successful SE at Samsara will develop a thorough understanding of IoT hardware and sensors, hands-on installation/deployment scenarios, carrier networks, cloud infrastructure, and third-party system integrations (via our open API) to ensure the proper technical solution is presented to our customers. This is a remote position open to candidates residing in Mexico. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact—helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You have an innate curiosity about how businesses work: One day you’ll meet with someone in waste management and the next you may be learning about the inner workings of a food distribution center. Our top sales team members seek to learn the ins and outs of the businesses they support in order to make a larger impact. You build genuine relationships with your customers: The industries we serve have relied on pen-and-paper solutions for years and haven’t been met with the type of technology we offer. Our customer's value earned trust and human relationships built over time. You want to be with the best: Samsara’s high-performance culture means you’ll be surrounded by the best and challenged to go farther than you have before. You are a team player: At Samsara, sales is a team sport. We help each other out by sharing best practices and focusing on winning as a team. In this role, you will: Become an expert on Samsara products: where the rubber of cutting-edge tech (IoT, AI, computer vision) meets the road of driving digital transformation for physical operations. Demonstrate quick and efficient discovery to understand customer needs and answer any tech questions with the goal of doing so on a single call. Be highly available for standard demo/account coverage and temporary technical expertise across the entire Samsara Sales Team. Understand how our devices are installed (enough to explain to a prospect over the phone). Educate customers on technical aspects of APIs, and be able to deploy scripts leveraging the Samsara API to a testing environment on demand. Be an advocate for your AE's, prospects, and customers when it comes to internal tech conversations. Act as a liaison between Samsara’s product and sales teams, translating technical feedback and enrolling the right customers in our beta programs. Champion, role model, and embed Samsara’s values and operating principles as we s",
+      "remoteHint": true,
+      "seniorityHint": null,
+      "scopeHint": "latam",
+      "sources": [
+        "jobicy"
+      ],
+      "uid": "samsara|sales engineer se desk mexico",
+      "family": "developer",
+      "seniority": "unspecified",
+      "scope": "latam",
+      "firstSeen": "2026-12-26T16:27:19.280Z",
+      "isNew": true
+    },
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-ai-process-forward-deployed-engineer-62163",
+      "company": "Camunda",
+      "title": "AI Process Forward Deployed Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
+      "location": "Remote",
+      "postedAt": "2026-12-26T03:40:20.000Z",
+      "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team. Named GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. About the role: ProcessOS is a new kind of Camunda product: business processes described in natural language, generated as executable BPMN workflows, and improved autonomously from production data. We’re hiring the first cohort of Forward Deployed Engineers to bring it into production at enterprise customers. You’ll own the deployment journey from first process file to a working, improving system, and hand off a functioning capability to the customer’s team. The code you write and the patterns you discover feed directly back into how ProcessOS is built. This is a rare opportunity to shape a product, a function, and a field practice from day one. You’ll work end‑to‑end across Java services and React interfaces, collaborating closely with a talented global team to measure, improve, and scale performance and fault tolerance in real-world distributed systems. Curious about the kind of challenges you'll work on at Camunda? Watch this quick 30-minute talk from our engineers to learn more about the new Camunda Exporter and how we’re solving complex problems at scale. What You’ll Be Doing: Deploy and prove: own the end-to-end journey from first process file to a running, measurably improving production workflow. At 90 days: at least one workflow running, the improvement loop active, and measurable fitness gains the customer can see. At 12 months: 3–5 customers with viable deployments. Feed the product: You're building the product as you work with customers; this includes features, agents, and skill files. When you find a bug, you're empowered to fix it. Drive organisational adoption: work across technical and business stakeholders to turn early deployments into lasting customer capability Work at technical depth: configure Camunda clusters, debug integration failures, and build custom agents where platform defaults don’t fit Build the playbook: document what good looks like as you discover it and make the next deployment faster Hand off deliberately: leave each customer team trained, independent, and able to act on improvement results without you What You Bring: Enterprise production experience: you’ve shipped something inside a large organisation and stayed to see it operate. You know why governance and resilience matter at scale. Technical depth: you can debug an integration failure, write a custom agent against a legacy API, stand up a Camunda cluster from scratch, and explain generated BPMN to both engineers and business leads. Stakeholder communication: you work effectively across engineering, architecture, and business leadership and adapt how you communicate without losing precision. Practical AI experience: you’ve used AI to solve real problems in production – not just experimented. You understand context management, prompt engineering, agent t",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow"
+      ],
+      "uid": "camunda|ai process forward deployed engineer",
+      "family": "developer",
+      "seniority": "unspecified",
+      "scope": "worldwide",
+      "firstSeen": "2026-12-26T16:27:19.280Z",
       "isNew": true
     },
     {
@@ -373,26 +459,6 @@
       "family": "developer",
       "seniority": "unspecified",
       "scope": "worldwide",
-      "firstSeen": "2026-12-10T21:48:03.089Z",
-      "isNew": false
-    },
-    {
-      "source": "remotive",
-      "externalId": "2091179",
-      "company": "Steward Web Development",
-      "title": "WordPress Theme & Plugin Developer",
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "postedAt": "2026-11-24T10:31:32.000Z",
-      "description": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity). This is a contract role for full-time work over a 5 month contract. However, you'll work as if you were a full-time employee, participating in team meetings, communicating via Slack, and coordinating with other people on our team. Key Responsibilities Build custom WordPress themes that closely match designs with meticulous attention to detail Develop custom WordPress plugins with clean, well-structured code Take ownership of WordPress projects from concept to completion Refactor and update existing themes and templates Address other occasional full-stack developer tasks as needed for non-WordPress systems and situations (e.g. newsletter development) Provide limited support for clients who have issues or problems (secondary responsibility) Work Hours & Meetings You must be available to participate in meetings between 8:00 AM – 12:00 PM Los Angeles time (UTC-8) Your work hours will be negotiable. However, this is a full-time position, and the condition of this contract work is that you only work on our projects and on a full-time basis. Preference will be given to candidates that can closely align with our US timezone schedule. You have: At least 4 years of experience building custom WordPress themes and plugins Strong front-end development skills with an eye for detail Deep understanding of code organization, patterns, and OOP Strong English communication skills (written and verbal) The ability to work independently and complete objectives without explicit direction The ability to deliver polished work, self-review, and catch bugs before others do. This means that for any front-end development you do, it should be near pixel-perfect in alignment with the design you're working from.",
-      "remoteHint": true,
-      "sources": [
-        "remotive"
-      ],
-      "uid": "steward-web-development|wordpress theme plugin developer",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "latam",
       "firstSeen": "2026-12-10T21:48:03.089Z",
       "isNew": false
     },
