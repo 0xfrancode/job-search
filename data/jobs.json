@@ -1,61 +1,17 @@
 {
-  "generatedAt": "2026-12-26T16:27:19.280Z",
+  "generatedAt": "2026-12-27T16:58:39.772Z",
   "totals": {
     "fetched": 4139,
     "sources": 8,
-    "junior": 13,
+    "junior": 12,
     "unspecified": 19,
-    "new": 5
+    "new": 2
   },
   "families": {
-    "developer": 28,
-    "tech-support": 4
+    "tech-support": 4,
+    "developer": 27
   },
   "jobs": [
-    {
-      "source": "jobicy",
-      "externalId": "171835",
-      "company": "Canonical",
-      "title": "Software Engineer - Python - Cloud - graduate level",
-      "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
-      "location": "LATAM,  Canada,  USA",
-      "postedAt": "2026-12-26T12:36:54.000Z",
-      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring a Software Engineer to develop, test and release improvements to the Ubuntu on public clouds. The quality and stability of the Ubuntu is critically important, since it's available on every public cloud. You’ll work with teams across Canonical working on Ubuntu team, alongside major cloud partners to develop, test and release improvements to the Ubuntu cloud images. You will also be a voice in communication with our users, ensuring their needs are met. This role requires quality-oriented software engineering in Python and a focus on software interoperability over a vast range of target releases and environments. Excellent Python skills are a key requirement, with previous contributions to open source Python projects being an advantage. This role involves creating and managing Ubuntu images; therefore, experience in configuring apt, and knowledge of deb packaging and general system administration is advantageous in this role. Applicants should be passionate about the Ubuntu project and its values and about building tools that are used by millions of people around the world. A personal interest and emphasis on quality, thinking of edge cases, ease of use, documentation, and careful community coordination is important. Ubuntu is used for all kinds of users, from mission-critical environments to hobbyist Ubuntu users; applicants should be ready to work with the whole spectrum of end users and help guide engineering best practices with all of them in mind. The role entails Collaborate proactively with a distributed team Write high quality code, with unit and functional tests, to create new features Debug issues and produce high quality code to fix them Review code produced by other engineers Discuss ideas and investigate to find good solutions Work from home, with global travel 2 to 4 weeks per year for internal and external events What we are looking for in you You love technology and working with brilliant people You are curious, flexible, articulate, and accountable You value soft skills and are passionate, enterprising, thoughtful, and self-motivated You have a Bachelor’s or equivalent in Computer Science, STEM or similar degree You have extensive experience with Python on Linux You have interest in and experience with two or more of the following: Ubuntu Linux systems administration, continuous integration, end-system contract management, Debian packaging, working with public or on premise clouds Bonus points if you have experience engaging with the open source community What we offer colleagues We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. Distributed work environment with twice-yearly team sprints in person Personal learning and development budget of USD 2,000 per year Annual compensation review Recognition rewards Annual holiday leave Maternity and paternity leave Team Member Assistance Program & ",
-      "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
-      "sources": [
-        "jobicy"
-      ],
-      "uid": "canonical|software engineer python cloud graduate level",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-26T16:27:19.280Z",
-      "isNew": true
-    },
-    {
-      "source": "himalayas",
-      "externalId": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
-      "company": "EMTELCO S.A.",
-      "title": "Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //",
-      "url": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa?utm_source=api",
-      "location": "Colombia",
-      "postedAt": "2026-12-26T12:22:59.000Z",
-      "description": "¿Te gusta cerrar ventas, superar objetivos y brindar una atención que convence? 💼 Cargo: Asesores de Soporte Tecnico 🏠 Modalidad: Telefónico 👉 ¡Esta oportunidad es para ti! Ofrecemos: 💰 Salario base: $1.750.095 💻 Auxilio de transporte: $249.905 💸 Variable: $101.052 📄 Contrato obra o labor 🚀 Crecimiento, beneficios educativos y ambiente laboral increíble Requisitos: 🎓 Académico: Bachiller o estudiante con segundo (2.º) semestre aprobado o suspendido de carreras técnicas, tecnológicas o profesionales en sistemas, soporte técnico, software, mantenimiento y reparación de computadores o áreas afines. 💼 6 meses de experiencia 🌙 Si estudias, debe ser jornada nocturna. 🏠 Vivir en Medellín y sus alrededores. Si quieres estabilidad, buenos ingresos y oportunidades de crecer… ✨ ¡Postúlate ahora y te contactamos a través de tu correo electrónico! Requisitos Estudios Bachillerato / Educación Media Valorado Experiencia profesional Menos de 1 año Originally posted on Himalayas",
-      "remoteHint": true,
-      "seniorityHint": "junior",
-      "scopeHint": "latam",
-      "sources": [
-        "himalayas"
-      ],
-      "uid": "emtelco-s-a|buscamos estudiantes en areas de sistemas software para trabajar desde casa",
-      "family": "developer",
-      "seniority": "junior",
-      "scope": "latam",
-      "firstSeen": "2026-12-26T16:27:19.280Z",
-      "isNew": true
-    },
     {
       "source": "ashby",
       "externalId": "14a394e1-2325-4a8d-9506-e109ed8d0902",
@@ -238,6 +194,26 @@
     },
     {
       "source": "greenhouse",
+      "externalId": "6668068003",
+      "company": "Sezzle",
+      "title": "Junior Software Engineer with Accounting Experience (LATAM)",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6668068003",
+      "location": "Colombia, Remote",
+      "postedAt": "2025-07-31T17:53:57-04:00",
+      "description": "<p><strong>The salary range for this role is $1,500 - $4,000 per month (Gross in USD) </strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:</strong></p> <p>We are seeking a talented and motivated <em>Junior Software Engineer with a unique blend of </em><strong><em>accounting experience </em></strong> who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. <em>This role is tailored for professionals who started their careers in accounting but pivoted to engineering and now want to leverage their domain expertise to solve technical challenges in fintech.</em> This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.</p> <p><strong>Interview Process</strong></p> <p>We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.</p> <ul> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Application submitted (you are here)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Wonderlic test (30-40 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Coding assessment (~1.5 hours)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with recruiters (30 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineers (1 hour)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Interview with engineering leadership (30-45 min)</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Offer!</li> </ul> <p><strong>Sezzle Technical Stack:</strong></p> <ul> <li>Golang backend, React / React Native front-end</li> <li>Grafana / Loki / Prometheus metrics</li> <li>Kubernetes</li> <li>AWS</li> <li>Amazon Aurora (MySQL) RDS</li> <li>Gitlab CI/CD deployments</li> <li>Unit, Integration, and end-to-end testing</li> </ul> <p><strong>What You'll Do:</strong></p> <ul> <li><em>Collaborate with cross-functional teams to enhance and maintain software solutions for financial processes.</em></li> <li>Be an integral part of the software development lifecycle.</li> <li>Work as an integrated team member developing new features.</li> <li><em>Leverage accounting background to identify gaps and </em><strong><em>improve automation and reconciliation workflows</em></strong><em>.</em></li> <li>Evaluate and deploy software tools, processes, and metrics.</li> <li>Provide support and consulting on software systems usage.</li> <li>Ensure compliance with project plans ",
+      "remoteHint": null,
+      "sources": [
+        "greenhouse"
+      ],
+      "uid": "sezzle|junior software engineer with accounting experience latam",
+      "family": "developer",
+      "seniority": "junior",
+      "scope": "latam",
+      "firstSeen": "2026-12-10T21:48:03.089Z",
+      "isNew": false
+    },
+    {
+      "source": "greenhouse",
       "externalId": "6233081003",
       "company": "Sezzle",
       "title": "Software Engineer Intern",
@@ -279,67 +255,63 @@
   ],
   "unspecified": [
     {
-      "source": "jobicy",
-      "externalId": "171832",
-      "company": "Canonical",
-      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-      "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
-      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-      "postedAt": "2026-12-26T12:36:04.000Z",
-      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. Canonical’s Partner Engineering Team is looking for open-source enthusiasts to work across the full Linux stack to ensure new silicon technologies, such as new hardware accelerators, AI stacks, confidential computing, networking, virtualization, and containerization stacks, are optimized for new silicons. Partner Engineering works closely with worldwide silicon companies to optimize Ubuntu for their new silicon, from x86, ARM, RISC-V, PowerPC and s390x architectures. Location: This is a Globally remote role The role entails Collaborating proactively within a distributed team Fostering a software ecosystem with seamless user experience for all Ubuntu users Evaluating contributions of other engineers to maintain high-quality software standards. Playing a role in shaping the future of Ubuntu via both - new ideas in your areas of interest and advising on work being done elsewhere Collaborating with other teams in the Ubuntu and Debian communities, with upstream projects, and commercially supported customers Debugging issues on open source code and team maintained code. Helping our our customers to integrate their apps, SDKs, build OS images, optimize applications with Ubuntu Core, Desktop and Server Working with a team to maintain Ubuntu, silicon features, and silicon-optimized packages across platforms and technologies such as: Servers, HPC and AI systems, IoT devices, PCs, SmartNICs and automotive systems AI stacks Graphics, audio and multimedia stacks Virtualisation and Containers Hardware enablement stacks New architectures, architecture variants and optimized toolchains Package management and dependencies Platform security (secure boot, FDE, Ubuntu Core, Confidential Computing) Work from home with global travel 2 to 4 weeks for internal events What we are looking for in you Exceptional academic track record from both high school and university Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path You love technology and working with brilliant people You are curious, flexible, articulate, and accountable You value soft skills and are passionate, enterprising, thoughtful, and self-motivated You value building partnerships with a diverse set of internal and external groups Strong fundamentals in C, C++ and Python Experience or interest in learning Linux distribution packaging Experience or Interest in open source maintenance or contribution and licenses Fundamental understanding of package management and dependency resolution Additional skills that you might also bring Experience with one or more of the following: Graphics, audio, or multimedia stacks Virtualization and containers (Docker, OCI, Kubernetes) Hardware enablement for platforms and devices, including SmartNICs, NVMe storage, GPUs, audio components, and sensors Performance optimization Toolchain development and maintenance Networking protocols and technologies (TCP/IP, DHCP, HTTP/REST) Security best practices IoT and embedded systems, including board-level hardware, SoCs, BMCs, bootloaders, firmware, operating systems, applications, and services What we offer colleagues We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for grad",
-      "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
-      "sources": [
-        "jobicy"
-      ],
-      "uid": "canonical|linux software engineer ubuntu for next gen silicon",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "latam",
-      "firstSeen": "2026-12-26T16:27:19.280Z",
-      "isNew": true
-    },
-    {
-      "source": "jobicy",
-      "externalId": "171793",
-      "company": "Samsara",
-      "title": "Sales Engineer, SE Desk- Mexico",
-      "url": "https://jobicy.com/jobs/171793-sales-engineer-se-desk-mexico",
-      "location": "Mexico",
-      "postedAt": "2026-12-26T09:25:59.000Z",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role: As a Sales Engineer (SE) at Samsara, you’d be part of a diverse group of technically-minded folks working together to bring our unique connected operations technology to customers. Our daily customer engagements include conversations around logistics/supply chain management, fleet maintenance strategies, global asset management, machine control systems/diagnostics, system integration, and regulatory compliance. This means a successful SE at Samsara will develop a thorough understanding of IoT hardware and sensors, hands-on installation/deployment scenarios, carrier networks, cloud infrastructure, and third-party system integrations (via our open API) to ensure the proper technical solution is presented to our customers. This is a remote position open to candidates residing in Mexico. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact—helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You have an innate curiosity about how businesses work: One day you’ll meet with someone in waste management and the next you may be learning about the inner workings of a food distribution center. Our top sales team members seek to learn the ins and outs of the businesses they support in order to make a larger impact. You build genuine relationships with your customers: The industries we serve have relied on pen-and-paper solutions for years and haven’t been met with the type of technology we offer. Our customer's value earned trust and human relationships built over time. You want to be with the best: Samsara’s high-performance culture means you’ll be surrounded by the best and challenged to go farther than you have before. You are a team player: At Samsara, sales is a team sport. We help each other out by sharing best practices and focusing on winning as a team. In this role, you will: Become an expert on Samsara products: where the rubber of cutting-edge tech (IoT, AI, computer vision) meets the road of driving digital transformation for physical operations. Demonstrate quick and efficient discovery to understand customer needs and answer any tech questions with the goal of doing so on a single call. Be highly available for standard demo/account coverage and temporary technical expertise across the entire Samsara Sales Team. Understand how our devices are installed (enough to explain to a prospect over the phone). Educate customers on technical aspects of APIs, and be able to deploy scripts leveraging the Samsara API to a testing environment on demand. Be an advocate for your AE's, prospects, and customers when it comes to internal tech conversations. Act as a liaison between Samsara’s product and sales teams, translating technical feedback and enrolling the right customers in our beta programs. Champion, role model, and embed Samsara’s values and operating principles as we s",
-      "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
-      "sources": [
-        "jobicy"
-      ],
-      "uid": "samsara|sales engineer se desk mexico",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "latam",
-      "firstSeen": "2026-12-26T16:27:19.280Z",
-      "isNew": true
-    },
-    {
       "source": "arbeitnow",
-      "externalId": "remote-ai-process-forward-deployed-engineer-62163",
-      "company": "Camunda",
-      "title": "AI Process Forward Deployed Engineer",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
-      "location": "Remote",
-      "postedAt": "2026-12-26T03:40:20.000Z",
-      "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team. Named GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. About the role: ProcessOS is a new kind of Camunda product: business processes described in natural language, generated as executable BPMN workflows, and improved autonomously from production data. We’re hiring the first cohort of Forward Deployed Engineers to bring it into production at enterprise customers. You’ll own the deployment journey from first process file to a working, improving system, and hand off a functioning capability to the customer’s team. The code you write and the patterns you discover feed directly back into how ProcessOS is built. This is a rare opportunity to shape a product, a function, and a field practice from day one. You’ll work end‑to‑end across Java services and React interfaces, collaborating closely with a talented global team to measure, improve, and scale performance and fault tolerance in real-world distributed systems. Curious about the kind of challenges you'll work on at Camunda? Watch this quick 30-minute talk from our engineers to learn more about the new Camunda Exporter and how we’re solving complex problems at scale. What You’ll Be Doing: Deploy and prove: own the end-to-end journey from first process file to a running, measurably improving production workflow. At 90 days: at least one workflow running, the improvement loop active, and measurable fitness gains the customer can see. At 12 months: 3–5 customers with viable deployments. Feed the product: You're building the product as you work with customers; this includes features, agents, and skill files. When you find a bug, you're empowered to fix it. Drive organisational adoption: work across technical and business stakeholders to turn early deployments into lasting customer capability Work at technical depth: configure Camunda clusters, debug integration failures, and build custom agents where platform defaults don’t fit Build the playbook: document what good looks like as you discover it and make the next deployment faster Hand off deliberately: leave each customer team trained, independent, and able to act on improvement results without you What You Bring: Enterprise production experience: you’ve shipped something inside a large organisation and stayed to see it operate. You know why governance and resilience matter at scale. Technical depth: you can debug an integration failure, write a custom agent against a legacy API, stand up a Camunda cluster from scratch, and explain generated BPMN to both engineers and business leads. Stakeholder communication: you work effectively across engineering, architecture, and business leadership and adapt how you communicate without losing precision. Practical AI experience: you’ve used AI to solve real problems in production – not just experimented. You understand context management, prompt engineering, agent t",
+      "externalId": "remote-software-test-engineer-bern-151541",
+      "company": "SwissPeak Partners GmbH",
+      "title": "Software Test Engineer",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
+      "location": "Remote job",
+      "postedAt": "2026-12-27T09:31:30.000Z",
+      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform Sehr gutes Deutsch und fliessendes Englisch Nice-to-have Anforderungen ISTQB Zertifizierung Kenntnisse in Power Platform oder Azure Das erwartet dich Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeitest Flache Hierarchien Grosszügige Weiterbildungsförderung Halbtax, Gesundheitsangebote, gemeinsame Anlässe Interessiert an weiteren Informationen? Melde dich gerne unter Find more English Speaking Jobs in Switzerland on Arbeitnow",
       "remoteHint": true,
       "sources": [
         "arbeitnow"
       ],
-      "uid": "camunda|ai process forward deployed engineer",
+      "uid": "swisspeak-partners-gmbh|software test engineer",
+      "family": "developer",
+      "seniority": "unspecified",
+      "scope": "unknown",
+      "firstSeen": "2026-12-14T01:56:44.806Z",
+      "isNew": false
+    },
+    {
+      "source": "arbeitnow",
+      "externalId": "remote-developer-advocate-france-350338",
+      "company": "Adapty.io",
+      "title": "Developer Advocate (France)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
+      "location": "Remote",
+      "postedAt": "2026-12-27T03:40:13.000Z",
+      "description": "More than 30,000 subscription apps run on Adapty: $5B in revenue tracked, 4B users served, 80B API calls a month. That's one of the richest datasets in the app economy. Our mission is simple: make apps rich. We are a team of 210+ passionate, product-driven people who love solving big challenges. Backed by top investors like 500 Startups and Surface Ventures, we are building one of mobile's fastest-growing SaaS companies and aiming for number one worldwide. What you'll do Build the French Adapty developer community from close to zero. Show up at French mobile and developer events, and speak when it makes sense. Run Adapty's own meetups, webinars and workshops in France. Create content for French developers. Build relationships with local communities, organisers and companies. Pass interested teams you meet at events to our Sales team. About you You want to build a developer community and have the energy to do it. You've run or helped run a community, spoken at events, or you understand how developer communities work. You like being around developers. You're based in France and speak French and English. You don't need to know subscriptions or our product. We'll teach you. Nice to have Google Developer Expert status Speaking experience at meetups or conferences Your own developer content: YouTube, blog, podcast A mobile development background What's in it for you Strong product with industry-best metrics. Adapty is among the top 5% fastest-growing SaaS companies. Exceptional compensation directly tied to your results. Direct communication and ownership. No bureaucracy, no politics, just impact. Flexible remote work. Join us from anywhere or work onsite in our Belgrade or London offices. Professional support. Language learning, sports, health insurance, laptop coverage, and more. Find Jobs in France on Arbeitnow",
+      "remoteHint": true,
+      "sources": [
+        "arbeitnow"
+      ],
+      "uid": "adapty-io|developer advocate france",
       "family": "developer",
       "seniority": "unspecified",
       "scope": "worldwide",
-      "firstSeen": "2026-12-26T16:27:19.280Z",
+      "firstSeen": "2026-12-27T16:58:39.772Z",
+      "isNew": true
+    },
+    {
+      "source": "remoteok",
+      "externalId": "1139530",
+      "company": "SkyCell AG",
+      "title": "Full Stack Software Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "location": "",
+      "postedAt": "2026-12-26T00:00:04.000Z",
+      "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter. ð Location: We are open to candidates based anywhere within Poland, Spain and Romania, with remote full working available within these countries . Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains. Why SkyCell? ð± Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare. ð Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation. ð Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work together every step of the way. ð¡ Growth Opportunities: We believe in investing in our people â continuous learning and development are key pillars of SkyCell. ð Award-Winning Culture: Join a workplace recognized for its commitment to excellence with a âGreat Place to workâ award, as well as a Platinum Ecovadis rating highlighting our sustainability and employee well-being. What You'll Do: You'll work closely with Product Managers, QA and designers, owning features across our Java/Quarkus backend and TypeScript/React frontend. Our customers are pharmaceutical companies, so our software is built to GxP standards: security, testing and documentation are part of everyday work. You will: Own features end to end, from refinement to production: backend (Java, Quarkus), frontend (TypeScript, React) and the API contract between them Design and evolve REST APIs and event-driven integrations (Kafka), with clear contracts, validation, error codes and backward compatibility Clarify requirements with Product Owners and QA, spotting gaps and edge cases early and proposing solutions with clear reasoning Build UI that matches designs, with attention to UX, accessibility and internationalisation Write secure, clean and maintainable code, and review colleagues' code quickly and constructively Develop and maintain automated tests (unit, integration, Gherkin, Playwright) Keep technical documentation for new and existing systems up to date Build and maintain AI-powered features (LLM integration, model versioning, evaluation) in a GxP-regulated context Make sure our software meets regulatory standards such as FDA 21 CFR Part 11 and EU GMP Annex 11 Monitor, troubleshoot and improve performance and reliability in production, along with the services, tools and processes around them What You'll Bring: Professional experience building and running software in production, on both backend and frontend Strong Java and TypeScript, with hands-on experience of Quarkus or Spring, and React Solid PostgreSQL/SQL skills, including query optimisation and migrations Experience with Domain-Driven Design or similar architectural patterns Secure coding in practice, including authentication and authorisation (OAuth2/OIDC, role-based access) Good testing habits and experience with CI/CD, such as GitHub Actions and Docker Everyday use of AI coding assistants, with the judgement to review and verify what they ",
+      "remoteHint": true,
+      "sources": [
+        "remoteok"
+      ],
+      "uid": "skycell-ag|full stack software engineer",
+      "family": "developer",
+      "seniority": "unspecified",
+      "scope": "unknown",
+      "firstSeen": "2026-12-27T16:58:39.772Z",
       "isNew": true
     },
     {
