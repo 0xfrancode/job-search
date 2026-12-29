@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T20:50:33.747Z",
+  "generatedAt": "2026-12-29T18:03:59.228Z",
   "totals": {
-    "fetched": 4136,
+    "fetched": 4128,
     "sources": 8,
     "junior": 11,
-    "unspecified": 23,
-    "new": 6
+    "unspecified": 17,
+    "new": 0
   },
   "families": {
-    "tech-support": 5,
-    "developer": 29
+    "tech-support": 4,
+    "developer": 24
   },
   "jobs": [
     {
@@ -236,135 +236,13 @@
   "unspecified": [
     {
       "source": "arbeitnow",
-      "externalId": "remote-android-engineer-creative-app-146110",
-      "company": "ElevenLabs",
-      "title": "Android Engineer - Creative App",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-android-engineer-creative-app-146110",
-      "location": "Remote",
-      "postedAt": "2026-12-28T18:40:14.000Z",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role We’re looking for an Android Engineer to join our growing mobile team and build the Creative App ( Android ), bringing our audio AI to millions of users. You’ll ship features that integrate tightly with our AI-driven audio models, and work out where focused bets or incremental improvements will move the product most. You’re impact-driven and autonomous, and good at drawing clear conclusions from experimental results. You’ll work closely with design, product and research, and help shape the app’s architecture and technical direction. Requirements Strong native Android development (Kotlin, Jetpack Compose) with a track record of shipping features that improved engagement Have designed and run A/B tests, using data to decide what to build next Comfortable with ambiguity and fast-changing priorities, and able to add structure where it’s needed Experience owning performance, quality and responsiveness in a production app Comfortable with the backend API layer as you'll need to be able to use Python, even if your speciality is in Mobile Bonus Experience with audio playback or streaming on Android Experience building mobile infrastructure for build, test and release pipelines Location This role is remote-first, so it can be executed from anywhere, with the ability to operate in GMT to GMT+4 timezones preferred. If you prefer, you can work from our offices in London, Warsaw",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "elevenlabs|android engineer creative app",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-28T20:50:33.746Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "remote-mobile-engineer-elevenmusic-258275",
-      "company": "ElevenLabs",
-      "title": "Mobile Engineer - ElevenMusic",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-mobile-engineer-elevenmusic-258275",
-      "location": "Remote",
-      "postedAt": "2026-12-28T18:40:14.000Z",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role ElevenMusic is a consumer music app where music is the core product: a place to listen, create, remix and share. The team is small, agent-first and sits apart from the main org, with very fast CI, so ideas often ship the same or next day. Today, one engineer runs the whole iOS app alone. We’re looking for a Mobile Engineer to own ElevenMusic across iOS and Android, and to make mobile a driver of the product rather than a downstream port of web features. You’ll build for musicians and creatives, think in systems as well as screens, and work with high autonomy and a high bar for taste. Requirements Shipped a well-designed, production mobile app that real users love, and can show us what you owned. Strong systems thinking across mobile and backend. We’re framework-agnostic (Swift UI or Kotlin Jetpack Compose), but expect you to work across iOS and Android. Exceptional product taste and a clear view on what makes a mobile experience great. Highly self-directed: you turn loose directions into shipped work and own the outcome. Comfortable with the backend API layer as you'll need to be able to use Python, even if your speciality is in Mobile Bonus: musical interest or intuition. Open-source or GitHub contributions. Location This role is remote-first, so it can be executed from anywhere in Europe and the US East Coast, with the ability to operate in GMT-5 to GMT+1 timezone",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "elevenlabs|mobile engineer elevenmusic",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-28T20:50:33.746Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "remote-full-stack-engineer-elevencreative-enterprise-74494",
-      "company": "ElevenLabs",
-      "title": "Full-Stack Engineer - ElevenCreative Enterprise",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-elevencreative-enterprise-74494",
-      "location": "Remote",
-      "postedAt": "2026-12-28T18:40:14.000Z",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role We build AI-powered engines that make, localize, launch and learn from creative, using ElevenLabs’ full audio and video stack. Enterprise customers are already working with us. While our product teams focus on self-serve, these roles seed a dedicated enterprise engineering team: the people who make ElevenCreative work for our biggest customers and unblock enterprise deals. You sit between the customer and the product. You’ll talk to enterprise customers, understand their requirements, and decide whether to build a bespoke integration for them or a product improvement for everyone. Making that call well is the job. Requirements Has worked directly with customers as a forward-deployed engineer, solutions engineer or founding engineer at a B2B startup, including presenting to enterprise clients. Strong full-stack product engineer, comfortable with integrations, APIs, auth and enterprise plumbing such as SSO, access control and security reviews. Turns a customer’s ask into the real requirement: builds bespoke when it unblocks a deal, and generalizes when several customers want the same thing. Ships end-to-end with little direction. There’s no PM to define everything first. Bonus: experience with localization or TMS integrations, brand or marketing tooling, or adtech. Location This role is remote-first, so it can be executed from anywhere between the US East Coast and Eu",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "elevenlabs|full stack engineer elevencreative enterprise",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-28T20:50:33.746Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "remote-full-stack-engineer-ads-engine-267944",
-      "company": "ElevenLabs",
-      "title": "Full-Stack Engineer - Ads Engine",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944",
-      "location": "Remote",
-      "postedAt": "2026-12-28T18:40:14.000Z",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role We build an ads engine that learns as it goes: brand book, taste, and what actually performs in every market. It plans, generates, localizes, launches and learns from ads across the major ad platforms, using ElevenLabs’ full audio and video stack. You’ll be a founding engineer for a product area of your own. There’s no PM and no handed-down spec. You’ll talk to users, decide what to build, and ship it across the stack, from data pipelines and agent tools to the UI. Early work could include feeding competitive intelligence into the engine’s weekly briefs or launching a new ad format. We’re looking for founders and founding engineers. You’d rather ship a rough v0 on Friday than a perfect design doc. Strong engineering is the minimum. What sets people apart is product judgment and ownership. Requirements Has built and shipped a product end-to-end without anyone handing them a spec, ideally as a founder or one of the first engineers. Strong full-stack product engineer (frontend- or backend-leaning is fine) who can build a pipeline, an agent tool and the UI Builds with LLMs and agents pragmatically: tools, retrieval and evals, not model research. Talks to users without being asked, and can say what they’d build first and why. Bonus: experience with ad platforms, adtech or marketing tools; analytics and attribution; web builders and CMSs; taste in creative. Location This ",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "elevenlabs|full stack engineer ads engine",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-28T20:50:33.746Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
-      "externalId": "remote-full-stack-engineer-creative-agents-126813",
-      "company": "ElevenLabs",
-      "title": "Full-Stack Engineer - Creative Agents",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813",
-      "location": "Remote",
-      "postedAt": "2026-12-28T18:40:14.000Z",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role We are looking for a full-stack engineer to help build the next generation of Creative Agents at ElevenLabs. Our ambition is to make agents a primary way people create across ElevenCreative. We are building systems that turn ideas into high-quality audio, image and video, bringing models and creative tools together without requiring users to become prompting experts. The creative agent is already live. You will join a small team where engineers own complete problems across the full stack: frontend, backend, agent architecture and infrastructure. You should be equally comfortable building a user-facing feature, designing the services behind it, and deploying and operating the system in production. You will combine strong engineering with product judgement, taking ideas from early prototypes through to reliable features and using real customer feedback to guide what we build next. Your responsibilities will include: Designing and building complete agent-powered features, from frontend interfaces and application state to backend services, APIs and data storage. Developing agent capabilities and integrations, including model orchestration, creative tools and reliable asynchronous workflows for audio, image and video generation. Building and operating the infrastructure behind these features, improving quality, performance, scalability and security through evaluations, m",
-      "remoteHint": true,
-      "sources": [
-        "arbeitnow"
-      ],
-      "uid": "elevenlabs|full stack engineer creative agents",
-      "family": "developer",
-      "seniority": "unspecified",
-      "scope": "worldwide",
-      "firstSeen": "2026-12-28T20:50:33.746Z",
-      "isNew": true
-    },
-    {
-      "source": "jobicy",
-      "externalId": "172446",
-      "company": "Kinsta",
-      "title": "Support Engineer - AMERS - FTC",
-      "url": "https://jobicy.com/jobs/172446-support-engineer-amers-ftc",
-      "location": "Mexico",
-      "postedAt": "2026-12-28T11:00:16.000Z",
-      "description": "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms. We’re motivated by excellent quality and proud to have received a 97% satisfaction rating from our customers. That's because, to us, each day is a chance to grow . As a team, we continuously inspire each other to learn new and better ways to make an impact. We own our jobs proudly - our leaders don't hold our hands, but they're in our corner whenever we ask for help - and our environment is flexible and remote-first. As our new Support Engineer, you'll use your technical knowledge, curiosity, and eloquence to provide world-class technical support to our customers through our live chat system. Reporting to the Support Manager, you will join the beating heart of Kinsta - a team embodying our DNA and desire to provide industry-leading support. Note: We are looking for 3 people, and this is a 12-month fixed-term contract. We have the following shifts available: Working Days: Monday - Friday Working hours: 2PM - 10PM UTC, 4PM - 12AM UTC, 5PM - 1AM UTC What You Will Do: Take ownership of issues reported by customers and see problems through to resolution. Research, troubleshoot, and identify solutions to resolve customer issues. Follow standard procedures for proper escalation of unresolved issues to the appropriate internal teams. Provide prompt and accurate feedback to customers. Crave knowledge and continue to hone and improve your own technical and non-technical skills. What You Bring To The Role: You are completely fluent in English with excellent written communication skills. Great customer service skills with online customer service experience. Bonus Points If You: Have experience with the following technologies: Linux, NGINX, MySQL/MariaDB, PHP, DNS, CDN, and caching (object and page). Have an understanding of WordPress: database structure, file/directory structure, wp-config.php directives, and other common WordPress topics. Experience with WP-CLI is preferable. Are comfortable navigating within a command line environment, including file management, reading and interpreting server logs, and attention to detail with command line syntax. Have familiarity with Cloudflare, Buildpacks, Dockerfiles, third-party Git repository services (such as GitHub, GitLab, and Bitbucket), npm, or Composer is beneficial. Our Benefits: Annual remote expense budge t. Flexible PTO. Paid parental leave. Annual professional development budget: available after one year with Kinsta. Sabbatical: available after three years with Kinsta (and every three years thereafter). Location-specific healthcare benefits (includes vision and dental) for employees hired in the USA, UK, Canada, and Hungary. Pension plan for employees hired in the UK, and 401k contributions for employees hired in the USA Compensation Additional Information Kinsta is proud to be an equal opportunity employer. We will not discriminate and we will take actions to ensure against discrimination in employment, recruitment, advertisements for employment, compensation, termination, promotions, and other conditions of employment against any employee or job applicant on the basis of race, color, gender, national origin, citizenship, age, religion, creed, disability, marital status, veteran’s status, sexual orientation, gender identity, gender expression, or any other status protected by the laws or regulations in the locations where we operate. By applying to one of our positions, you agree to the processing of the submitted personal data in accordance with Kinsta's Privacy Policy , including the transfer of your data to the United States. #LI-Remote, #IHSRemote",
-      "remoteHint": true,
-      "seniorityHint": null,
-      "scopeHint": "latam",
-      "sources": [
-        "jobicy"
-      ],
-      "uid": "kinsta|support engineer amers ftc",
-      "family": "tech-support",
-      "seniority": "unspecified",
-      "scope": "latam",
-      "firstSeen": "2026-12-28T20:50:33.746Z",
-      "isNew": true
-    },
-    {
-      "source": "arbeitnow",
       "externalId": "remote-software-test-engineer-bern-151541",
       "company": "SwissPeak Partners GmbH",
       "title": "Software Test Engineer",
       "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
       "location": "Remote job",
       "postedAt": "2026-12-27T09:31:30.000Z",
-      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform Sehr gutes Deutsch und fliessendes Englisch Nice-to-have Anforderungen ISTQB Zertifizierung Kenntnisse in Power Platform oder Azure Das erwartet dich Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeitest Flache Hierarchien Grosszügige Weiterbildungsförderung Halbtax, Gesundheitsangebote, gemeinsame Anlässe Interessiert an weiteren Informationen? Melde dich gerne unter Find more English Speaking Jobs in Switzerland on Arbeitnow",
+      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform Sehr gutes Deutsch und fliessendes Englisch Nice-to-have Anforderungen ISTQB Zertifizierung Kenntnisse in Power Platform oder Azure Das erwartet dich Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeitest Flache Hierarchien Grosszügige Weiterbildungsförderung Halbtax, Gesundheitsangebote, gemeinsame Anlässe Interessiert an weiteren Informationen? Melde dich gerne unter Find Jobs in Switzerland on Arbeitnow",
       "remoteHint": true,
       "sources": [
         "arbeitnow"
